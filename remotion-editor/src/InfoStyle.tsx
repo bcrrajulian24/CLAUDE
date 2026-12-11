@@ -2,6 +2,7 @@
 // limpios arriba (etiquetas con borde negro, línea de tiempo, curvas que se dibujan,
 // íconos en tarjetas, barras). Todos los tiempos de cada elemento son relativos a su `from`.
 import React from "react";
+import "@fontsource/anton/400.css";
 import { Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
 export const INK = "#141414";
@@ -844,6 +845,94 @@ export const Bars: React.FC<{ items: BarItem[]; x?: number; y: number; w?: numbe
           </React.Fragment>
         );
       })}
+    </div>
+  );
+};
+
+// ---------- Portada del recurso del CTA (lead magnet) ----------
+// Regla del usuario: en el CTA final SIEMPRE mostrar una portada del recurso (sube el valor percibido).
+// Si el usuario manda una portada, usar `src`; si no, se inventa con este diseño (oscuro, borde amarillo con glow).
+export const ResourceCover: React.FC<{
+  x: number;
+  y: number;
+  w: number; // ancho en fracción de pantalla (alto = 1.6 × ancho)
+  src?: string; // portada real del usuario (reemplaza el diseño)
+  kicker?: string; // "RECETARIO PDF"
+  big?: string; // "30"
+  title?: string; // "RECETAS"
+  pill?: string; // "DE +700 KCAL"
+  subtitle?: string; // "PARA SUBIR DE PESO"
+  images?: string[]; // fotos de comida (assets/banco) abajo
+  accent?: string;
+}> = ({ x, y, w, src, kicker, big, title, pill, subtitle, images = [], accent = "yellow" }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const p = usePopAt(0);
+  const W = w * width;
+  const H = W * 1.6;
+  const u = W / 100; // unidad relativa al ancho
+  const a = col(accent);
+  const float = Math.sin((frame / fps) * 2.4) * u * 0.8;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: x * width - W / 2,
+        top: y * height - H / 2,
+        width: W,
+        height: H,
+        transform: `translateY(${float + (1 - p) * 40}px) scale(${0.7 + 0.3 * p}) rotate(${(1 - p) * -6}deg)`,
+        opacity: Math.min(1, p * 1.4),
+        borderRadius: u * 4,
+        border: `${u * 1.6}px solid ${a}`,
+        boxShadow: `0 0 ${u * 6}px ${a}, 0 ${u * 2}px 0 ${INK}`,
+        overflow: "hidden",
+        background: "linear-gradient(180deg, #121212 0%, #1c1714 55%, #3a2614 100%)",
+        fontFamily: "Anton, Inter, sans-serif",
+        color: "white",
+        textAlign: "center",
+      }}
+    >
+      {src ? (
+        <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      ) : (
+        <>
+          {kicker ? (
+            <div style={{ marginTop: u * 7, fontFamily: FONT, fontWeight: 800, fontSize: u * 5.2, letterSpacing: u * 0.5, color: "#bdb8ae" }}>
+              {kicker}
+              <div style={{ margin: `${u * 2}px auto 0`, width: u * 34, height: u * 0.9, background: "#7d8a3a" }} />
+            </div>
+          ) : null}
+          {big ? <div style={{ fontSize: u * 40, lineHeight: 1, marginTop: u * 4 }}>{big}</div> : null}
+          {title ? <div style={{ fontSize: u * 15, lineHeight: 1, marginTop: u * 1 }}>{title}</div> : null}
+          {pill ? (
+            <div
+              style={{
+                display: "inline-block",
+                marginTop: u * 4,
+                padding: `${u * 1.2}px ${u * 5}px`,
+                borderRadius: 99,
+                background: a,
+                color: INK,
+                fontSize: u * 8,
+                lineHeight: 1.15,
+              }}
+            >
+              {pill}
+            </div>
+          ) : null}
+          {subtitle ? <div style={{ marginTop: u * 4, fontFamily: FONT, fontWeight: 800, fontSize: u * 4.8, letterSpacing: u * 0.2 }}>{subtitle}</div> : null}
+          <div style={{ position: "absolute", left: 0, right: 0, bottom: u * 4, display: "flex", justifyContent: "center", gap: u * 3 }}>
+            {images.slice(0, 2).map((im, i) => (
+              <Img
+                key={i}
+                src={staticFile(im)}
+                style={{ width: u * 40, height: u * 40, objectFit: "cover", borderRadius: 999, border: `${u * 1.2}px solid white` }}
+              />
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 };

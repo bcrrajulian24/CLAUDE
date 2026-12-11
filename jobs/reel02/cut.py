@@ -7,10 +7,10 @@ J = os.path.join(ROOT, "jobs", "reel02")
 RAW = os.path.join(ROOT, "remotion-editor", "public", "jobs", "reel02", "raw.mp4")
 KEEP = [  # segundos del crudo
     (0.0, 17.98),     # gancho + error + exceso de proteína
-    (21.25, 32.45),   # "cada gramo de proteína extra..." (se descarta el falso arranque "cada caloría...")
+    (21.9, 32.45),    # "cada gramo de proteína extra..." (fuera el falso arranque "cada caloría..." y el "cada" suelto de 21.3)
     (41.45, 47.3),    # 2da toma "lo primero que vas a notar..."
     (52.6, 60.2),     # grasas + "desayunos como este"
-    (76.95, 85.0),    # última toma del rango 1,2–1,6 g/kg
+    (79.3, 85.0),     # SOLO la última toma "Pasarte de entre 1,2 y 1,6..." (la de 77.3 se cortaba a la mitad y repetía la frase)
     (90.6, 96.35),    # 2da toma "realmente tu cuerpo va a terminar..."
     (106.15, 112.7),  # 2da toma "sin embargo, la glucosa..."
     (115.2, 119.3),   # CTA (2da toma)
@@ -66,6 +66,9 @@ for w in words:
 P = json.load(open(os.path.join(J, "plan.json")))
 P["plan"]["segments"] = [{"src": s, "dur": round(e - s, 3)} for s, e in segs]
 P["plan"]["words"] = out
+for k in ("source_segments", "seg_bounds"):
+    P["plan"].pop(k, None)
+P["plan"]["video"] = "jobs/reel02/raw.mp4"
 json.dump(P, open(os.path.join(J, "plan.json"), "w"), ensure_ascii=False, indent=1)
 print("duración final:", round(t, 2), "segmentos:", len(segs))
 line, t0 = "", None

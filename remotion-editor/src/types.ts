@@ -144,6 +144,22 @@ export type Overlay =
       rotate?: number;
     }
   | {
+      kind: "resourceCover"; // portada del recurso del CTA (obligatoria en el CTA final)
+      from: number;
+      to: number;
+      x: number;
+      y: number;
+      w: number;
+      src?: string;
+      kicker?: string;
+      big?: string;
+      title?: string;
+      pill?: string;
+      subtitle?: string;
+      images?: string[];
+      accent?: string;
+    }
+  | {
       kind: "bars"; // barras verticales; items[].at absoluto (cuándo pasan de from a to)
       from: number;
       to: number;
@@ -162,7 +178,7 @@ export type Plan = {
   video: string; // ruta dentro de public/
   segments: Segment[];
   words: Word[];
-  subtitles: { style: "word" | "phrase" | "none"; y?: number; maxWords?: number };
+  subtitles: { style: "word" | "phrase" | "none"; y?: number; maxWords?: number; font?: "inter" | "montserrat"; size?: number };
   layout: Layout;
   overlays: Overlay[];
   music?: { src: string; volume: number; startAt?: number };

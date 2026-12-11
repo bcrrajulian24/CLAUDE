@@ -25,7 +25,8 @@ def s(name, at, vol):
 SECTIONS = [0, 3.8, 11.1, 17.95, 22.95, 28.85, 34.7, 42.1, 49.0, 54.3, 60.8]
 XS = [0.5, 0.67, 0.33, 0.5, 0.67, 0.33, 0.5, 0.67, 0.33, 0.5, 0.5]
 p["layout"] = {"type": "infoGreen", "scale": 0.7, "positions": [{"at": a, "x": x} for a, x in zip(SECTIONS, XS)]}
-p["subtitles"] = {"style": "none"}
+# regla del usuario: subtítulos palabra por palabra SIEMPRE (salvo formato crudo a cámara), blancos, a la altura del pecho
+p["subtitles"] = {"style": "word", "font": "montserrat", "size": 58, "y": 0.83}
 
 # línea de tiempo por etapas (3.8 – 54.3)
 STEPS = ["El error", "El efecto", "La solución", "Tu límite"]
@@ -34,7 +35,9 @@ for i, (a, b, c) in enumerate([(3.8, 11.1, "red"), (11.1, 22.95, "red"), (22.95,
 
 # 1. Gancho (0 – 3.8)
 ov.append({"kind": "photo", "from": 0, "to": 3.8, "src": "assets/fotos/antes-04-selfie-sin-remera.jpg", "x": 0.29, "y": 0.22, "w": 0.34, "h": 0.25, "label": "Ectomorfo", "color": "gray", "rotate": -3})
-icon(0.8, 3.8, "scale", "red", 0.72, 0.2, "No sube de peso", 130)
+# regla del usuario: si aparece la foto de antes, SIEMPRE también la de después (sticker recortado o foto)
+ov.append({"kind": "sticker", "from": 0.9, "to": 3.8, "src": "assets/fotos/recortes/despues-01-calzoncillo-abs.png", "x": 0.73, "y": 0.25, "h": 0.33, "outline": False})
+s("click", 0.9, 0.1)
 chip(2.45, 3.8, "Priorizar la proteína", "red", 0.45, "xl")
 s("zoom_in", 0, 0.3)
 s("error", 2.6, 0.045)
@@ -116,14 +119,39 @@ for t in (55.2, 57.3, 59.2):
 s("correct", 58.2, 0.12)
 
 # 11. CTA (60.8 – fin)
-chip(60.85, END, "Comentá CARBO", "blue", 0.17, "xl")
-ov.append({"kind": "bigNumber", "from": 62.2, "to": END, "value": 30, "start": 0, "y": 0.3, "size": 190, "color": "orange"})
-chip(62.5, END, "recetas", "orange", 0.39, "lg")
-chip(63.2, END, "de más de 700 calorías", "green", 0.455, "md")
+chip(60.85, END, "Comentá CARBO", "blue", 0.15, "xl")
+# regla del usuario: SIEMPRE portada del recurso en el CTA (inventada con este diseño o la que mande él)
+ov.append({"kind": "resourceCover", "from": 61.5, "to": END, "x": 0.3, "y": 0.385, "w": 0.3, "kicker": "RECETARIO PDF", "big": "30", "title": "RECETAS",
+           "pill": "DE +700 KCAL", "subtitle": "PARA SUBIR DE PESO", "images": ["assets/banco/tostada_francesa_banana_mani.jpg", "assets/banco/spaghetti_bolognesa.jpg"]})
+ov.append({"kind": "bigNumber", "from": 62.2, "to": END, "value": 30, "start": 0, "x": 0.71, "y": 0.29, "size": 170, "color": "orange"})
+chip(62.5, END, "recetas", "orange", 0.375, "lg", 0.71)
+chip(63.2, END, "de +700 calorías", "green", 0.44, "md", 0.71)
 s("zoom_in", 60.85, 0.18); s("correct", 63.3, 0.12)
 
+def rt(t):
+    if t == END:
+        return END
+    if t < 18.0:
+        return t
+    if t < 42.1:
+        return round(t - 0.44, 2)
+    if t < 44.05:
+        return round(41.66 + (t - 42.1) * 0.05, 2)  # la toma cortada ya no existe: arranca la sección
+    return round(t - 0.44 - 1.93, 2)
+
+
+for o in ov:
+    for k in ("from", "to", "cross", "check"):
+        if k in o:
+            o[k] = rt(o[k])
+    for it in o.get("items", []) if isinstance(o.get("items"), list) else []:
+        if "at" in it:
+            it["at"] = rt(it["at"])
+for x in sfx:
+    x["at"] = rt(x["at"])
+p["layout"]["positions"] = [{"at": rt(q["at"]), "x": q["x"]} for q in p["layout"]["positions"]]
 p["overlays"] = ov
 p["sfx"] = sorted(sfx, key=lambda x: x["at"])
-p["music"] = {"src": "assets/musica/circadian-rhythm-instrumental.mp3", "volume": 0.19}
+p["music"] = {"src": "assets/musica/circadian-rhythm-instrumental.mp3", "volume": 0.15}  # reel02: 0.19 quedó un poco alta
 json.dump(P, open(os.path.join(HERE, "plan.json"), "w"), ensure_ascii=False, indent=1)
 print("overlays:", len(ov), "sfx:", len(sfx), "dur:", END)
