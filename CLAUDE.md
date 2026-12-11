@@ -13,6 +13,8 @@ elija (F1–F10). Si no elige, recomendar uno según el contenido del video.
 - `remotion-editor/` — proyecto Remotion usado para editar/renderizar.
 
 ## Puesta en marcha en una sesión nueva
+Este repositorio (github.com/bcrrajulian24/CLAUDE) es la fuente de verdad: al terminar cada reel, commit + push a `main`.
+Los videos finales no se suben (pesan): se entregan al usuario por el chat.
 ```bash
 cd remotion-editor && npm install
 pip install faster-whisper
