@@ -14,7 +14,9 @@ import {
 import "@fontsource/inter/600.css";
 import "@fontsource/inter/800.css";
 import "@fontsource/inter/900.css";
+import "@fontsource/montserrat/700.css";
 import type { Overlay, Plan, Word } from "./types";
+import { Bars, BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, PhotoTile, ResourceCover, Stepper, Wash } from "./InfoStyle";
 
 const FONT = "Inter, sans-serif";
 const sec = (s: number, fps: number) => Math.round(s * fps);
@@ -59,9 +61,16 @@ const CutVideo: React.FC<{ plan: Plan; src: string; style?: React.CSSProperties;
 // ---------- Subtítulos ----------
 const textShadow = "0 2px 6px rgba(0,0,0,0.85), 0 0 2px rgba(0,0,0,0.9)";
 
-const WordSubs: React.FC<{ words: Word[]; y: number }> = ({ words, y }) => {
+// x: centro horizontal (fracción) o lista de posiciones en el tiempo (sigue a la persona en F11)
+const WordSubs: React.FC<{ words: Word[]; y: number; x?: number | { at: number; x: number }[]; font?: "inter" | "montserrat"; size?: number }> = ({
+  words,
+  y,
+  x = 0.5,
+  font = "inter",
+  size = 64,
+}) => {
   const frame = useCurrentFrame();
-  const { fps, height } = useVideoConfig();
+  const { fps, height, width } = useVideoConfig();
   const t = frame / fps;
   // la palabra se mantiene hasta que empieza la siguiente (sin huecos)
   let cur: Word | undefined;
@@ -73,19 +82,31 @@ const WordSubs: React.FC<{ words: Word[]; y: number }> = ({ words, y }) => {
     }
   }
   if (!cur) return null;
+  let cx = 0.5;
+  if (typeof x === "number") cx = x;
+  else {
+    const pos = x.filter((p) => p.at <= t + 1e-6);
+    cx = pos.length ? pos[pos.length - 1].x : 0.5;
+  }
+  const mont = font === "montserrat";
   return (
     <div
       style={{
         position: "absolute",
         top: y * height,
-        width: "100%",
+        left: cx * width,
+        transform: "translate(-50%,-50%)",
+        whiteSpace: "nowrap",
         textAlign: "center",
-        transform: "translateY(-50%)",
-        fontFamily: FONT,
-        fontWeight: 800,
-        fontSize: 64,
+        fontFamily: mont ? "Montserrat, sans-serif" : FONT,
+        fontWeight: mont ? 700 : 800,
+        fontSize: size,
+        letterSpacing: mont ? -0.5 : undefined,
         color: "white",
-        textShadow,
+        // F11: contorno fino oscuro + sombra suave (como la versión corregida del usuario)
+        WebkitTextStroke: mont ? "2.5px rgba(20,20,20,0.85)" : undefined,
+        paintOrder: "stroke fill",
+        textShadow: mont ? "0 3px 8px rgba(0,0,0,0.55)" : textShadow,
       }}
     >
       {cur.w.trim()}
@@ -505,7 +526,78 @@ const renderOverlay = (o: Overlay) => {
       return <RedX {...o} />;
     case "cta":
       return <Cta {...o} />;
+    case "chip":
+      return <Chip text={o.text} color={o.color} size={o.size} x={o.x ?? 0.5} y={o.y} />;
+    case "stepper":
+      return <Stepper steps={o.steps} active={o.active} color={o.color} y={o.y} intro={o.intro} />;
+    case "curve":
+      return <Curve shape={o.shape} shape2={o.shape2} color={o.color} axis={o.axis} x={o.x ?? 0.5} y={o.y} w={o.w ?? 0.72} h={o.h ?? 0.13} draw={o.draw} />;
+    case "icon":
+      return <Icon {...o} />;
+    case "flow":
+      return <Flow items={o.items.map((it) => ({ ...it, at: it.at - o.from }))} y={o.y} size={o.size} />;
+    case "meter":
+      return <Meter mode={o.mode} x={o.x ?? 0.5} y={o.y} w={o.w ?? 0.78} value={o.value} color={o.color} label={o.label} markers={o.markers} reverse={o.reverse} />;
+    case "panel":
+      return (
+        <Panel title={o.title} subtitle={o.subtitle} y={o.y} h={o.h}>
+          {o.items ? <FlowRow items={o.items} base={o.from} size={o.size ?? 80} /> : null}
+        </Panel>
+      );
+    case "bigNumber":
+      return (
+        <BigNumber to={o.value} from={o.start} prefix={o.prefix} suffix={o.suffix} color={o.color} x={o.x ?? 0.5} y={o.y} size={o.size} decimals={o.decimals} text={o.text} />
+      );
+    case "photo":
+      return (
+        <PhotoTile
+          src={o.src}
+          x={o.x}
+          y={o.y}
+          w={o.w}
+          h={o.h}
+          label={o.label}
+          color={o.color}
+          rotate={o.rotate}
+          cross={o.cross !== undefined ? o.cross - o.from : undefined}
+          check={o.check !== undefined ? o.check - o.from : undefined}
+        />
+      );
+    case "resourceCover": {
+      const { kind: _k, from: _f, to: _t, ...rc } = o;
+      return <ResourceCover {...rc} />;
+    }
+    case "bars":
+      return <Bars items={o.items.map((it) => ({ ...it, at: it.at !== undefined ? it.at - o.from : undefined }))} x={o.x} y={o.y} w={o.w} h={o.h} />;
+    case "wash":
+      return <Wash color={o.color} dur={o.to - o.from} />;
   }
+};
+
+// F11: persona recortada abajo; cambia de lugar en seco según layout.positions
+const InfoPresenter: React.FC<{ plan: Plan }> = ({ plan }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const layout = plan.layout as Extract<Plan["layout"], { type: "infoGreen" }>;
+  const t = frame / fps;
+  const pos = (layout.positions ?? []).filter((p) => p.at <= t + 1e-6);
+  const x = pos.length ? pos[pos.length - 1].x : 0.5;
+  const scale = layout.scale ?? 0.6;
+  return (
+    <AbsoluteFill>
+      <CutVideo
+        plan={plan}
+        src={plan.video}
+        transparent
+        style={{
+          transformOrigin: "50% 100%",
+          transform: `translateX(${(x - 0.5) * 100}%) scale(${scale})`,
+          // los brazos tocan el borde del cuadro: se difuminan los laterales para que no quede un corte recto
+          WebkitMaskImage: "linear-gradient(to right, transparent 1%, black 9%, black 91%, transparent 99%)",
+        }}
+      />
+    </AbsoluteFill>
+  );
 };
 
 // ---------- Composición principal ----------
@@ -549,7 +641,9 @@ export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
       {layout.type === "greenScreen" && layout.baseBg && (
         <Img src={staticFile(layout.baseBg)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
       )}
+      {layout.type === "infoGreen" && <PaperBg tint={layout.tint} />}
       {bgs.map(seq)}
+      {layout.type === "infoGreen" && <InfoPresenter plan={plan} />}
       {layout.type === "greenScreen" && (
         <AbsoluteFill>
           <CutVideo
@@ -569,7 +663,15 @@ export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
       )}
       {rest.map(seq)}
 
-      {plan.subtitles.style === "word" && <WordSubs words={plan.words} y={subY} />}
+      {plan.subtitles.style === "word" && (
+        <WordSubs
+          words={plan.words}
+          y={subY}
+          font={plan.subtitles.font}
+          size={plan.subtitles.size}
+          x={layout.type === "infoGreen" ? (layout.positions ?? 0.5) : 0.5}
+        />
+      )}
       {plan.subtitles.style === "phrase" && <PhraseSubs words={plan.words} y={subY} maxWords={plan.subtitles.maxWords ?? 4} />}
 
       {(plan.sfx ?? []).map((s, i) => (

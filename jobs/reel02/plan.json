@@ -1,0 +1,2107 @@
+{
+ "plan": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "video": "jobs/reel02/cut_keyed.webm",
+  "segments": [
+   {
+    "src": 0,
+    "dur": 62.467
+   }
+  ],
+  "words": [
+   {
+    "w": "ectomorfo",
+    "s": 0.37,
+    "e": 0.75
+   },
+   {
+    "w": "y",
+    "s": 0.75,
+    "e": 0.83
+   },
+   {
+    "w": "no",
+    "s": 0.83,
+    "e": 0.97
+   },
+   {
+    "w": "conseguir",
+    "s": 0.97,
+    "e": 1.19
+   },
+   {
+    "w": "subir",
+    "s": 1.19,
+    "e": 1.39
+   },
+   {
+    "w": "de",
+    "s": 1.39,
+    "e": 1.57
+   },
+   {
+    "w": "peso",
+    "s": 1.57,
+    "e": 1.73
+   },
+   {
+    "w": "tiene",
+    "s": 1.73,
+    "e": 1.97
+   },
+   {
+    "w": "un",
+    "s": 1.97,
+    "e": 2.13
+   },
+   {
+    "w": "nombre",
+    "s": 2.13,
+    "e": 2.25
+   },
+   {
+    "w": "y",
+    "s": 2.25,
+    "e": 2.37
+   },
+   {
+    "w": "se",
+    "s": 2.37,
+    "e": 2.51
+   },
+   {
+    "w": "llama",
+    "s": 2.51,
+    "e": 2.63
+   },
+   {
+    "w": "priorizar",
+    "s": 2.63,
+    "e": 3.15
+   },
+   {
+    "w": "la",
+    "s": 3.15,
+    "e": 3.37
+   },
+   {
+    "w": "proteína.",
+    "s": 3.37,
+    "e": 3.63
+   },
+   {
+    "w": "Este",
+    "s": 3.81,
+    "e": 3.81
+   },
+   {
+    "w": "es",
+    "s": 3.81,
+    "e": 3.95
+   },
+   {
+    "w": "el",
+    "s": 3.95,
+    "e": 4.05
+   },
+   {
+    "w": "peor",
+    "s": 4.05,
+    "e": 4.25
+   },
+   {
+    "w": "error",
+    "s": 4.25,
+    "e": 4.41
+   },
+   {
+    "w": "que",
+    "s": 4.41,
+    "e": 4.63
+   },
+   {
+    "w": "cometen",
+    "s": 4.63,
+    "e": 4.79
+   },
+   {
+    "w": "todos",
+    "s": 4.79,
+    "e": 4.99
+   },
+   {
+    "w": "los",
+    "s": 4.99,
+    "e": 5.11
+   },
+   {
+    "w": "ectomorfos",
+    "s": 5.11,
+    "e": 5.49
+   },
+   {
+    "w": "en",
+    "s": 5.49,
+    "e": 5.61
+   },
+   {
+    "w": "su",
+    "s": 5.61,
+    "e": 5.75
+   },
+   {
+    "w": "dieta.",
+    "s": 5.75,
+    "e": 5.91
+   },
+   {
+    "w": "Se",
+    "s": 6.05,
+    "e": 6.13
+   },
+   {
+    "w": "creen",
+    "s": 6.13,
+    "e": 6.35
+   },
+   {
+    "w": "que",
+    "s": 6.35,
+    "e": 6.47
+   },
+   {
+    "w": "cuanto",
+    "s": 6.47,
+    "e": 6.69
+   },
+   {
+    "w": "más",
+    "s": 6.69,
+    "e": 6.85
+   },
+   {
+    "w": "proteína",
+    "s": 6.85,
+    "e": 7.15
+   },
+   {
+    "w": "mejor",
+    "s": 7.15,
+    "e": 7.35
+   },
+   {
+    "w": "se",
+    "s": 7.35,
+    "e": 7.57
+   },
+   {
+    "w": "recuperan",
+    "s": 7.57,
+    "e": 7.93
+   },
+   {
+    "w": "y",
+    "s": 7.93,
+    "e": 8.11
+   },
+   {
+    "w": "más",
+    "s": 8.11,
+    "e": 8.25
+   },
+   {
+    "w": "masa",
+    "s": 8.25,
+    "e": 8.43
+   },
+   {
+    "w": "muscular",
+    "s": 8.43,
+    "e": 8.67
+   },
+   {
+    "w": "construyen",
+    "s": 8.67,
+    "e": 9.13
+   },
+   {
+    "w": "después",
+    "s": 9.13,
+    "e": 9.37
+   },
+   {
+    "w": "de",
+    "s": 9.37,
+    "e": 9.49
+   },
+   {
+    "w": "entrenar.",
+    "s": 9.49,
+    "e": 9.83
+   },
+   {
+    "w": "Pero",
+    "s": 9.93,
+    "e": 10.03
+   },
+   {
+    "w": "esto",
+    "s": 10.03,
+    "e": 10.15
+   },
+   {
+    "w": "es",
+    "s": 10.15,
+    "e": 10.29
+   },
+   {
+    "w": "un",
+    "s": 10.29,
+    "e": 10.35
+   },
+   {
+    "w": "error",
+    "s": 10.35,
+    "e": 10.51
+   },
+   {
+    "w": "garrafal.",
+    "s": 10.51,
+    "e": 10.95
+   },
+   {
+    "w": "Lo",
+    "s": 11.11,
+    "e": 11.25
+   },
+   {
+    "w": "único",
+    "s": 11.25,
+    "e": 11.43
+   },
+   {
+    "w": "que",
+    "s": 11.43,
+    "e": 11.59
+   },
+   {
+    "w": "logra",
+    "s": 11.59,
+    "e": 11.77
+   },
+   {
+    "w": "la",
+    "s": 11.77,
+    "e": 11.99
+   },
+   {
+    "w": "proteína",
+    "s": 11.99,
+    "e": 12.21
+   },
+   {
+    "w": "en",
+    "s": 12.21,
+    "e": 12.35
+   },
+   {
+    "w": "exceso",
+    "s": 12.35,
+    "e": 12.71
+   },
+   {
+    "w": "es",
+    "s": 12.71,
+    "e": 12.93
+   },
+   {
+    "w": "saciarte",
+    "s": 12.93,
+    "e": 13.29
+   },
+   {
+    "w": "demasiado",
+    "s": 13.29,
+    "e": 13.67
+   },
+   {
+    "w": "después",
+    "s": 13.67,
+    "e": 13.87
+   },
+   {
+    "w": "de",
+    "s": 13.87,
+    "e": 14.03
+   },
+   {
+    "w": "cada",
+    "s": 14.03,
+    "e": 14.15
+   },
+   {
+    "w": "comida,",
+    "s": 14.15,
+    "e": 14.39
+   },
+   {
+    "w": "quedar",
+    "s": 14.55,
+    "e": 14.73
+   },
+   {
+    "w": "inflamado",
+    "s": 14.73,
+    "e": 15.23
+   },
+   {
+    "w": "y",
+    "s": 15.23,
+    "e": 15.37
+   },
+   {
+    "w": "no",
+    "s": 15.37,
+    "e": 15.53
+   },
+   {
+    "w": "lograr",
+    "s": 15.53,
+    "e": 15.79
+   },
+   {
+    "w": "aportar",
+    "s": 15.79,
+    "e": 16.21
+   },
+   {
+    "w": "calorías",
+    "s": 16.21,
+    "e": 16.83
+   },
+   {
+    "w": "del",
+    "s": 16.83,
+    "e": 16.99
+   },
+   {
+    "w": "resto",
+    "s": 16.99,
+    "e": 17.23
+   },
+   {
+    "w": "de",
+    "s": 17.23,
+    "e": 17.35
+   },
+   {
+    "w": "macronutrientes.",
+    "s": 17.35,
+    "e": 17.85
+   },
+   {
+    "w": "Cada",
+    "s": 17.967,
+    "e": 18.167
+   },
+   {
+    "w": "gramo",
+    "s": 18.147,
+    "e": 18.487
+   },
+   {
+    "w": "de",
+    "s": 18.487,
+    "e": 18.667
+   },
+   {
+    "w": "proteína",
+    "s": 18.667,
+    "e": 18.927
+   },
+   {
+    "w": "extra",
+    "s": 18.927,
+    "e": 19.167
+   },
+   {
+    "w": "que",
+    "s": 19.167,
+    "e": 19.427
+   },
+   {
+    "w": "consumís",
+    "s": 19.427,
+    "e": 19.627
+   },
+   {
+    "w": "en",
+    "s": 19.627,
+    "e": 19.707
+   },
+   {
+    "w": "tu",
+    "s": 19.707,
+    "e": 19.807
+   },
+   {
+    "w": "dieta",
+    "s": 19.807,
+    "e": 19.987
+   },
+   {
+    "w": "es",
+    "s": 19.987,
+    "e": 20.227
+   },
+   {
+    "w": "un",
+    "s": 20.227,
+    "e": 20.407
+   },
+   {
+    "w": "gramo",
+    "s": 20.407,
+    "e": 20.627
+   },
+   {
+    "w": "menos",
+    "s": 20.627,
+    "e": 20.807
+   },
+   {
+    "w": "de",
+    "s": 20.807,
+    "e": 20.987
+   },
+   {
+    "w": "carbohidratos",
+    "s": 20.987,
+    "e": 21.307
+   },
+   {
+    "w": "y",
+    "s": 21.307,
+    "e": 21.467
+   },
+   {
+    "w": "un",
+    "s": 21.467,
+    "e": 21.527
+   },
+   {
+    "w": "gramo",
+    "s": 21.527,
+    "e": 21.727
+   },
+   {
+    "w": "menos",
+    "s": 21.727,
+    "e": 21.947
+   },
+   {
+    "w": "de",
+    "s": 21.947,
+    "e": 22.187
+   },
+   {
+    "w": "grasas.",
+    "s": 22.187,
+    "e": 22.507
+   },
+   {
+    "w": "Realmente",
+    "s": 22.507,
+    "e": 22.967
+   },
+   {
+    "w": "los",
+    "s": 22.967,
+    "e": 23.187
+   },
+   {
+    "w": "carbohidratos",
+    "s": 23.187,
+    "e": 23.587
+   },
+   {
+    "w": "y",
+    "s": 23.587,
+    "e": 23.787
+   },
+   {
+    "w": "las",
+    "s": 23.787,
+    "e": 23.967
+   },
+   {
+    "w": "grasas",
+    "s": 23.967,
+    "e": 24.267
+   },
+   {
+    "w": "son",
+    "s": 24.267,
+    "e": 24.507
+   },
+   {
+    "w": "los",
+    "s": 24.507,
+    "e": 24.647
+   },
+   {
+    "w": "macronutrientes",
+    "s": 24.647,
+    "e": 25.127
+   },
+   {
+    "w": "más",
+    "s": 25.127,
+    "e": 25.427
+   },
+   {
+    "w": "importantes",
+    "s": 25.427,
+    "e": 25.827
+   },
+   {
+    "w": "por",
+    "s": 25.827,
+    "e": 26.087
+   },
+   {
+    "w": "aporte",
+    "s": 26.087,
+    "e": 26.387
+   },
+   {
+    "w": "calórico",
+    "s": 26.387,
+    "e": 26.827
+   },
+   {
+    "w": "y",
+    "s": 26.827,
+    "e": 27.047
+   },
+   {
+    "w": "por",
+    "s": 27.047,
+    "e": 27.307
+   },
+   {
+    "w": "mejora",
+    "s": 27.307,
+    "e": 27.627
+   },
+   {
+    "w": "en",
+    "s": 27.627,
+    "e": 27.707
+   },
+   {
+    "w": "tu",
+    "s": 27.707,
+    "e": 27.807
+   },
+   {
+    "w": "rendimiento.",
+    "s": 27.807,
+    "e": 28.367
+   },
+   {
+    "w": "Y",
+    "s": 28.427,
+    "e": 28.507
+   },
+   {
+    "w": "es",
+    "s": 28.507,
+    "e": 28.627
+   },
+   {
+    "w": "que",
+    "s": 28.627,
+    "e": 28.687
+   },
+   {
+    "w": "lo",
+    "s": 28.687,
+    "e": 28.827
+   },
+   {
+    "w": "primero",
+    "s": 28.827,
+    "e": 29.027
+   },
+   {
+    "w": "que",
+    "s": 29.027,
+    "e": 29.107
+   },
+   {
+    "w": "vas",
+    "s": 29.107,
+    "e": 29.247
+   },
+   {
+    "w": "a",
+    "s": 29.247,
+    "e": 29.287
+   },
+   {
+    "w": "notar",
+    "s": 29.287,
+    "e": 29.527
+   },
+   {
+    "w": "cuando",
+    "s": 29.527,
+    "e": 29.707
+   },
+   {
+    "w": "priorices",
+    "s": 29.707,
+    "e": 30.007
+   },
+   {
+    "w": "carbohidratos",
+    "s": 30.007,
+    "e": 30.387
+   },
+   {
+    "w": "en",
+    "s": 30.387,
+    "e": 30.507
+   },
+   {
+    "w": "tu",
+    "s": 30.507,
+    "e": 30.627
+   },
+   {
+    "w": "dieta",
+    "s": 30.627,
+    "e": 30.747
+   },
+   {
+    "w": "es",
+    "s": 30.747,
+    "e": 30.887
+   },
+   {
+    "w": "que",
+    "s": 30.887,
+    "e": 30.947
+   },
+   {
+    "w": "tus",
+    "s": 30.947,
+    "e": 31.087
+   },
+   {
+    "w": "repeticiones",
+    "s": 31.087,
+    "e": 31.587
+   },
+   {
+    "w": "y",
+    "s": 31.587,
+    "e": 31.787
+   },
+   {
+    "w": "tus",
+    "s": 31.787,
+    "e": 31.947
+   },
+   {
+    "w": "cargas",
+    "s": 31.947,
+    "e": 32.207
+   },
+   {
+    "w": "empiezan",
+    "s": 32.207,
+    "e": 32.527
+   },
+   {
+    "w": "a",
+    "s": 32.527,
+    "e": 32.627
+   },
+   {
+    "w": "subir",
+    "s": 32.627,
+    "e": 32.767
+   },
+   {
+    "w": "semana",
+    "s": 32.767,
+    "e": 33.107
+   },
+   {
+    "w": "a",
+    "s": 33.107,
+    "e": 33.147
+   },
+   {
+    "w": "semana",
+    "s": 33.147,
+    "e": 33.487
+   },
+   {
+    "w": "mucho",
+    "s": 33.487,
+    "e": 33.767
+   },
+   {
+    "w": "más",
+    "s": 33.767,
+    "e": 33.987
+   },
+   {
+    "w": "fácil.",
+    "s": 33.987,
+    "e": 34.2
+   },
+   {
+    "w": "Además",
+    "s": 34.29,
+    "e": 34.55
+   },
+   {
+    "w": "de",
+    "s": 34.55,
+    "e": 34.67
+   },
+   {
+    "w": "eso,",
+    "s": 34.67,
+    "e": 34.73
+   },
+   {
+    "w": "al",
+    "s": 34.77,
+    "e": 34.89
+   },
+   {
+    "w": "priorizar",
+    "s": 34.89,
+    "e": 35.23
+   },
+   {
+    "w": "grasas",
+    "s": 35.23,
+    "e": 35.51
+   },
+   {
+    "w": "las",
+    "s": 35.51,
+    "e": 35.69
+   },
+   {
+    "w": "comidas",
+    "s": 35.69,
+    "e": 35.91
+   },
+   {
+    "w": "se",
+    "s": 35.91,
+    "e": 36.07
+   },
+   {
+    "w": "vuelven",
+    "s": 36.07,
+    "e": 36.23
+   },
+   {
+    "w": "muchos",
+    "s": 36.23,
+    "e": 36.49
+   },
+   {
+    "w": "más",
+    "s": 36.49,
+    "e": 36.71
+   },
+   {
+    "w": "palatables",
+    "s": 36.71,
+    "e": 37.15
+   },
+   {
+    "w": "y",
+    "s": 37.15,
+    "e": 37.39
+   },
+   {
+    "w": "aportan",
+    "s": 37.39,
+    "e": 37.73
+   },
+   {
+    "w": "muchos",
+    "s": 37.73,
+    "e": 37.97
+   },
+   {
+    "w": "más",
+    "s": 37.97,
+    "e": 38.17
+   },
+   {
+    "w": "calorías",
+    "s": 38.17,
+    "e": 38.59
+   },
+   {
+    "w": "que",
+    "s": 38.59,
+    "e": 38.87
+   },
+   {
+    "w": "si",
+    "s": 38.87,
+    "e": 39.03
+   },
+   {
+    "w": "priorizaras",
+    "s": 39.03,
+    "e": 39.43
+   },
+   {
+    "w": "solo",
+    "s": 39.43,
+    "e": 39.75
+   },
+   {
+    "w": "proteínas",
+    "s": 39.75,
+    "e": 40.37
+   },
+   {
+    "w": "y",
+    "s": 40.37,
+    "e": 40.57
+   },
+   {
+    "w": "comieras",
+    "s": 40.57,
+    "e": 40.95
+   },
+   {
+    "w": "desayunos",
+    "s": 40.95,
+    "e": 41.31
+   },
+   {
+    "w": "como",
+    "s": 41.31,
+    "e": 41.51
+   },
+   {
+    "w": "este.",
+    "s": 41.51,
+    "e": 41.737
+   },
+   {
+    "w": "1",
+    "s": 42.237,
+    "e": 42.557
+   },
+   {
+    "w": ",6",
+    "s": 42.557,
+    "e": 43.577
+   },
+   {
+    "w": "gramos",
+    "s": 43.577,
+    "e": 43.877
+   },
+   {
+    "w": "por",
+    "s": 43.877,
+    "e": 44.077
+   },
+   {
+    "w": "kilogramo",
+    "s": 44.077,
+    "e": 44.477
+   },
+   {
+    "w": "de",
+    "s": 44.477,
+    "e": 44.557
+   },
+   {
+    "w": "peso",
+    "s": 44.557,
+    "e": 44.697
+   },
+   {
+    "w": "corporal",
+    "s": 44.697,
+    "e": 45.017
+   },
+   {
+    "w": "de",
+    "s": 45.017,
+    "e": 45.277
+   },
+   {
+    "w": "proteína",
+    "s": 45.277,
+    "e": 45.517
+   },
+   {
+    "w": "ya",
+    "s": 45.517,
+    "e": 45.757
+   },
+   {
+    "w": "es",
+    "s": 45.757,
+    "e": 45.857
+   },
+   {
+    "w": "comer",
+    "s": 45.857,
+    "e": 46.037
+   },
+   {
+    "w": "en",
+    "s": 46.037,
+    "e": 46.277
+   },
+   {
+    "w": "exceso.",
+    "s": 46.277,
+    "e": 46.477
+   },
+   {
+    "w": "realmente",
+    "s": 46.727,
+    "e": 47.807
+   },
+   {
+    "w": "tu",
+    "s": 47.807,
+    "e": 47.967
+   },
+   {
+    "w": "cuerpo",
+    "s": 47.967,
+    "e": 48.127
+   },
+   {
+    "w": "va",
+    "s": 48.127,
+    "e": 48.307
+   },
+   {
+    "w": "a",
+    "s": 48.307,
+    "e": 48.567
+   },
+   {
+    "w": "terminar",
+    "s": 48.567,
+    "e": 48.567
+   },
+   {
+    "w": "acumulándola",
+    "s": 48.567,
+    "e": 49.207
+   },
+   {
+    "w": "como",
+    "s": 49.207,
+    "e": 49.407
+   },
+   {
+    "w": "grasa",
+    "s": 49.407,
+    "e": 49.747
+   },
+   {
+    "w": "o",
+    "s": 49.747,
+    "e": 50.087
+   },
+   {
+    "w": "segregándola",
+    "s": 50.087,
+    "e": 50.627
+   },
+   {
+    "w": "en",
+    "s": 50.627,
+    "e": 50.767
+   },
+   {
+    "w": "cosas",
+    "s": 50.767,
+    "e": 50.927
+   },
+   {
+    "w": "como",
+    "s": 50.927,
+    "e": 51.147
+   },
+   {
+    "w": "la",
+    "s": 51.147,
+    "e": 51.247
+   },
+   {
+    "w": "orina",
+    "s": 51.247,
+    "e": 51.407
+   },
+   {
+    "w": "o",
+    "s": 51.407,
+    "e": 51.507
+   },
+   {
+    "w": "el",
+    "s": 51.507,
+    "e": 51.607
+   },
+   {
+    "w": "sudor.",
+    "s": 51.607,
+    "e": 51.807
+   },
+   {
+    "w": "te",
+    "s": 52.827,
+    "e": 52.967
+   },
+   {
+    "w": "van",
+    "s": 52.967,
+    "e": 53.027
+   },
+   {
+    "w": "a",
+    "s": 53.027,
+    "e": 53.087
+   },
+   {
+    "w": "aportar",
+    "s": 53.087,
+    "e": 53.327
+   },
+   {
+    "w": "los",
+    "s": 53.327,
+    "e": 53.467
+   },
+   {
+    "w": "carbohidratos",
+    "s": 53.467,
+    "e": 53.827
+   },
+   {
+    "w": "van",
+    "s": 53.827,
+    "e": 54.027
+   },
+   {
+    "w": "a",
+    "s": 54.027,
+    "e": 54.107
+   },
+   {
+    "w": "servir",
+    "s": 54.107,
+    "e": 54.287
+   },
+   {
+    "w": "realmente",
+    "s": 54.287,
+    "e": 54.607
+   },
+   {
+    "w": "como",
+    "s": 54.607,
+    "e": 54.847
+   },
+   {
+    "w": "combustible",
+    "s": 54.847,
+    "e": 55.227
+   },
+   {
+    "w": "para",
+    "s": 55.227,
+    "e": 55.447
+   },
+   {
+    "w": "mejorar",
+    "s": 55.447,
+    "e": 55.707
+   },
+   {
+    "w": "tu",
+    "s": 55.707,
+    "e": 55.827
+   },
+   {
+    "w": "rendimiento",
+    "s": 55.827,
+    "e": 56.287
+   },
+   {
+    "w": "y",
+    "s": 56.287,
+    "e": 56.507
+   },
+   {
+    "w": "para",
+    "s": 56.507,
+    "e": 56.747
+   },
+   {
+    "w": "recuperarte",
+    "s": 56.747,
+    "e": 57.087
+   },
+   {
+    "w": "después",
+    "s": 57.087,
+    "e": 57.327
+   },
+   {
+    "w": "de",
+    "s": 57.327,
+    "e": 57.427
+   },
+   {
+    "w": "las",
+    "s": 57.427,
+    "e": 57.547
+   },
+   {
+    "w": "sesiones",
+    "s": 57.547,
+    "e": 57.787
+   },
+   {
+    "w": "de",
+    "s": 57.787,
+    "e": 57.907
+   },
+   {
+    "w": "entrenamiento.",
+    "s": 57.907,
+    "e": 58.107
+   },
+   {
+    "w": "comenta",
+    "s": 58.423,
+    "e": 58.663
+   },
+   {
+    "w": "a",
+    "s": 58.663,
+    "e": 58.763
+   },
+   {
+    "w": "CARBO",
+    "s": 58.763,
+    "e": 58.903
+   },
+   {
+    "w": "si",
+    "s": 58.903,
+    "e": 59.023
+   },
+   {
+    "w": "querés",
+    "s": 59.023,
+    "e": 59.203
+   },
+   {
+    "w": "recibir",
+    "s": 59.203,
+    "e": 59.403
+   },
+   {
+    "w": "una",
+    "s": 59.403,
+    "e": 59.543
+   },
+   {
+    "w": "lista",
+    "s": 59.543,
+    "e": 59.703
+   },
+   {
+    "w": "de",
+    "s": 59.703,
+    "e": 59.903
+   },
+   {
+    "w": "30",
+    "s": 59.903,
+    "e": 60.063
+   },
+   {
+    "w": "recetas",
+    "s": 60.063,
+    "e": 60.403
+   },
+   {
+    "w": "de",
+    "s": 60.403,
+    "e": 60.543
+   },
+   {
+    "w": "más",
+    "s": 60.543,
+    "e": 60.623
+   },
+   {
+    "w": "de",
+    "s": 60.623,
+    "e": 60.823
+   },
+   {
+    "w": "700",
+    "s": 60.823,
+    "e": 61.103
+   },
+   {
+    "w": "calorías",
+    "s": 61.103,
+    "e": 61.443
+   },
+   {
+    "w": "que",
+    "s": 61.443,
+    "e": 61.623
+   },
+   {
+    "w": "priorizan",
+    "s": 61.623,
+    "e": 61.903
+   },
+   {
+    "w": "carbohidratos.",
+    "s": 61.903,
+    "e": 62.323
+   }
+  ],
+  "subtitles": {
+   "style": "word",
+   "font": "montserrat",
+   "size": 58,
+   "y": 0.83
+  },
+  "layout": {
+   "type": "infoGreen",
+   "scale": 0.7,
+   "positions": [
+    {
+     "at": 0,
+     "x": 0.5
+    },
+    {
+     "at": 3.8,
+     "x": 0.67
+    },
+    {
+     "at": 11.1,
+     "x": 0.33
+    },
+    {
+     "at": 17.95,
+     "x": 0.5
+    },
+    {
+     "at": 22.51,
+     "x": 0.67
+    },
+    {
+     "at": 28.41,
+     "x": 0.33
+    },
+    {
+     "at": 34.26,
+     "x": 0.5
+    },
+    {
+     "at": 41.66,
+     "x": 0.67
+    },
+    {
+     "at": 46.63,
+     "x": 0.33
+    },
+    {
+     "at": 51.93,
+     "x": 0.5
+    },
+    {
+     "at": 58.43,
+     "x": 0.5
+    }
+   ]
+  },
+  "overlays": [
+   {
+    "kind": "stepper",
+    "from": 3.8,
+    "to": 11.1,
+    "steps": [
+     "El error",
+     "El efecto",
+     "La solución",
+     "Tu límite"
+    ],
+    "active": 0,
+    "color": "red",
+    "intro": true
+   },
+   {
+    "kind": "stepper",
+    "from": 11.1,
+    "to": 22.51,
+    "steps": [
+     "El error",
+     "El efecto",
+     "La solución",
+     "Tu límite"
+    ],
+    "active": 1,
+    "color": "red",
+    "intro": false
+   },
+   {
+    "kind": "stepper",
+    "from": 22.51,
+    "to": 41.66,
+    "steps": [
+     "El error",
+     "El efecto",
+     "La solución",
+     "Tu límite"
+    ],
+    "active": 2,
+    "color": "green",
+    "intro": false
+   },
+   {
+    "kind": "stepper",
+    "from": 41.66,
+    "to": 51.93,
+    "steps": [
+     "El error",
+     "El efecto",
+     "La solución",
+     "Tu límite"
+    ],
+    "active": 3,
+    "color": "blue",
+    "intro": false
+   },
+   {
+    "kind": "photo",
+    "from": 0,
+    "to": 3.8,
+    "src": "assets/fotos/antes-04-selfie-sin-remera.jpg",
+    "x": 0.29,
+    "y": 0.22,
+    "w": 0.34,
+    "h": 0.25,
+    "label": "Ectomorfo",
+    "color": "gray",
+    "rotate": -3
+   },
+   {
+    "kind": "sticker",
+    "from": 0.9,
+    "to": 3.8,
+    "src": "assets/fotos/recortes/despues-01-calzoncillo-abs.png",
+    "x": 0.73,
+    "y": 0.25,
+    "h": 0.33,
+    "outline": false
+   },
+   {
+    "kind": "chip",
+    "from": 2.45,
+    "to": 3.8,
+    "text": "Priorizar la proteína",
+    "color": "red",
+    "size": "xl",
+    "y": 0.45,
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 3.85,
+    "to": 11.1,
+    "text": "El peor error",
+    "color": "red",
+    "size": "lg",
+    "y": 0.17,
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 4.6,
+    "to": 11.1,
+    "text": "Todos los ectomorfos",
+    "color": "gray",
+    "size": "md",
+    "y": 0.225,
+    "x": 0.5
+   },
+   {
+    "kind": "flow",
+    "from": 6.4,
+    "to": 11.1,
+    "y": 0.37,
+    "size": 105,
+    "items": [
+     {
+      "icon": "shaker",
+      "color": "red",
+      "label": "Más proteína",
+      "at": 6.6
+     },
+     {
+      "icon": "muscle",
+      "color": "green",
+      "label": "¿Más músculo?",
+      "at": 8.2
+     }
+    ]
+   },
+   {
+    "kind": "icon",
+    "from": 10.2,
+    "to": 11.1,
+    "icon": "cross",
+    "color": "red",
+    "x": 0.5,
+    "y": 0.355,
+    "size": 230,
+    "card": false
+   },
+   {
+    "kind": "chip",
+    "from": 10.3,
+    "to": 11.1,
+    "text": "Error garrafal",
+    "color": "red",
+    "size": "lg",
+    "y": 0.5,
+    "x": 0.5
+   },
+   {
+    "kind": "panel",
+    "from": 11.2,
+    "to": 17.95,
+    "title": "Proteína en exceso",
+    "y": 0.285,
+    "h": 0.215,
+    "size": 84,
+    "items": [
+     {
+      "icon": "stomach",
+      "color": "red",
+      "label": "Muy lleno",
+      "at": 12.9
+     },
+     {
+      "icon": "warning",
+      "color": "orange",
+      "label": "Inflamado",
+      "at": 14.7
+     },
+     {
+      "icon": "chartDown",
+      "color": "red",
+      "label": "Menos calorías",
+      "at": 16.1
+     }
+    ]
+   },
+   {
+    "kind": "chip",
+    "from": 17.66,
+    "to": 22.51,
+    "text": "Cada gramo extra de proteína",
+    "color": "red",
+    "size": "lg",
+    "y": 0.16,
+    "x": 0.5
+   },
+   {
+    "kind": "bars",
+    "from": 17.96,
+    "to": 22.51,
+    "y": 0.34,
+    "h": 0.2,
+    "w": 0.84,
+    "items": [
+     {
+      "label": "Proteína",
+      "color": "red",
+      "from": 0.45,
+      "to": 0.85,
+      "at": 18.96,
+      "tag": "+1 g"
+     },
+     {
+      "label": "Carbos",
+      "color": "orange",
+      "from": 0.7,
+      "to": 0.38,
+      "at": 20.86,
+      "tag": "−1 g"
+     },
+     {
+      "label": "Grasas",
+      "color": "yellow",
+      "from": 0.55,
+      "to": 0.28,
+      "at": 21.76,
+      "tag": "−1 g"
+     }
+    ]
+   },
+   {
+    "kind": "chip",
+    "from": 22.56,
+    "to": 28.41,
+    "text": "Los más importantes",
+    "color": "green",
+    "size": "lg",
+    "y": 0.16,
+    "x": 0.5
+   },
+   {
+    "kind": "icon",
+    "from": 23.16,
+    "to": 28.41,
+    "icon": "rice",
+    "color": "orange",
+    "x": 0.3,
+    "y": 0.29,
+    "label": "Carbohidratos",
+    "size": 110
+   },
+   {
+    "kind": "icon",
+    "from": 23.96,
+    "to": 28.41,
+    "icon": "drop",
+    "color": "yellow",
+    "x": 0.7,
+    "y": 0.29,
+    "label": "Grasas",
+    "size": 110
+   },
+   {
+    "kind": "meter",
+    "from": 26.06,
+    "to": 28.41,
+    "mode": "fill",
+    "y": 0.45,
+    "w": 0.8,
+    "label": "Calorías",
+    "value": 0.9,
+    "color": "orange"
+   },
+   {
+    "kind": "meter",
+    "from": 27.26,
+    "to": 28.41,
+    "mode": "fill",
+    "y": 0.51,
+    "w": 0.8,
+    "label": "Rendimiento",
+    "value": 0.85,
+    "color": "green"
+   },
+   {
+    "kind": "chip",
+    "from": 28.56,
+    "to": 34.26,
+    "text": "Priorizando carbos",
+    "color": "orange",
+    "size": "lg",
+    "y": 0.16,
+    "x": 0.5
+   },
+   {
+    "kind": "curve",
+    "from": 30.86,
+    "to": 34.26,
+    "shape": "rise",
+    "shape2": "flat",
+    "color": "green",
+    "axis": "Cargas",
+    "y": 0.33,
+    "w": 0.74,
+    "h": 0.14,
+    "draw": 2.2
+   },
+   {
+    "kind": "chip",
+    "from": 31.66,
+    "to": 34.26,
+    "text": "Repeticiones y cargas",
+    "color": "green",
+    "size": "sm",
+    "y": 0.235,
+    "x": 0.66
+   },
+   {
+    "kind": "chip",
+    "from": 32.76,
+    "to": 34.26,
+    "text": "Semana a semana",
+    "color": "green",
+    "size": "md",
+    "y": 0.46,
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 34.56,
+    "to": 41.66,
+    "text": "Priorizando grasas",
+    "color": "yellow",
+    "size": "lg",
+    "y": 0.16,
+    "x": 0.5
+   },
+   {
+    "kind": "icon",
+    "from": 36.66,
+    "to": 39.66,
+    "icon": "heart",
+    "color": "red",
+    "x": 0.3,
+    "y": 0.3,
+    "label": "Más ricas",
+    "size": 110
+   },
+   {
+    "kind": "icon",
+    "from": 38.06,
+    "to": 39.66,
+    "icon": "fire",
+    "color": "orange",
+    "x": 0.7,
+    "y": 0.3,
+    "label": "Más calorías",
+    "size": 110
+   },
+   {
+    "kind": "photo",
+    "from": 39.71,
+    "to": 41.66,
+    "src": "assets/banco/huevos_revueltos.jpg",
+    "x": 0.5,
+    "y": 0.32,
+    "w": 0.4,
+    "h": 0.2,
+    "label": "Solo proteína",
+    "color": "red",
+    "cross": 41.16
+   },
+   {
+    "kind": "chip",
+    "from": 41.66,
+    "to": 46.63,
+    "text": "Tu rango de proteína",
+    "color": "blue",
+    "size": "lg",
+    "y": 0.16,
+    "x": 0.5
+   },
+   {
+    "kind": "bigNumber",
+    "from": 41.73,
+    "to": 46.63,
+    "value": 0,
+    "text": "1,2 – 1,6",
+    "y": 0.27,
+    "size": 150
+   },
+   {
+    "kind": "chip",
+    "from": 43.63,
+    "to": 46.63,
+    "text": "gramos por kilo de peso",
+    "color": "gray",
+    "size": "md",
+    "y": 0.345,
+    "x": 0.5
+   },
+   {
+    "kind": "meter",
+    "from": 44.43,
+    "to": 46.63,
+    "mode": "gradient",
+    "reverse": true,
+    "y": 0.43,
+    "w": 0.78,
+    "markers": [
+     {
+      "at": 0.25,
+      "color": "green",
+      "label": "Suficiente"
+     },
+     {
+      "at": 0.9,
+      "color": "red",
+      "label": "Exceso",
+      "delay": 1.7
+     }
+    ]
+   },
+   {
+    "kind": "panel",
+    "from": 46.73,
+    "to": 51.93,
+    "title": "Proteína de más",
+    "y": 0.285,
+    "h": 0.215,
+    "size": 84,
+    "items": [
+     {
+      "icon": "shaker",
+      "color": "red",
+      "label": "Exceso",
+      "at": 47.03
+     },
+     {
+      "icon": "drop",
+      "color": "yellow",
+      "label": "Grasa",
+      "at": 49.33
+     },
+     {
+      "icon": "drop",
+      "color": "teal",
+      "label": "Orina y sudor",
+      "at": 51.23
+     }
+    ]
+   },
+   {
+    "kind": "panel",
+    "from": 52.03,
+    "to": 58.43,
+    "title": "Carbohidratos",
+    "y": 0.285,
+    "h": 0.215,
+    "size": 84,
+    "items": [
+     {
+      "icon": "rice",
+      "color": "orange",
+      "label": "Glucosa",
+      "at": 52.83
+     },
+     {
+      "icon": "bolt",
+      "color": "yellow",
+      "label": "Combustible",
+      "at": 54.93
+     },
+     {
+      "icon": "batteryFull",
+      "color": "green",
+      "label": "Recuperación",
+      "at": 56.83
+     }
+    ]
+   },
+   {
+    "kind": "chip",
+    "from": 55.73,
+    "to": 58.43,
+    "text": "Más rendimiento",
+    "color": "green",
+    "size": "md",
+    "y": 0.49,
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 58.48,
+    "to": 62.47,
+    "text": "Comentá CARBO",
+    "color": "blue",
+    "size": "xl",
+    "y": 0.15,
+    "x": 0.5
+   },
+   {
+    "kind": "resourceCover",
+    "from": 59.13,
+    "to": 62.47,
+    "x": 0.3,
+    "y": 0.385,
+    "w": 0.3,
+    "kicker": "RECETARIO PDF",
+    "big": "30",
+    "title": "RECETAS",
+    "pill": "DE +700 KCAL",
+    "subtitle": "PARA SUBIR DE PESO",
+    "images": [
+     "assets/banco/tostada_francesa_banana_mani.jpg",
+     "assets/banco/spaghetti_bolognesa.jpg"
+    ]
+   },
+   {
+    "kind": "bigNumber",
+    "from": 59.83,
+    "to": 62.47,
+    "value": 30,
+    "start": 0,
+    "x": 0.71,
+    "y": 0.29,
+    "size": 170,
+    "color": "orange"
+   },
+   {
+    "kind": "chip",
+    "from": 60.13,
+    "to": 62.47,
+    "text": "recetas",
+    "color": "orange",
+    "size": "lg",
+    "y": 0.375,
+    "x": 0.71
+   },
+   {
+    "kind": "chip",
+    "from": 60.83,
+    "to": 62.47,
+    "text": "de +700 calorías",
+    "color": "green",
+    "size": "md",
+    "y": 0.44,
+    "x": 0.71
+   }
+  ],
+  "sfx": [
+   {
+    "src": "assets/sfx/zoom_in.wav",
+    "at": 0,
+    "volume": 0.3
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 0.9,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 2.6,
+    "volume": 0.045
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 6.6,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 8.2,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 10.25,
+    "volume": 0.045
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 12.9,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 14.7,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 16.1,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 20.96,
+    "volume": 0.04
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 21.86,
+    "volume": 0.04
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 23.16,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 23.96,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 26.16,
+    "volume": 0.12
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 27.36,
+    "volume": 0.12
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 32.86,
+    "volume": 0.12
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 36.66,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 38.06,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 39.71,
+    "volume": 0.12
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 41.16,
+    "volume": 0.045
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 41.73,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 46.18,
+    "volume": 0.045
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 47.03,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 49.33,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 51.23,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 52.83,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 54.93,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 55.83,
+    "volume": 0.12
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 56.83,
+    "volume": 0.1
+   },
+   {
+    "src": "assets/sfx/zoom_in.wav",
+    "at": 58.48,
+    "volume": 0.18
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 60.93,
+    "volume": 0.12
+   }
+  ],
+  "music": {
+   "src": "assets/musica/circadian-rhythm-instrumental.mp3",
+   "volume": 0.15
+  },
+  "source_segments": [
+   {
+    "src": 0.11,
+    "dur": 17.95
+   },
+   {
+    "src": 22.02,
+    "dur": 10.38
+   },
+   {
+    "src": 41.42,
+    "dur": 5.81
+   },
+   {
+    "src": 52.55,
+    "dur": 7.44
+   },
+   {
+    "src": 79.41,
+    "dur": 4.89
+   },
+   {
+    "src": 90.55,
+    "dur": 5.28
+   },
+   {
+    "src": 106.18,
+    "dur": 6.45
+   },
+   {
+    "src": 115.15,
+    "dur": 4.12
+   }
+  ],
+  "seg_bounds": [
+   0.0,
+   17.967,
+   28.367,
+   34.2,
+   41.667,
+   46.567,
+   51.867,
+   58.333
+  ]
+ }
+}

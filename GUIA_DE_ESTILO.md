@@ -128,3 +128,25 @@ Componentes disponibles en `remotion-editor/src/Reel.tsx` (overlays del plan):
 `label` (caja roja/verde FLACO CON +30 / AUMENTA DE PESO), `redX`, `cta` (“PALABRA” + emoji con tipeo y parpadeo).
 Layouts: `full`, `splitTop` (F2), `tierList` (F7), `sideBySide` (F5). Subtítulos: `word` (estilo A) o `phrase` (estilo B).
 Pendiente si se necesita: recorte de la persona en video (F4/F10 sin green screen real) — se puede hacer con rembg cuadro a cuadro (lento) o grabando con fondo verde.
+
+## 9. F11 – Infografía green screen (nuevo, reel02)
+Basado en el ejemplo que mandó el usuario (estilo "lámina explicativa"): **fondo claro tipo papel** con pliegues suaves, él **recortado abajo** (~40 % del alto) y cambiando de lado (izq./centro/der.) en seco entre secciones, y **gráficos limpios arriba** que se construyen a medida que habla.
+- Layout `infoGreen` (`scale` ≈ 0.68, `positions: [{at, x}]`). Chroma key del crudo reel02: verde `0x00A33F`.
+- Overlays (`remotion-editor/src/InfoStyle.tsx`): `chip` (etiqueta blanca, borde negro, sombra dura y punto de color; tamaños xl/lg/md/sm), `stepper` (línea de tiempo por etapas, resalta la activa), `curve` (curva que se dibuja: peak/rise/fall/wave/steady/flat, con eje y comparativa punteada), `icon` (íconos SVG planos en tarjeta), `flow` (ícono → ícono → ícono), `meter` (barra degradé rojo→verde con marcadores, o barra que se llena), `panel` (lámina grande con TÍTULO EN MAYÚSCULAS y flujo dentro), `bigNumber` (número que cuenta), `wash` (lavado de color en cambios de sección).
+- Colores: red orange yellow green blue purple gray teal. Un color por concepto y se mantiene en todo el reel.
+- Sin subtítulos palabra por palabra: las etiquetas resumen cada idea (2–5 palabras). Un elemento nuevo cada 2–4 s.
+- Nuevos (reel02): `photo` (foto en tarjeta con borde negro, etiqueta y `cross`/`check` animados), `bars` (barras verticales que suben/bajan con etiqueta "+1 g"), `meter` con `reverse` (verde → rojo, para "rango ideal → exceso"), `bigNumber` con `decimals` o `text` fijo ("1,2 – 1,6"). Íconos nuevos: `shaker` (proteína), `stomach` (saciedad), `egg` como huevo frito.
+- Estructura usada en reel02 (65 s): gancho sin línea de tiempo (foto "antes" + ícono + etiqueta grande) → `stepper` con 4 etapas (El error / El efecto / La solución / Tu límite) que avanza por sección → cierre y CTA sin stepper ("Comentá PALABRA" + número grande que cuenta).
+- Persona: `scale 0.7`, posiciones 0.33 / 0.5 / 0.67 (con 0.28/0.72 se corta el hombro). Gráficos entre y 0.12 y 0.52.
+- SFX: `click` (0.1) por cada ícono/foto, `error` (0.045) con cruces y "exceso", `correct` (0.12) en mejoras, `zoom_in` en t=0 y en el CTA. Música circadian 0.19 con voz a -20 LUFS.
+- Flujo reel02: `make_plan.py --model medium` → `jobs/reel02/cut.py` (tomas a mano + recorte de silencios) → `render_cut.py reel02 --key 0x00A33F` → `jobs/reel02/overlays.py` → render → `finalize.sh`.
+- Demo con textos de relleno: `jobs/reel02/demo.json` (usa `public/jobs/reel02/demo_keyed.webm`, que se genera con el chroma key de los primeros 12 s del crudo).
+
+### 9.1 Correcciones del usuario sobre reel02 (OBLIGATORIAS en todo green screen)
+Comparando su versión corregida (`reel 2 editado correctamente`, 61,6 s) con nuestro render (65 s):
+1. **Cortes (lo más grave):** quedó una toma cortada a la mitad antes de la buena ("Pasarte del rango de proteína de entre uno…" + "Pasarte de entre 1,2 y 1,6…") y un "cada" suelto. Whisper sobre el audio ya unido NO muestra la repetición (la fusiona). Regla: **antes de render_cut correr `python3 -I scripts/check_takes.py <job>`**, que transcribe cada tramo por separado y marca tomas cortadas ("…"), fragmentos sueltos y tramos que empiezan igual que el anterior. Ante dos arranques de la misma frase, quedarse SOLO con el último completo.
+2. **Hook visual de físico = antes + después SIEMPRE.** Si aparece la foto de antes, en el mismo momento (≤ 1 s después) aparece el después: sticker recortado (`assets/fotos/recortes/despues-*.png`, kind `sticker`, `outline: false`) o foto completa.
+3. **Efectos de sonido:** el `error` y el `correct` sintetizados no le gustan. Usar los que mande el usuario (guardarlos en `assets/sfx/` con el mismo nombre). Pendiente recibir los archivos.
+4. **Música un poco más baja:** reel02 quedó alta en 0.19 (voz -20 LUFS). Usar ~0.15 con voz a -20 LUFS (≈ 10 dB bajo la voz); con voz más baja, bajar en proporción.
+5. **Subtítulos SIEMPRE** (salvo formato crudo hablando a cámara): palabra por palabra, blancos, minúsculas como se habla y con la puntuación, fuente bold geométrica (Montserrat 700, contorno fino oscuro + sombra suave), ~58 px, a la altura del pecho (y ≈ 0.83) y **centrados sobre la persona** (siguen su posición). Plan: `"subtitles": {"style": "word", "font": "montserrat", "size": 58, "y": 0.83}`.
+6. **Portada del recurso en el CTA SIEMPRE:** kind `resourceCover` (tarjeta oscura con borde amarillo con glow: "RECETARIO PDF" / número grande / título / pastilla amarilla "DE +700 KCAL" / subtítulo / 2 fotos de comida del banco). Si el usuario manda una portada, pasarla en `src`. Aparece cuando dice el recurso y queda hasta el final.
