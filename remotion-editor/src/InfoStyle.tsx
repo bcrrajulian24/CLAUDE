@@ -2,7 +2,7 @@
 // limpios arriba (etiquetas con borde negro, línea de tiempo, curvas que se dibujan,
 // íconos en tarjetas, barras). Todos los tiempos de cada elemento son relativos a su `from`.
 import React from "react";
-import { Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
 export const INK = "#141414";
 export const PAPER = "#F3F1EC";
@@ -380,9 +380,27 @@ export const ICONS: Record<string, (c: string) => React.ReactNode> = {
     </>
   ),
   egg: (c) => (
+    // huevo frito: clara irregular + yema
     <>
-      <ellipse cx="50" cy="56" rx="40" ry="30" fill="white" {...S} />
-      <circle cx="50" cy="54" r="15" fill={c} {...S} />
+      <path d="M22 58 C10 44 22 24 40 26 C50 12 74 16 78 32 C92 38 92 60 78 70 C70 86 44 88 34 78 C24 78 16 70 22 58 Z" fill="white" {...S} />
+      <circle cx="52" cy="50" r="15" fill={c === COLORS.red ? COLORS.yellow : c} {...S} />
+    </>
+  ),
+  shaker: (c) => (
+    // vaso mezclador de proteína
+    <>
+      <path d="M34 8 L66 8 L66 20 L34 20 Z" fill={INK} {...S} />
+      <path d="M28 22 L72 22 L66 92 L34 92 Z" fill="white" {...S} />
+      <path d="M30.5 44 L69.5 44 L66 89 L34 89 Z" fill={c} />
+      <path d="M28 22 L72 22 L66 92 L34 92 Z" fill="none" {...S} />
+      <text x="50" y="76" textAnchor="middle" fontFamily="Inter, sans-serif" fontWeight={900} fontSize="26" fill="white">P</text>
+    </>
+  ),
+  stomach: (c) => (
+    // estómago lleno
+    <>
+      <path d="M40 8 L40 28 C24 30 14 46 18 62 C22 82 46 94 66 86 C84 78 90 56 78 44 C70 36 58 40 56 30 L56 8" fill={c} {...S} />
+      <path d="M30 62 C38 70 52 72 64 66" fill="none" {...S} strokeWidth={4} />
     </>
   ),
   meat: (c) => (
@@ -576,7 +594,8 @@ export const Meter: React.FC<{
   color?: string;
   label?: string; // fill: etiqueta a la izquierda
   markers?: { at: number; color?: string; label?: string; delay?: number }[]; // gradient: posiciones 0..1
-}> = ({ x, y, w, mode, value = 1, color, label, markers = [] }) => {
+  reverse?: boolean; // gradient: verde -> rojo (lo bueno a la izquierda)
+}> = ({ x, y, w, mode, value = 1, color, label, markers = [], reverse }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const W = w * width;
@@ -592,7 +611,9 @@ export const Meter: React.FC<{
               inset: 0,
               borderRadius: 99,
               border: `4px solid ${INK}`,
-              background: `linear-gradient(90deg, ${COLORS.red}, ${COLORS.orange} 45%, ${COLORS.yellow} 65%, ${COLORS.green})`,
+              background: reverse
+                ? `linear-gradient(90deg, ${COLORS.green}, ${COLORS.yellow} 40%, ${COLORS.orange} 62%, ${COLORS.red})`
+                : `linear-gradient(90deg, ${COLORS.red}, ${COLORS.orange} 45%, ${COLORS.yellow} 65%, ${COLORS.green})`,
             }}
           />
           {markers.map((m, i) => {
@@ -663,7 +684,20 @@ export const Panel: React.FC<{
 };
 
 // ---------- Número grande que cuenta ----------
-export const BigNumber: React.FC<{ from?: number; to: number; prefix?: string; suffix?: string; color?: string; x: number; y: number; size?: number }> = ({
+export const BigNumber: React.FC<{
+  from?: number;
+  to: number;
+  prefix?: string;
+  suffix?: string;
+  color?: string;
+  x: number;
+  y: number;
+  size?: number;
+  decimals?: number; // decimales con coma (1,2)
+  text?: string; // texto fijo en lugar de contar
+}> = ({
+  decimals = 0,
+  text,
   from = 0,
   to,
   prefix = "",
@@ -676,7 +710,7 @@ export const BigNumber: React.FC<{ from?: number; to: number; prefix?: string; s
   const { width, height } = useVideoConfig();
   const p = usePopAt(0);
   const c = useProg(0, 0.9);
-  const v = Math.round(from + (to - from) * c);
+  const v = text ?? (from + (to - from) * c).toFixed(decimals).replace(".", ",");
   return (
     <div
       style={{
@@ -698,6 +732,118 @@ export const BigNumber: React.FC<{ from?: number; to: number; prefix?: string; s
       {prefix}
       {v}
       {suffix}
+    </div>
+  );
+};
+
+// ---------- Foto en tarjeta (borde negro, sombra dura) con etiqueta y cruz opcional ----------
+export const PhotoTile: React.FC<{
+  src: string;
+  x: number;
+  y: number;
+  w: number;
+  h?: number; // alto en fracción de pantalla (por defecto cuadrada)
+  label?: string;
+  color?: string;
+  cross?: number; // segundos (relativos) en que aparece una cruz roja encima
+  check?: number; // idem, tilde verde
+  rotate?: number;
+}> = ({ src, x, y, w, h, label, color, cross, check, rotate = 0 }) => {
+  const { width, height } = useVideoConfig();
+  const p = usePopAt(0);
+  const pc = usePopAt(cross ?? 9999);
+  const pk = usePopAt(check ?? 9999);
+  const W = w * width;
+  const H = h ? h * height : W;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: x * width - W / 2,
+        top: y * height - H / 2,
+        width: W,
+        transform: `rotate(${rotate}deg) scale(${0.8 + 0.2 * p})`,
+        opacity: Math.min(1, p * 1.4),
+      }}
+    >
+      <div style={{ position: "relative", width: W, height: H, background: "white", border: `5px solid ${INK}`, borderRadius: 22, boxShadow: `0 8px 0 ${INK}`, overflow: "hidden" }}>
+        <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        {cross !== undefined ? (
+          <svg viewBox="0 0 100 100" style={{ position: "absolute", inset: "12%", width: "76%", height: "76%", transform: `scale(${pc})`, overflow: "visible" }}>
+            <path d="M18 18 L82 82 M82 18 L18 82" stroke={INK} strokeWidth={22} strokeLinecap="round" />
+            <path d="M18 18 L82 82 M82 18 L18 82" stroke={COLORS.red} strokeWidth={13} strokeLinecap="round" />
+          </svg>
+        ) : null}
+        {check !== undefined ? (
+          <svg viewBox="0 0 100 100" style={{ position: "absolute", inset: "15%", width: "70%", height: "70%", transform: `scale(${pk})`, overflow: "visible" }}>
+            <path d="M14 54 L40 78 L88 22" fill="none" stroke={INK} strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M14 54 L40 78 L88 22" fill="none" stroke={COLORS.green} strokeWidth={13} strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        ) : null}
+      </div>
+      {label ? (
+        <div style={{ display: "flex", justifyContent: "center", marginTop: 22 }}>
+          <ChipBox text={label} color={color} size="sm" />
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
+// ---------- Barras verticales que suben/bajan (comparar cantidades, p. ej. macros) ----------
+export type BarItem = { label: string; color?: string; from: number; to: number; at?: number; tag?: string };
+export const Bars: React.FC<{ items: BarItem[]; x?: number; y: number; w?: number; h: number; change?: number }> = ({
+  items,
+  x = 0.5,
+  y,
+  w = 0.8,
+  h,
+  change = 1.2,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = frame / fps;
+  const W = w * width;
+  const H = h * height;
+  const p = usePopAt(0);
+  const bw = Math.min(170, (W / items.length) * 0.55);
+  return (
+    <div style={{ position: "absolute", left: x * width - W / 2, top: y * height - H / 2, width: W, height: H, opacity: p }}>
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 5, background: INK, borderRadius: 4 }} />
+      {items.map((it, i) => {
+        const at = it.at ?? change;
+        const k = interpolate(t, [at, at + 0.7], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.back(1.6)) });
+        const grow = interpolate(t, [0, 0.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+        const v = (it.from + (it.to - it.from) * k) * grow;
+        const cx = (W / items.length) * (i + 0.5);
+        const tagP = spring({ frame: frame - (at + 0.4) * fps, fps, config: { damping: 13, stiffness: 200 } });
+        return (
+          <React.Fragment key={i}>
+            <div
+              style={{
+                position: "absolute",
+                left: cx - bw / 2,
+                bottom: 0,
+                width: bw,
+                height: Math.max(0, v) * (H - 70),
+                background: col(it.color),
+                border: `5px solid ${INK}`,
+                borderBottom: "none",
+                borderRadius: "16px 16px 0 0",
+                boxSizing: "border-box",
+              }}
+            />
+            {it.tag ? (
+              <div style={{ position: "absolute", left: cx, bottom: Math.max(0, v) * (H - 70) + 18, transform: `translateX(-50%) scale(${tagP})` }}>
+                <ChipBox text={it.tag} color={it.color} size="sm" />
+              </div>
+            ) : null}
+            <div style={{ position: "absolute", left: cx, top: H + 22, transform: "translateX(-50%)" }}>
+              <ChipBox text={it.label} color={it.color} size="md" />
+            </div>
+          </React.Fragment>
+        );
+      })}
     </div>
   );
 };

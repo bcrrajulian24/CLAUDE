@@ -15,7 +15,7 @@ import "@fontsource/inter/600.css";
 import "@fontsource/inter/800.css";
 import "@fontsource/inter/900.css";
 import type { Overlay, Plan, Word } from "./types";
-import { BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, Stepper, Wash } from "./InfoStyle";
+import { Bars, BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, PhotoTile, Stepper, Wash } from "./InfoStyle";
 
 const FONT = "Inter, sans-serif";
 const sec = (s: number, fps: number) => Math.round(s * fps);
@@ -517,7 +517,7 @@ const renderOverlay = (o: Overlay) => {
     case "flow":
       return <Flow items={o.items.map((it) => ({ ...it, at: it.at - o.from }))} y={o.y} size={o.size} />;
     case "meter":
-      return <Meter mode={o.mode} x={o.x ?? 0.5} y={o.y} w={o.w ?? 0.78} value={o.value} color={o.color} label={o.label} markers={o.markers} />;
+      return <Meter mode={o.mode} x={o.x ?? 0.5} y={o.y} w={o.w ?? 0.78} value={o.value} color={o.color} label={o.label} markers={o.markers} reverse={o.reverse} />;
     case "panel":
       return (
         <Panel title={o.title} subtitle={o.subtitle} y={o.y} h={o.h}>
@@ -525,7 +525,26 @@ const renderOverlay = (o: Overlay) => {
         </Panel>
       );
     case "bigNumber":
-      return <BigNumber to={o.value} from={o.start} prefix={o.prefix} suffix={o.suffix} color={o.color} x={o.x ?? 0.5} y={o.y} size={o.size} />;
+      return (
+        <BigNumber to={o.value} from={o.start} prefix={o.prefix} suffix={o.suffix} color={o.color} x={o.x ?? 0.5} y={o.y} size={o.size} decimals={o.decimals} text={o.text} />
+      );
+    case "photo":
+      return (
+        <PhotoTile
+          src={o.src}
+          x={o.x}
+          y={o.y}
+          w={o.w}
+          h={o.h}
+          label={o.label}
+          color={o.color}
+          rotate={o.rotate}
+          cross={o.cross !== undefined ? o.cross - o.from : undefined}
+          check={o.check !== undefined ? o.check - o.from : undefined}
+        />
+      );
+    case "bars":
+      return <Bars items={o.items.map((it) => ({ ...it, at: it.at !== undefined ? it.at - o.from : undefined }))} x={o.x} y={o.y} w={o.w} h={o.h} />;
     case "wash":
       return <Wash color={o.color} dur={o.to - o.from} />;
   }

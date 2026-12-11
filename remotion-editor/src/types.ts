@@ -100,6 +100,7 @@ export type Overlay =
       color?: string;
       label?: string;
       markers?: { at: number; color?: string; label?: string; delay?: number }[];
+      reverse?: boolean;
     }
   | {
       kind: "panel";
@@ -112,7 +113,46 @@ export type Overlay =
       items?: { icon: string; color?: string; label?: string; at: number }[]; // flujo dentro de la tarjeta (at absoluto)
       size?: number;
     }
-  | { kind: "bigNumber"; from: number; to: number; value: number; start?: number; prefix?: string; suffix?: string; color?: string; x?: number; y: number; size?: number }
+  | {
+      kind: "bigNumber";
+      from: number;
+      to: number;
+      value: number;
+      start?: number;
+      prefix?: string;
+      suffix?: string;
+      color?: string;
+      x?: number;
+      y: number;
+      size?: number;
+      decimals?: number;
+      text?: string;
+    }
+  | {
+      kind: "photo"; // foto en tarjeta con borde negro; cross/check = segundos absolutos
+      from: number;
+      to: number;
+      src: string;
+      x: number;
+      y: number;
+      w: number;
+      h?: number;
+      label?: string;
+      color?: string;
+      cross?: number;
+      check?: number;
+      rotate?: number;
+    }
+  | {
+      kind: "bars"; // barras verticales; items[].at absoluto (cuándo pasan de from a to)
+      from: number;
+      to: number;
+      items: { label: string; color?: string; from: number; to: number; at?: number; tag?: string }[];
+      x?: number;
+      y: number;
+      w?: number;
+      h: number;
+    }
   | { kind: "wash"; from: number; to: number; color: string };
 
 export type Plan = {
