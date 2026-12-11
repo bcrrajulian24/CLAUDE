@@ -128,3 +128,11 @@ Componentes disponibles en `remotion-editor/src/Reel.tsx` (overlays del plan):
 `label` (caja roja/verde FLACO CON +30 / AUMENTA DE PESO), `redX`, `cta` (“PALABRA” + emoji con tipeo y parpadeo).
 Layouts: `full`, `splitTop` (F2), `tierList` (F7), `sideBySide` (F5). Subtítulos: `word` (estilo A) o `phrase` (estilo B).
 Pendiente si se necesita: recorte de la persona en video (F4/F10 sin green screen real) — se puede hacer con rembg cuadro a cuadro (lento) o grabando con fondo verde.
+
+## 9. F11 – Infografía green screen (nuevo, reel02)
+Basado en el ejemplo que mandó el usuario (estilo "lámina explicativa"): **fondo claro tipo papel** con pliegues suaves, él **recortado abajo** (~40 % del alto) y cambiando de lado (izq./centro/der.) en seco entre secciones, y **gráficos limpios arriba** que se construyen a medida que habla.
+- Layout `infoGreen` (`scale` ≈ 0.68, `positions: [{at, x}]`). Chroma key del crudo reel02: verde `0x00A33F`.
+- Overlays (`remotion-editor/src/InfoStyle.tsx`): `chip` (etiqueta blanca, borde negro, sombra dura y punto de color; tamaños xl/lg/md/sm), `stepper` (línea de tiempo por etapas, resalta la activa), `curve` (curva que se dibuja: peak/rise/fall/wave/steady/flat, con eje y comparativa punteada), `icon` (íconos SVG planos en tarjeta), `flow` (ícono → ícono → ícono), `meter` (barra degradé rojo→verde con marcadores, o barra que se llena), `panel` (lámina grande con TÍTULO EN MAYÚSCULAS y flujo dentro), `bigNumber` (número que cuenta), `wash` (lavado de color en cambios de sección).
+- Colores: red orange yellow green blue purple gray teal. Un color por concepto y se mantiene en todo el reel.
+- Sin subtítulos palabra por palabra: las etiquetas resumen cada idea (2–5 palabras). Un elemento nuevo cada 2–4 s.
+- Demo con textos de relleno: `jobs/reel02/demo.json` (usa `public/jobs/reel02/demo_keyed.webm`, que se genera con el chroma key de los primeros 12 s del crudo).

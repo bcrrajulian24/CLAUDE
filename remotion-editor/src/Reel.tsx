@@ -15,6 +15,7 @@ import "@fontsource/inter/600.css";
 import "@fontsource/inter/800.css";
 import "@fontsource/inter/900.css";
 import type { Overlay, Plan, Word } from "./types";
+import { BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, Stepper, Wash } from "./InfoStyle";
 
 const FONT = "Inter, sans-serif";
 const sec = (s: number, fps: number) => Math.round(s * fps);
@@ -505,7 +506,55 @@ const renderOverlay = (o: Overlay) => {
       return <RedX {...o} />;
     case "cta":
       return <Cta {...o} />;
+    case "chip":
+      return <Chip text={o.text} color={o.color} size={o.size} x={o.x ?? 0.5} y={o.y} />;
+    case "stepper":
+      return <Stepper steps={o.steps} active={o.active} color={o.color} y={o.y} intro={o.intro} />;
+    case "curve":
+      return <Curve shape={o.shape} shape2={o.shape2} color={o.color} axis={o.axis} x={o.x ?? 0.5} y={o.y} w={o.w ?? 0.72} h={o.h ?? 0.13} draw={o.draw} />;
+    case "icon":
+      return <Icon {...o} />;
+    case "flow":
+      return <Flow items={o.items.map((it) => ({ ...it, at: it.at - o.from }))} y={o.y} size={o.size} />;
+    case "meter":
+      return <Meter mode={o.mode} x={o.x ?? 0.5} y={o.y} w={o.w ?? 0.78} value={o.value} color={o.color} label={o.label} markers={o.markers} />;
+    case "panel":
+      return (
+        <Panel title={o.title} subtitle={o.subtitle} y={o.y} h={o.h}>
+          {o.items ? <FlowRow items={o.items} base={o.from} size={o.size ?? 80} /> : null}
+        </Panel>
+      );
+    case "bigNumber":
+      return <BigNumber to={o.value} from={o.start} prefix={o.prefix} suffix={o.suffix} color={o.color} x={o.x ?? 0.5} y={o.y} size={o.size} />;
+    case "wash":
+      return <Wash color={o.color} dur={o.to - o.from} />;
   }
+};
+
+// F11: persona recortada abajo; cambia de lugar en seco según layout.positions
+const InfoPresenter: React.FC<{ plan: Plan }> = ({ plan }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const layout = plan.layout as Extract<Plan["layout"], { type: "infoGreen" }>;
+  const t = frame / fps;
+  const pos = (layout.positions ?? []).filter((p) => p.at <= t + 1e-6);
+  const x = pos.length ? pos[pos.length - 1].x : 0.5;
+  const scale = layout.scale ?? 0.6;
+  return (
+    <AbsoluteFill>
+      <CutVideo
+        plan={plan}
+        src={plan.video}
+        transparent
+        style={{
+          transformOrigin: "50% 100%",
+          transform: `translateX(${(x - 0.5) * 100}%) scale(${scale})`,
+          // los brazos tocan el borde del cuadro: se difuminan los laterales para que no quede un corte recto
+          WebkitMaskImage: "linear-gradient(to right, transparent 1%, black 9%, black 91%, transparent 99%)",
+        }}
+      />
+    </AbsoluteFill>
+  );
 };
 
 // ---------- Composición principal ----------
@@ -549,7 +598,9 @@ export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
       {layout.type === "greenScreen" && layout.baseBg && (
         <Img src={staticFile(layout.baseBg)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
       )}
+      {layout.type === "infoGreen" && <PaperBg tint={layout.tint} />}
       {bgs.map(seq)}
+      {layout.type === "infoGreen" && <InfoPresenter plan={plan} />}
       {layout.type === "greenScreen" && (
         <AbsoluteFill>
           <CutVideo
