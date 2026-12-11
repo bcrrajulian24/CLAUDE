@@ -1,0 +1,18 @@
+{
+ "pan_huevo": "banco/desayuno_pan_huevo_cafe.jpg",
+ "tostada_francesa": "banco/tostada_francesa.jpg",
+ "tostada_completa": "banco/tostada_francesa_banana_mani.jpg",
+ "mani": "banco/mantequilla_mani_cuchara.jpg",
+ "miel": "banco/miel_cuchara.jpg",
+ "banana": "banco/banana.jpg",
+ "cafe_leche": "productos/cafe_leche.jpg",
+ "leche": "banco/vaso_leche.jpg",
+ "avena_yogur": "banco/avena_yogur_frutillas.jpg",
+ "cereales": "banco/cereales_bowl.jpg",
+ "cereales_completo": "banco/cereales_banana_mani_yogur.jpg",
+ "yogur_bebible": "banco/yogur_bebible_serenisima.jpg",
+ "granola": "banco/granola.jpg",
+ "whey": "banco/whey_gold_standard.jpg",
+ "batido": "productos/batido.jpg",
+ "frutos_secos": "banco/frutos_secos.jpg"
+}

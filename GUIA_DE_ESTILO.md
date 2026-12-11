@@ -1,0 +1,130 @@
+# Guía de estilo de marca (aprendida de 10 reels)
+
+Referencia interna R01–R10 → archivo original: ver `work/map.txt`.
+
+## 1. Identidad general
+
+| Elemento | Estándar |
+|---|---|
+| Formato | Vertical 9:16, 30 fps (exportar 1080×1920). Duración 45 s – 2 min (típico 55–80 s). |
+| Nicho | Hombres **ectomorfos de +30 años** que no logran subir de peso. Nutrición hipercalórica + entrenamiento (Topset/Backoff). |
+| Autoridad | Su propia transformación: +22 kg (a veces +26 kg), 74 kg → 98 kg, fotos de antes (flaco, playa, remera roja/bermuda) vs ahora (musculoso, musculosa negra). |
+| Voz | Español rioplatense (Uruguay): "tenés, querés, vos, remera, palta, al pedo, comentá". Tono directo, seguro, polémico, sin relleno. |
+| Ritmo de habla | 200–270 palabras/min. **Arranca a hablar en el fotograma 0** (salvo intro meme). Pausas internas < 0,45 s → todos los silencios y respiraciones se cortan (jump cuts). |
+| Música | Cama musical constante, **muy presente**: ~6–8 dB por debajo de la voz (en las pausas no hay silencio). Excepciones: formato "opinión cruda" sin música; storytelling con música suave (~-16 dB bajo la voz). |
+| Voz (mezcla) | Voz al frente, ~-14 dBFS RMS durante el habla; loudness final ~-14 LUFS. |
+
+## 2. Estructura del guion (siempre la misma)
+
+1. **Hook (0–4 s):** afirmación polémica o promesa concreta con número.
+   - "La proteína es exactamente lo que te mantiene flaco con más de 30 años."
+   - "Esto haría exactamente si tuviera que empezar de cero de 62 a ganar +22 kg…"
+   - "Top 10 mejores alimentos para ganar de 5 a 10 kilos antes de fin de año."
+   - "El problema número 1 por el que los ectomorfos de +30 no suben de peso…"
+2. **Desarrollo:** explicación técnica simplificada (insulina, GLUT-4, saciedad, glucógeno, índice glucémico) o lista/veredictos. Usa "vos", ejemplos de comida concretos, números (calorías, gramos, %).
+3. **Prueba personal (opcional):** "Así me veía yo… y así me veo hoy" con fotos antes/después.
+4. **CTA de palabra clave (últimos 4–8 s):** "Comentá **X** acá abajo y te dejo [lead magnet] por mensaje privado".
+
+Palabras clave / lead magnets detectados:
+| Palabra | Lead magnet | Visual del CTA |
+|---|---|---|
+| "10" | Top 10 carbos absorción lenta + top 10 rápida | 2 portadas verticales (verde LENTA / roja RÁPIDA) arriba a izq./der. |
+| "CARBOS" | Igual que "10" | Igual |
+| "MACROS" | Lista de mejores carbos y grasas | Fotos antes/después arriba |
+| "CLASE" | Clase de 10 min método Topset-Backoff | Captura del video/clase con borde blanco y glow |
+| "RECETAS" | 30 recetas +700 cal para ectomorfos +30 | Portada "30 RECETAS +700cal" de fondo completo o miniatura arriba |
+
+## 3. Sistema de subtítulos
+
+**Estilo A – palabra por palabra (el más usado: R02–R07, R10)**
+- Se muestra 1 sola palabra a la vez, sincronizada exacta con la voz, con la puntuación de la transcripción incluida ("arroz.", "granola,").
+- Blanco, sans-serif bold (tipo Instagram "Classic"/Proxima Bold), minúsculas tal como se habla (mayúscula sólo al inicio de frase).
+- Sombra negra suave (no contorno duro). Tamaño medio (~55–60 px en 1080 de ancho).
+- Centrado horizontal, a la altura del pecho: ~75–80 % del alto en planos cerrados; ~55 % en plano abierto sentado.
+- Sin animación de entrada fuerte (corte seco palabra a palabra).
+
+**Estilo B – frase corta (R01, R08, R09)**
+- 3–5 palabras por bloque, minúsculas, blanco, fuente más chica y fina (~38–42 px), sombra suave.
+- Posición: ~63–75 % del alto (pecho).
+- Formato "pizarra" (R01) añade **títulos de sección** arriba (ver 4).
+
+**CTA de palabra clave (todos los estilos)**
+- Texto grande, blanco, extra-bold en MAYÚSCULAS entre comillas tipográficas: “CLASE”, “MACROS”, “CARBOS”, “RECETAS” (o “COMENTA “10””).
+- Glow blanco/gris detrás, emoji al final 👇 o ⬇️ (a veces parpadea).
+- Zona inferior (~88–92 % del alto). Aparece con un "typewriter"/escala cuando dice "comentá…" y se queda hasta el final.
+- Variante: CTA en amarillo con glow (R05).
+
+## 4. Texto en pantalla y gráficos
+
+- **Hook text (primeros 3–6 s):** blanco bold con contorno/sombra negra, 2–4 líneas, arriba del rostro (~20–28 %). Ej. "Si tuviera que ganar +22kg de peso otra vez de cero, haría esto:" / "La proteína te mantiene DELGADO" (palabra clave en mayúsculas).
+- **Variante cartel blanco:** caja blanca redondeada con texto negro bold + ‼️ rojo ("TIER LIST: ENTRENAMIENTO ECTOMORFOS‼️", "ECTOMORFO: ESTOS ALIMENTOS TE MANTIENEN FLACO‼️").
+- **Respuesta a comentario:** sticker de pregunta de IG ("Respondo todo ‼️" + pregunta) arriba.
+- **Títulos de sección (R01):** MAYÚSCULAS blancas con sombra, ~25 % del alto, cambian por bloque: "INSULINA=LA LLAVE🔑", "GLUT-4", "DEPÓSITO + SANGRE", "SELECCIÓN DE CARBOHIDRATOS", "DESPUÉS DE ENTRENAR: RELLENAR LOS DEPÓSITOS".
+- **Números flotantes con glow:** "TOP 10" amarillo neón, "+5-10kg", "+800cal" verde neón, "+10reps👎", "5-9", "10-15".
+- **Calorías:** "-350cal" rojo con glow / "+900cal" verde con glow, abajo del plato.
+- **Etiquetas veredicto:** caja roja "FLACO CON +30" / caja verde "AUMENTA DE PESO", texto blanco bold.
+- **Tachado:** X roja grande (círculo rojo con X blanca o dos trazos rojos) sobre el producto "malo".
+- **Fotos antes/después recortadas** (sin fondo, con contorno blanco tipo sticker) a los lados del rostro en el hook.
+- **Ilustraciones de ejercicios** en tarjeta blanca con borde/glow, arriba de la cabeza, mientras los nombra.
+- Notas humorísticas pequeñas: "Mi voz: 😮‍💨 (no se que pasó)".
+
+## 5. Cortes y dinámica
+
+- Jump cuts en cada pausa/respiración; sin transiciones (cortes secos). Plano a cámara siempre centrado.
+- **Cambio visual cada 2–4 s** en formatos con B-roll (imagen nueva cada vez que nombra un alimento/concepto).
+- Zoom-in leve/"punch-in" ocasional en frases clave (formato raw casi sin zoom).
+- Intro de meme opcional (R03): clip de reacción de dibujo animado riendo (Jerry) intercalado con él riéndose, ~10 s antes de hablar, audio fuerte.
+- Cortes a B-roll de gimnasio (él entrenando) cuando nombra ejercicios.
+- Desenfoque breve (blur) como transición entre intro y contenido (R03).
+
+## 6. Catálogo de formatos (para elegir al editar)
+
+| # | Nombre | Reel ref. | Composición | Subtítulo | Música |
+|---|---|---|---|---|---|
+| F1 | **Pizarra explicativa** | R01 | Talking head fijo (cámara frontal). Hook con fotos antes/después. Títulos de sección en mayúsculas arriba. CTA con 2 portadas. | B (frases) | Sí |
+| F2 | **B-roll dividido** | R02 | Mitad superior: foto/infografía/B-roll que cambia cada 2–4 s; mitad inferior: él sobre fondo negro (o recortado sobre la imagen a pantalla completa). | A (palabra) | Sí |
+| F3 | **Respuesta a comentario** | R03 | Sticker de pregunta + intro meme + selfie exterior. Ilustraciones de ejercicios arriba, números flotantes, cortes a B-roll de gym. CTA con captura de la clase. | A | Sí (intro fuerte) |
+| F4 | **Top 10 / Lista green screen** | R04 | Él recortado (green screen) abajo-centro, foto del producto a pantalla completa detrás (fondo blanco). Cambia por ítem. "TOP 10" neón, calorías neón, X roja. CTA con portada recetas de fondo. | A | Sí |
+| F5 | **Comparación lado a lado** | R05 | Pantalla dividida vertical: izq. "FLACO CON +30" (buzo gris) vs der. "AUMENTA DE PESO" (campera negra), dos tomas que se alternan; platos con PNG de comida y calorías rojo/verde abajo. | A | Sí |
+| F6 | **Veredicto (bueno/malo)** | R06 | Plano abierto sentado en el gym. Etiquetas fijas en esquinas (verde izq. / roja der.). Plato PNG aparece en el centro al nombrarlo y vuela a la columna de su veredicto, que se va apilando. | A (sobre pecho) | Sí |
+| F7 | **Tier list** | R07 | 45 % superior: tabla S/A/B/C/D (rojo, naranja, amarillo, verde claro, verde). 55 % inferior: él en mesa. Cada ítem aparece como badge sobre él y vuela a su fila. | A | Sí |
+| F8 | **Opinión cruda** | R08 | Selfie a mano en el gym, sin gráficos, sin música. Sólo cortes y subtítulos. | B | No |
+| F9 | **Storytelling transformación** | R09 | Selfie en gym, hook con fotos antes/después (74kg→98kg), cortes a fotos de su pasado/presente a pantalla completa. | B | Suave |
+| F10 | **Infografías green screen** | R10 | Como F4 pero con infografías/tablas (macros, % , comparativas de alimentos) detrás y X rojas. CTA portada recetas. | A | Sí |
+
+## 7. Activos disponibles (`assets/`)
+
+### Fotos del físico (`assets/fotos/`, recortes sin fondo en `assets/fotos/recortes/*.png`)
+| Archivo | Qué es | Uso sugerido |
+|---|---|---|
+| antes-01-buzo-camino | Flaco, buzo blanco, camino de tierra | Storytelling, "así era yo" |
+| antes-02-playa-bermuda | Playa, sin remera, bermuda floreada (hay un amigo cortado al costado) | Hook antes/después (es la que usa en R02/R10) |
+| antes-03-playa-silla-roja | Playa sentado, short rojo, lentes | Hook antes/después (sticker clásico R02/R09) — mejor recorte |
+| antes-04-selfie-sin-remera | Selfie flaco sonriendo | Usar foto completa (recorte imperfecto) |
+| antes-05-remera-roja-adolescente | Adolescente, remera bordó | Storytelling "hace unos años" (R09) |
+| antes-06-cocina | Flaco sentado en la cocina | Usar foto completa (recorte imperfecto) |
+| antes-07-playa-lejos | Playa, plano lejano | B-roll de fondo |
+| despues-01-calzoncillo-abs | Abdominales marcados, estudio | Hook "después" (sticker R01/R09) |
+| despues-02-musculosa-negra | Musculosa negra, fondo oscuro | Hook "después" (el más usado R02/R10) |
+| despues-03/04-espejo-musculosa-verde | Selfie espejo, musculosa verde | "Así me veo hoy" (R10), fondo completo |
+
+Combinación por defecto del hook antes/después: **antes-03 (izq.) + despues-02 (der.)**, recortes con borde blanco.
+
+### Música (`assets/musica/`)
+| Pista | Loudness original | Volumen en plan (≈ 6–8 dB bajo la voz) | Carácter |
+|---|---|---|---|
+| circadian-rhythm-instrumental.mp3 (Drake, instrumental) | -15.8 LUFS | `0.45` | Hip-hop/R&B suave, oscuro — explicativos, listas |
+| synthwave-goose-blade-runner-2049.mp3 | -9.8 LUFS | `0.22` | Synthwave épico — storytelling, transformación, motivacional |
+Ajustar de oído si la voz queda tapada: el objetivo es que en las pausas se escuche claramente la música pero que nunca compita con la voz.
+
+### Pendiente de recibir
+- Portadas de lead magnets: "Los 10 mejores carbohidratos de LENTA/RÁPIDA absorción", "30 RECETAS +700cal para ectomorfos +30", captura "Método Topset-Backoff para Ectomorfos +30".
+- PNGs de alimentos/productos, ilustraciones de ejercicios, badges de la tier list (si no los manda, se generan o se piden por reel).
+
+## 8. Motor de edición (Remotion)
+Componentes disponibles en `remotion-editor/src/Reel.tsx` (overlays del plan):
+`hook` (texto blanco con contorno), `card` (cartel blanco ‼️), `question` (sticker "Respondo todo"), `section` (título de sección en mayúsculas),
+`sticker` (PNG con borde blanco y pop-in), `bg` (imagen/clip a pantalla completa o mitad superior), `neon` (número con glow: verde "+800cal", rojo "-350cal", amarillo "TOP 10"),
+`label` (caja roja/verde FLACO CON +30 / AUMENTA DE PESO), `redX`, `cta` (“PALABRA” + emoji con tipeo y parpadeo).
+Layouts: `full`, `splitTop` (F2), `tierList` (F7), `sideBySide` (F5). Subtítulos: `word` (estilo A) o `phrase` (estilo B).
+Pendiente si se necesita: recorte de la persona en video (F4/F10 sin green screen real) — se puede hacer con rembg cuadro a cuadro (lento) o grabando con fondo verde.

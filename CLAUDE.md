@@ -1,0 +1,48 @@
+# Proyecto: edición de reels de marca (fitness, ectomorfos +30)
+
+Claude es el editor de video de este creador. Cada video crudo que el usuario envía se edita
+siguiendo **GUIA_DE_ESTILO.md** (leerla completa antes de editar) y el formato que el usuario
+elija (F1–F10). Si no elige, recomendar uno según el contenido del video.
+
+## Estructura
+- `GUIA_DE_ESTILO.md` — guía de estilo completa (voz, guion, subtítulos, gráficos, cortes, música, 10 formatos).
+- `reels-referencia/R01..R10.mp4` — los 10 reels originales de referencia (`analisis/map.txt` mapea nombres).
+- `analisis/` — transcripciones con tiempos por palabra (`transcripts/*.json`), hojas de contacto 1 fps (`sheets/`), fotogramas de detalle (`detail/`), cortes detectados (`cuts/`).
+- `assets/` — música, fotos antes/después, portadas de lead magnets, PNG de productos (los aporta el usuario).
+- `scripts/transcribe.py` — transcripción con faster-whisper (palabra por palabra).
+- `remotion-editor/` — proyecto Remotion usado para editar/renderizar.
+
+## Puesta en marcha en una sesión nueva
+```bash
+cd remotion-editor && npm install
+pip install faster-whisper
+```
+- Render: `npx remotion render <Composición> out/video.mp4` (en la nube de Claude, el navegador está configurado en `remotion.config.ts` → Chromium preinstalado en /opt/pw-browsers).
+- Transcribir: `python3 -I scripts/transcribe.py small <carpeta_salida> <video.mp4>` (requiere acceso a huggingface.co y sus CDN; si falla la descarga probar `HF_HUB_DISABLE_XET=1`).
+
+## Flujo de edición (probado de punta a punta)
+1. `pip install faster-whisper "rembg[cpu]"` y `cd remotion-editor && npm install` (sesión nueva).
+2. `python3 -I scripts/make_plan.py <crudo.mp4> <job>` → normaliza el crudo, transcribe, corta silencios y escribe `jobs/<job>/plan.json` (+ copia `assets/` a `remotion-editor/public/assets/`).
+3. Leer `jobs/<job>/transcript.txt`, corregir palabras mal transcritas en `plan.words`, quitar tomas repetidas/errores de `plan.segments` (y sus palabras), y completar `layout`, `subtitles`, `overlays` y `music` según el formato (ver GUIA_DE_ESTILO.md §6–8).
+4. Revisar con stills: `cd remotion-editor && npx remotion still Reel out/s.png --props=../jobs/<job>/plan.json --frame=N`.
+5. Render: `npx remotion render Reel out/<job>.mp4 --props=../jobs/<job>/plan.json`.
+6. `scripts/finalize.sh remotion-editor/out/<job>.mp4 <salida_final>.mp4` → audio a -14 LUFS, listo para Instagram.
+7. Enviar al usuario el video final y un par de capturas; aplicar sus correcciones.
+
+Reglas: hablar desde el fotograma 0, sin silencios; música ~6–8 dB bajo la voz (F8 sin música); 1080×1920, 30 fps, H.264 + AAC.
+Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (rembg, modelo u2net_human_seg).
+
+## Aprendizajes (reel01, green screen F4)
+- Elegir tomas a mano: el usuario repite frases (falsos arranques "Número 2…" varias veces, "me complica…"). Quedarse con la ÚLTIMA toma completa de cada frase y eliminar muletillas. Usar `scripts/build_cut.py jobs/<job>/cut.json` (tramos `keep` + correcciones `fix`), con transcripción del modelo **medium** (mucho más preciso que small).
+- `scripts/render_cut.py <job> --key 0x00A542` corta, une, re-sincroniza subtítulos y hace el chroma key → `cut_keyed.webm` (VP9 con alfa). No hacer todo en un solo filtro de ffmpeg (se queda sin memoria).
+- El crudo green screen viene como recuadro (x 0.31–0.99 del ancho): layout `greenScreen` con `scale 1.15, shiftX -0.15, edge [0.3148, 0.9889]` lo centra y difumina los bordes.
+- Imágenes: `scripts/fetch_images.py` (Wikimedia Commons; requiere hosts commons/upload/thumb.wikimedia.org). Wikimedia limita por IP: ~1 consulta/min, correr en segundo plano. Revisar candidatas en hoja de contacto: búsquedas ambiguas fallan ("glass of milk" → vajilla "milk glass").
+- Música: medir la voz del crudo (`ebur128`) y poner la música ~7 dB por debajo (reel01: voz -22.4 LUFS → circadian a volumen 0.2). Al final `finalize.sh` lleva todo a -14 LUFS.
+- Overlays por reel en `jobs/<job>/overlays.py` (+ `eleccion.json` con las imágenes elegidas en `assets/productos/`).
+
+## Reglas del usuario (feedback reel01)
+- **PROHIBIDO mostrar mujeres** en cualquier imagen. Público: hombres ectomorfos de +30; si aparece una persona, debe ser un hombre de ese perfil.
+- **Imágenes de alimentos: usar SIEMPRE el banco del usuario `assets/banco/`** (catálogo en `assets/banco/catalogo.json`, nombres descriptivos). Las rota entre reels. Wikimedia solo como último recurso, y si no hay imagen buena es mejor no poner nada.
+- Música: más baja de lo que parece; reel01 quedó en volumen 0.15 (circadian) con voz cruda a -22 LUFS.
+- **Efectos de sonido** (`assets/sfx/`, sintetizados, campo `plan.sfx`): `zoom_in` en t=0 (gancho, vol 0.3), `click` muy bajito (0.12) cuando aparece cada imagen de alimento, `error` (0.045) con cada cruz roja, `correct` (0.14) en los "x2/x3 CALORÍAS". Ver bloque SFX en `jobs/reel01/overlays.py`.
+- Lo que gustó del reel01: el gancho (neón TOP 3 + antes/después + X roja) y el estilo general.

@@ -1,0 +1,583 @@
+import React from "react";
+import {
+  AbsoluteFill,
+  Audio,
+  Img,
+  OffthreadVideo,
+  Sequence,
+  interpolate,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import "@fontsource/inter/600.css";
+import "@fontsource/inter/800.css";
+import "@fontsource/inter/900.css";
+import type { Overlay, Plan, Word } from "./types";
+
+const FONT = "Inter, sans-serif";
+const sec = (s: number, fps: number) => Math.round(s * fps);
+
+// ---------- Video cortado (jump cuts) ----------
+const CutVideo: React.FC<{ plan: Plan; src: string; style?: React.CSSProperties; transparent?: boolean }> = ({
+  plan,
+  src,
+  style,
+  transparent,
+}) => {
+  const { fps } = useVideoConfig();
+  let t = 0;
+  return (
+    <>
+      {plan.segments.map((seg, i) => {
+        const from = sec(t, fps);
+        const dur = Math.max(1, sec(t + seg.dur, fps) - from);
+        t += seg.dur;
+        return (
+          <Sequence key={i} from={from} durationInFrames={dur} layout="none">
+            <OffthreadVideo
+              src={staticFile(src)}
+              trimBefore={sec(seg.src, fps)}
+              transparent={transparent}
+              volume={plan.voiceVolume ?? 1}
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                transform: `scale(${seg.zoom ?? 1})`,
+                ...style,
+              }}
+            />
+          </Sequence>
+        );
+      })}
+    </>
+  );
+};
+
+// ---------- Subtítulos ----------
+const textShadow = "0 2px 6px rgba(0,0,0,0.85), 0 0 2px rgba(0,0,0,0.9)";
+
+const WordSubs: React.FC<{ words: Word[]; y: number }> = ({ words, y }) => {
+  const frame = useCurrentFrame();
+  const { fps, height } = useVideoConfig();
+  const t = frame / fps;
+  // la palabra se mantiene hasta que empieza la siguiente (sin huecos)
+  let cur: Word | undefined;
+  for (let i = 0; i < words.length; i++) {
+    const next = words[i + 1];
+    if (t >= words[i].s && (next ? t < next.s : t <= words[i].e + 0.3)) {
+      cur = words[i];
+      break;
+    }
+  }
+  if (!cur) return null;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: y * height,
+        width: "100%",
+        textAlign: "center",
+        transform: "translateY(-50%)",
+        fontFamily: FONT,
+        fontWeight: 800,
+        fontSize: 64,
+        color: "white",
+        textShadow,
+      }}
+    >
+      {cur.w.trim()}
+    </div>
+  );
+};
+
+const chunkWords = (words: Word[], maxWords: number) => {
+  const chunks: Word[][] = [];
+  let cur: Word[] = [];
+  for (const w of words) {
+    cur.push(w);
+    const punct = /[.,?!:;]$/.test(w.w.trim());
+    if (cur.length >= maxWords || punct) {
+      chunks.push(cur);
+      cur = [];
+    }
+  }
+  if (cur.length) chunks.push(cur);
+  return chunks;
+};
+
+const PhraseSubs: React.FC<{ words: Word[]; y: number; maxWords: number }> = ({ words, y, maxWords }) => {
+  const frame = useCurrentFrame();
+  const { fps, height } = useVideoConfig();
+  const t = frame / fps;
+  const chunks = React.useMemo(() => chunkWords(words, maxWords), [words, maxWords]);
+  const idx = chunks.findIndex((c, i) => {
+    const next = chunks[i + 1];
+    return t >= c[0].s && (next ? t < next[0].s : t <= c[c.length - 1].e + 0.3);
+  });
+  if (idx < 0) return null;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: y * height,
+        width: "100%",
+        padding: "0 90px",
+        boxSizing: "border-box",
+        textAlign: "center",
+        transform: "translateY(-50%)",
+        fontFamily: FONT,
+        fontWeight: 600,
+        fontSize: 42,
+        color: "white",
+        textShadow,
+      }}
+    >
+      {chunks[idx].map((w) => w.w.trim()).join(" ").toLowerCase()}
+    </div>
+  );
+};
+
+// ---------- Elementos gráficos ----------
+const usePop = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return spring({ frame, fps, config: { damping: 12, stiffness: 180 } });
+};
+
+const Hook: React.FC<{ text: string; y: number; size: number }> = ({ text, y, size }) => {
+  const { height } = useVideoConfig();
+  const p = usePop();
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: y * height,
+        width: "100%",
+        padding: "0 120px",
+        boxSizing: "border-box",
+        textAlign: "center",
+        transform: `translateY(-50%) scale(${0.8 + 0.2 * p})`,
+        opacity: p,
+        fontFamily: FONT,
+        fontWeight: 800,
+        fontSize: size,
+        lineHeight: 1.12,
+        color: "white",
+        WebkitTextStroke: "2px black",
+        paintOrder: "stroke fill",
+        textShadow: "0 3px 10px rgba(0,0,0,0.7)",
+        whiteSpace: "pre-line",
+      }}
+    >
+      {text}
+    </div>
+  );
+};
+
+const Card: React.FC<{ text: string; y: number }> = ({ text, y }) => {
+  const { height } = useVideoConfig();
+  const p = usePop();
+  return (
+    <div style={{ position: "absolute", top: y * height, width: "100%", display: "flex", justifyContent: "center" }}>
+      <div
+        style={{
+          transform: `translateY(-50%) scale(${p})`,
+          background: "white",
+          borderRadius: 28,
+          padding: "22px 34px",
+          maxWidth: 820,
+          textAlign: "center",
+          fontFamily: FONT,
+          fontWeight: 900,
+          fontSize: 50,
+          lineHeight: 1.15,
+          color: "black",
+          whiteSpace: "pre-line",
+          boxShadow: "0 6px 24px rgba(0,0,0,0.35)",
+        }}
+      >
+        {text}
+      </div>
+    </div>
+  );
+};
+
+const Question: React.FC<{ title?: string; text: string }> = ({ title, text }) => {
+  const p = usePop();
+  return (
+    <div style={{ position: "absolute", top: 180, width: "100%", display: "flex", justifyContent: "center" }}>
+      <div
+        style={{
+          transform: `scale(${p})`,
+          width: 760,
+          borderRadius: 30,
+          overflow: "hidden",
+          fontFamily: FONT,
+          textAlign: "center",
+          boxShadow: "0 6px 24px rgba(0,0,0,0.35)",
+        }}
+      >
+        <div style={{ background: "#111", color: "white", fontWeight: 800, fontSize: 34, padding: "16px 0" }}>
+          {title ?? "Respondo todo ‼️"}
+        </div>
+        <div style={{ background: "white", color: "black", fontWeight: 800, fontSize: 38, padding: "22px 30px", lineHeight: 1.2 }}>
+          {text}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const Section: React.FC<{ text: string; y: number }> = ({ text, y }) => {
+  const { height } = useVideoConfig();
+  const p = usePop();
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: y * height,
+        width: "100%",
+        padding: "0 80px",
+        boxSizing: "border-box",
+        textAlign: "center",
+        transform: "translateY(-50%)",
+        opacity: p,
+        fontFamily: FONT,
+        fontWeight: 800,
+        fontSize: 66,
+        lineHeight: 1.1,
+        color: "white",
+        textTransform: "uppercase",
+        textShadow: "0 3px 10px rgba(0,0,0,0.75), 0 0 3px rgba(0,0,0,0.9)",
+      }}
+    >
+      {text}
+    </div>
+  );
+};
+
+const Sticker: React.FC<Extract<Overlay, { kind: "sticker" }>> = ({ src, x, y, h, outline = true, rotate = 0 }) => {
+  const { width, height } = useVideoConfig();
+  const p = usePop();
+  const o = outline
+    ? "drop-shadow(5px 0 0 white) drop-shadow(-5px 0 0 white) drop-shadow(0 5px 0 white) drop-shadow(0 -5px 0 white) drop-shadow(0 8px 18px rgba(0,0,0,0.45))"
+    : "drop-shadow(0 8px 18px rgba(0,0,0,0.45))";
+  return (
+    <Img
+      src={staticFile(src)}
+      style={{
+        position: "absolute",
+        left: x * width,
+        top: y * height,
+        height: h * height,
+        transform: `translate(-50%,-50%) scale(${p}) rotate(${rotate}deg)`,
+        filter: o,
+      }}
+    />
+  );
+};
+
+const Bg: React.FC<Extract<Overlay, { kind: "bg" }>> = ({ src, area = "full", video, zoom = true, from, to }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const z = zoom ? interpolate(frame, [0, Math.max(1, (to - from) * fps)], [1.0, 1.08]) : 1;
+  const media = (style: React.CSSProperties) =>
+    video ? <OffthreadVideo src={staticFile(src)} muted style={style} /> : <Img src={staticFile(src)} style={style} />;
+  if (area === "upper") {
+    return (
+      <>
+        {media({ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: "blur(40px) brightness(0.38) saturate(0.8)", transform: "scale(1.2)" })}
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: 0,
+            width: "100%",
+            height: "64%",
+            overflow: "hidden",
+            WebkitMaskImage: "linear-gradient(to bottom, black 78%, transparent 100%)",
+          }}
+        >
+          {media({ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z})` })}
+        </div>
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: "54%",
+            width: "100%",
+            height: "10%",
+            background: "linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.25))",
+          }}
+        />
+      </>
+    );
+  }
+  return media({
+    position: "absolute",
+    left: 0,
+    top: 0,
+    width: "100%",
+    height: area === "top" ? "50%" : "100%",
+    objectFit: "cover",
+    transform: `scale(${z})`,
+  });
+};
+
+const PhotoCard: React.FC<Extract<Overlay, { kind: "photoCard" }>> = ({ src, x, y, w, rotate = 0 }) => {
+  const { width, height } = useVideoConfig();
+  const p = usePop();
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: x * width,
+        top: y * height,
+        width: w * width,
+        transform: `translate(-50%,-50%) scale(${p}) rotate(${rotate}deg)`,
+        background: "white",
+        padding: 10,
+        borderRadius: 26,
+        boxShadow: "0 0 30px rgba(255,255,255,0.65), 0 10px 30px rgba(0,0,0,0.45)",
+      }}
+    >
+      <Img src={staticFile(src)} style={{ width: "100%", aspectRatio: "1 / 1", objectFit: "cover", borderRadius: 18, display: "block" }} />
+    </div>
+  );
+};
+
+const Neon: React.FC<Extract<Overlay, { kind: "neon" }>> = ({ text, color = "#39ff5a", x = 0.5, y = 0.2, size = 110 }) => {
+  const { width, height } = useVideoConfig();
+  const p = usePop();
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: x * width,
+        top: y * height,
+        transform: `translate(-50%,-50%) scale(${p})`,
+        fontFamily: FONT,
+        fontWeight: 900,
+        fontSize: size,
+        whiteSpace: "nowrap",
+        color,
+        WebkitTextStroke: "3px rgba(0,0,0,0.85)",
+        paintOrder: "stroke fill",
+        textShadow: `0 0 10px ${color}, 0 0 26px ${color}, 0 4px 14px rgba(0,0,0,0.6)`,
+      }}
+    >
+      {text}
+    </div>
+  );
+};
+
+const Label: React.FC<Extract<Overlay, { kind: "label" }>> = ({ text, color, x, y }) => {
+  const { width, height } = useVideoConfig();
+  const p = usePop();
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: x * width,
+        top: y * height,
+        transform: `translate(-50%,-50%) scale(${p})`,
+        background: color === "red" ? "#ff1a1a" : "#22e33a",
+        padding: "10px 18px",
+        borderRadius: 8,
+        fontFamily: FONT,
+        fontWeight: 900,
+        fontSize: 40,
+        lineHeight: 1.05,
+        color: "white",
+        textAlign: "center",
+        whiteSpace: "pre-line",
+        textShadow: "0 2px 4px rgba(0,0,0,0.35)",
+      }}
+    >
+      {text}
+    </div>
+  );
+};
+
+const RedX: React.FC<Extract<Overlay, { kind: "redX" }>> = ({ x = 0.5, y = 0.3, size = 0.55 }) => {
+  const { width, height } = useVideoConfig();
+  const p = usePop();
+  const s = size * width;
+  return (
+    <svg
+      width={s}
+      height={s}
+      viewBox="0 0 100 100"
+      style={{ position: "absolute", left: x * width - s / 2, top: y * height - s / 2, transform: `scale(${p})` }}
+    >
+      <line x1="8" y1="8" x2="92" y2="92" stroke="#ff1010" strokeWidth="9" strokeLinecap="round" />
+      <line x1="92" y1="8" x2="8" y2="92" stroke="#ff1010" strokeWidth="9" strokeLinecap="round" />
+    </svg>
+  );
+};
+
+const Cta: React.FC<Extract<Overlay, { kind: "cta" }>> = ({ word, emoji = "👇", color = "white" }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const full = `“${word.toUpperCase()}”`;
+  const n = Math.min(full.length, Math.floor(interpolate(frame, [0, 0.5 * fps], [1, full.length + 1], { extrapolateRight: "clamp" })));
+  const blink = Math.floor(frame / (fps * 0.4)) % 2 === 0;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: 0.895 * 1920,
+        width: "100%",
+        textAlign: "center",
+        transform: "translateY(-50%)",
+        fontFamily: FONT,
+        fontWeight: 900,
+        fontSize: 104,
+        color,
+        letterSpacing: 1,
+        textShadow: `0 0 18px rgba(255,255,255,0.55), 0 4px 12px rgba(0,0,0,0.6)`,
+      }}
+    >
+      {full.slice(0, n)}
+      {n >= full.length ? <span style={{ opacity: blink ? 1 : 0.35 }}>{emoji}</span> : null}
+    </div>
+  );
+};
+
+const TierBoard: React.FC = () => {
+  const rows = [
+    ["S", "#ff4d4d"],
+    ["A", "#ff9f40"],
+    ["B", "#ffe14d"],
+    ["C", "#b6f25b"],
+    ["D", "#4ee05a"],
+  ];
+  return (
+    <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "45%", background: "#111" }}>
+      {rows.map(([l, c], i) => (
+        <div key={l} style={{ position: "absolute", top: `${i * 20}%`, height: "20%", width: "100%", borderBottom: "3px solid #000" }}>
+          <div
+            style={{
+              width: 170,
+              height: "100%",
+              background: c,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              fontFamily: FONT,
+              fontWeight: 900,
+              fontSize: 84,
+              color: "black",
+            }}
+          >
+            {l}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+};
+
+const renderOverlay = (o: Overlay) => {
+  switch (o.kind) {
+    case "hook":
+      return <Hook text={o.text} y={o.y ?? 0.22} size={o.size ?? 66} />;
+    case "card":
+      return <Card text={o.text} y={o.y ?? 0.2} />;
+    case "question":
+      return <Question title={o.title} text={o.text} />;
+    case "section":
+      return <Section text={o.text} y={o.y ?? 0.24} />;
+    case "sticker":
+      return <Sticker {...o} />;
+    case "bg":
+      return <Bg {...o} />;
+    case "neon":
+      return <Neon {...o} />;
+    case "photoCard":
+      return <PhotoCard {...o} />;
+    case "label":
+      return <Label {...o} />;
+    case "redX":
+      return <RedX {...o} />;
+    case "cta":
+      return <Cta {...o} />;
+  }
+};
+
+// ---------- Composición principal ----------
+export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
+  const { fps } = useVideoConfig();
+  const subY = plan.subtitles.y ?? (plan.subtitles.style === "word" ? 0.78 : 0.66);
+  const bgs = plan.overlays.filter((o) => o.kind === "bg");
+  const rest = plan.overlays.filter((o) => o.kind !== "bg");
+  const layout = plan.layout;
+
+  const seq = (o: Overlay, i: number) => (
+    <Sequence key={i} from={sec(o.from, fps)} durationInFrames={Math.max(1, sec(o.to - o.from, fps))}>
+      {renderOverlay(o)}
+    </Sequence>
+  );
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: "black" }}>
+      {layout.type === "full" && (
+        <AbsoluteFill>
+          <CutVideo plan={plan} src={plan.video} />
+        </AbsoluteFill>
+      )}
+      {layout.type === "sideBySide" && (
+        <>
+          <div style={{ position: "absolute", left: 0, top: 0, width: "50%", height: "100%", overflow: "hidden" }}>
+            <CutVideo plan={plan} src={plan.video} />
+          </div>
+          <div style={{ position: "absolute", left: "50%", top: 0, width: "50%", height: "100%", overflow: "hidden" }}>
+            <CutVideo plan={plan} src={layout.second} />
+          </div>
+        </>
+      )}
+      {(layout.type === "splitTop" || layout.type === "tierList") && (
+        <div style={{ position: "absolute", left: 0, top: layout.type === "tierList" ? "45%" : "50%", width: "100%", bottom: 0, overflow: "hidden" }}>
+          <CutVideo plan={plan} src={plan.video} />
+        </div>
+      )}
+      {layout.type === "tierList" && <TierBoard />}
+
+      {layout.type === "greenScreen" && layout.baseBg && (
+        <Img src={staticFile(layout.baseBg)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
+      )}
+      {bgs.map(seq)}
+      {layout.type === "greenScreen" && (
+        <AbsoluteFill>
+          <CutVideo
+            plan={plan}
+            src={plan.video}
+            transparent
+            style={{
+              transformOrigin: "50% 100%",
+              transform: `scale(${layout.scale ?? 1}) translateX(${(layout.shiftX ?? 0) * 100}%)`,
+              WebkitMaskImage: layout.edge
+                ? `linear-gradient(to right, transparent ${layout.edge[0] * 100 + 0.5}%, black ${layout.edge[0] * 100 + 7}%, black ${layout.edge[1] * 100 - 7}%, transparent ${layout.edge[1] * 100 - 0.5}%)`
+                : undefined,
+              filter: "drop-shadow(0 0 18px rgba(0,0,0,0.35))",
+            }}
+          />
+        </AbsoluteFill>
+      )}
+      {rest.map(seq)}
+
+      {plan.subtitles.style === "word" && <WordSubs words={plan.words} y={subY} />}
+      {plan.subtitles.style === "phrase" && <PhraseSubs words={plan.words} y={subY} maxWords={plan.subtitles.maxWords ?? 4} />}
+
+      {(plan.sfx ?? []).map((s, i) => (
+        <Sequence key={`sfx${i}`} from={sec(s.at, fps)} layout="none">
+          <Audio src={staticFile(s.src)} volume={s.volume} />
+        </Sequence>
+      ))}
+      {plan.music && <Audio src={staticFile(plan.music.src)} volume={plan.music.volume} trimBefore={sec(plan.music.startAt ?? 0, fps)} loop />}
+    </AbsoluteFill>
+  );
+};
