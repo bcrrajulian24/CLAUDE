@@ -48,3 +48,17 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - Música: más baja de lo que parece; reel01 quedó en volumen 0.15 (circadian) con voz cruda a -22 LUFS.
 - **Efectos de sonido** (`assets/sfx/`, sintetizados, campo `plan.sfx`): `zoom_in` en t=0 (gancho, vol 0.3), `click` muy bajito (0.12) cuando aparece cada imagen de alimento, `error` (0.045) con cada cruz roja, `correct` (0.14) en los "x2/x3 CALORÍAS". Ver bloque SFX en `jobs/reel01/overlays.py`.
 - Lo que gustó del reel01: el gancho (neón TOP 3 + antes/después + X roja) y el estilo general.
+
+## Reglas del usuario (feedback reel02, green screen F11) — ver GUIA_DE_ESTILO.md §9.1
+- **Cortes:** correr `scripts/check_takes.py <job>` antes de renderizar; nunca dejar una toma cortada ni repetir el arranque de una frase (fue el error más grave del reel02).
+- **Hook de físico:** foto de antes SIEMPRE acompañada de la de después (sticker recortado o foto).
+- **SFX:** usar los efectos `error`/`correct` que mande el usuario (no los sintetizados).
+- **Música:** ~0.15 con voz a -20 LUFS (un poco más baja que el reel02).
+- **Subtítulos SIEMPRE** salvo formato crudo a cámara: palabra por palabra, Montserrat bold blanca, al pecho y centrada sobre la persona.
+- **CTA:** SIEMPRE una portada del recurso (`resourceCover`, inventada en ese estilo o la que mande el usuario).
+
+## Reel03 / reel04 (F12 green screen clásico, estilo del reel que editó el usuario) — ver GUIA_DE_ESTILO.md §10
+- "Estilo green screen" = fondo negro, él grande abajo, imagen/lámina arriba a todo el ancho, título blanco en el gancho, marca de agua @JULIANTHE.COACH y cierre con logo de IG.
+- Cortes: `chunk_takes.py` → `keep.json` → `cut_keep.py` → `render_cut.py` → `words_from_cut.py` → `check_takes.py` (§10.1).
+- Las imágenes de internet (Pinterest, Unsplash, Wikimedia) están bloqueadas en la nube; si faltan imágenes, pedírselas al usuario o resolver con gráficos.
+- SFX del usuario (error/correct) todavía no están en el repo: se usan los sintetizados de `assets/sfx/`.

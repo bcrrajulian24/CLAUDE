@@ -21,6 +21,18 @@ export type Layout =
       shiftX?: number; // desplazamiento horizontal en fracción del ancho (negativo = izquierda)
       edge?: [number, number]; // bordes izq./der. del recuadro original (fracción) para difuminarlos
       baseBg?: string; // fondo por defecto cuando no hay imagen
+    }
+  | {
+      type: "infoGreen"; // F11: fondo claro tipo papel, él recortado abajo, infografías arriba
+      scale?: number; // tamaño de la persona (1 = alto completo)
+      // posiciones horizontales de la persona en el tiempo (centro, fracción del ancho); cambia en seco
+      positions?: { at: number; x: number }[];
+      tint?: string; // tinte suave del fondo
+    }
+  | {
+      type: "mediaGreen"; // F12: fondo negro, él recortado grande abajo, imágenes arriba a todo el ancho
+      scale?: number; // escala anclada abajo al centro (crudo reel03/04: 1.15)
+      shiftX?: number; // fracción del ancho
     };
 
 export type Overlay =
@@ -61,7 +73,115 @@ export type Overlay =
   | { kind: "neon"; from: number; to: number; text: string; color?: string; x?: number; y?: number; size?: number }
   | { kind: "label"; from: number; to: number; text: string; color: "red" | "green"; x: number; y: number }
   | { kind: "redX"; from: number; to: number; x?: number; y?: number; size?: number }
-  | { kind: "cta"; from: number; to: number; word: string; emoji?: string; color?: string };
+  | { kind: "cta"; from: number; to: number; word: string; emoji?: string; color?: string; y?: number }
+  // ----- F12 green screen clásico (ver MediaStyle.tsx) -----
+  | { kind: "media"; from: number; to: number; src: string; h?: number; y?: number; w?: number; fit?: "cover" | "contain"; zoom?: boolean; video?: boolean; focus?: string; bg?: string }
+  | { kind: "split"; from: number; to: number; left: string; right: string; h?: number; delay?: number }
+  | { kind: "board"; from: number; to: number; h?: number; title?: string; subtitle?: string }
+  | { kind: "title"; from: number; to: number; text: string; y?: number; size?: number; color?: string }
+  | { kind: "watermark"; from: number; to: number; handle: string; x?: number; y?: number; align?: "left" | "right" }
+  | { kind: "outro"; from: number; to: number; handle: string; y?: number }
+  // ----- F11 infografía (ver InfoStyle.tsx). Colores: red orange yellow green blue purple gray teal o #hex -----
+  | { kind: "chip"; from: number; to: number; text: string; color?: string; size?: "xl" | "lg" | "md" | "sm"; x?: number; y: number }
+  | { kind: "stepper"; from: number; to: number; steps: string[]; active: number; color?: string; y?: number; intro?: boolean }
+  | {
+      kind: "curve";
+      from: number;
+      to: number;
+      shape: "peak" | "flat" | "rise" | "fall" | "wave" | "steady";
+      shape2?: "peak" | "flat" | "rise" | "fall" | "wave" | "steady";
+      color?: string;
+      axis?: string;
+      x?: number;
+      y: number;
+      w?: number;
+      h?: number;
+      draw?: number;
+    }
+  | { kind: "icon"; from: number; to: number; icon: string; color?: string; label?: string; labelColor?: string; card?: boolean; size?: number; labelSize?: "xl" | "lg" | "md" | "sm"; x: number; y: number }
+  | { kind: "flow"; from: number; to: number; items: { icon: string; color?: string; label?: string; at: number }[]; y: number; size?: number }
+  | {
+      kind: "meter";
+      from: number;
+      to: number;
+      mode: "gradient" | "fill";
+      x?: number;
+      y: number;
+      w?: number;
+      value?: number;
+      color?: string;
+      label?: string;
+      markers?: { at: number; color?: string; label?: string; delay?: number }[];
+      reverse?: boolean;
+    }
+  | {
+      kind: "panel";
+      from: number;
+      to: number;
+      title: string;
+      subtitle?: string;
+      y: number;
+      h: number;
+      items?: { icon: string; color?: string; label?: string; at: number }[]; // flujo dentro de la tarjeta (at absoluto)
+      size?: number;
+    }
+  | {
+      kind: "bigNumber";
+      from: number;
+      to: number;
+      value: number;
+      start?: number;
+      prefix?: string;
+      suffix?: string;
+      color?: string;
+      x?: number;
+      y: number;
+      size?: number;
+      decimals?: number;
+      text?: string;
+    }
+  | {
+      kind: "photo"; // foto en tarjeta con borde negro; cross/check = segundos absolutos
+      from: number;
+      to: number;
+      src: string;
+      x: number;
+      y: number;
+      w: number;
+      h?: number;
+      label?: string;
+      color?: string;
+      cross?: number;
+      check?: number;
+      rotate?: number;
+    }
+  | {
+      kind: "resourceCover"; // portada del recurso del CTA (obligatoria en el CTA final)
+      from: number;
+      to: number;
+      x: number;
+      y: number;
+      w: number;
+      src?: string;
+      kicker?: string;
+      big?: string;
+      title?: string;
+      pill?: string;
+      subtitle?: string;
+      images?: string[];
+      accent?: string;
+    }
+  | {
+      kind: "bars"; // barras verticales; items[].at absoluto (cuándo pasan de from a to)
+      from: number;
+      to: number;
+      items: { label: string; color?: string; from: number; to: number; at?: number; tag?: string }[];
+      x?: number;
+      y: number;
+      w?: number;
+      h: number;
+    }
+  | { kind: "wash"; from: number; to: number; color: string };
 
 export type Plan = {
   fps: number;
@@ -70,10 +190,11 @@ export type Plan = {
   video: string; // ruta dentro de public/
   segments: Segment[];
   words: Word[];
-  subtitles: { style: "word" | "phrase" | "none"; y?: number; maxWords?: number };
+  subtitles: { style: "word" | "phrase" | "none"; y?: number; maxWords?: number; font?: "inter" | "montserrat"; size?: number };
   layout: Layout;
   overlays: Overlay[];
   music?: { src: string; volume: number; startAt?: number };
   sfx?: { src: string; at: number; volume: number }[];
   voiceVolume?: number;
+  tail?: number; // segundos extra al final con el último cuadro congelado (cierre con logo)
 };

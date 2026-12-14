@@ -1,0 +1,14 @@
+{"plan":{"fps":30,"width":1080,"height":1920,"video":"jobs/reel02/demo_keyed.webm",
+"segments":[{"src":0,"dur":12}],"words":[],"subtitles":{"style":"none"},
+"layout":{"type":"infoGreen","scale":0.68,"positions":[{"at":0,"x":0.72},{"at":4,"x":0.28},{"at":8,"x":0.5}]},
+"overlays":[
+{"kind":"chip","from":0.2,"to":4,"text":"No todos sirven para lo mismo","color":"blue","size":"lg","y":0.12},
+{"kind":"chip","from":0.6,"to":4,"text":"Dos tipos de carbohidratos","color":"gray","size":"md","y":0.175},
+{"kind":"meter","from":1,"to":4,"mode":"gradient","y":0.28,"w":0.74,"markers":[{"at":0.05,"color":"red","label":"Absorción rápida"},{"at":0.95,"color":"green","label":"Absorción lenta","delay":0.6}]},
+{"kind":"stepper","from":4,"to":12,"steps":["Antes","Entreno","Después","Resto del día"],"active":0,"color":"orange","intro":true},
+{"kind":"chip","from":4.3,"to":8,"text":"Antes de entrenar","color":"orange","size":"lg","y":0.17},
+{"kind":"curve","from":4.6,"to":8,"shape":"peak","color":"orange","axis":"Glucosa","y":0.3},
+{"kind":"chip","from":5.4,"to":8,"text":"Pico de glucosa","color":"orange","size":"sm","x":0.62,"y":0.235},
+{"kind":"panel","from":8,"to":12,"title":"Después del entreno","y":0.27,"h":0.24,"items":[{"icon":"batteryLow","color":"red","label":"Vacío","at":8.3},{"icon":"battery","color":"orange","label":"Rellenas","at":9},{"icon":"batteryFull","color":"green","label":"Listo","at":9.7}]},
+{"kind":"meter","from":10,"to":12,"mode":"fill","y":0.45,"w":0.78,"label":"Saciedad","value":0.85,"color":"orange"}
+]}}
