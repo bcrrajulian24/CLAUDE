@@ -25,7 +25,7 @@ export const RemotionRoot: React.FC = () => (
       const plan = (props as { plan: Plan }).plan;
       const total = plan.segments.reduce((a, s) => a + s.dur, 0);
       return {
-        durationInFrames: Math.max(1, Math.round(total * plan.fps)),
+        durationInFrames: Math.max(1, Math.round((total + (plan.tail ?? 0)) * plan.fps)),
         fps: plan.fps,
         width: plan.width,
         height: plan.height,

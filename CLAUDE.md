@@ -56,3 +56,9 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - **Música:** ~0.15 con voz a -20 LUFS (un poco más baja que el reel02).
 - **Subtítulos SIEMPRE** salvo formato crudo a cámara: palabra por palabra, Montserrat bold blanca, al pecho y centrada sobre la persona.
 - **CTA:** SIEMPRE una portada del recurso (`resourceCover`, inventada en ese estilo o la que mande el usuario).
+
+## Reel03 / reel04 (F12 green screen clásico, estilo del reel que editó el usuario) — ver GUIA_DE_ESTILO.md §10
+- "Estilo green screen" = fondo negro, él grande abajo, imagen/lámina arriba a todo el ancho, título blanco en el gancho, marca de agua @JULIANTHE.COACH y cierre con logo de IG.
+- Cortes: `chunk_takes.py` → `keep.json` → `cut_keep.py` → `render_cut.py` → `words_from_cut.py` → `check_takes.py` (§10.1).
+- Las imágenes de internet (Pinterest, Unsplash, Wikimedia) están bloqueadas en la nube; si faltan imágenes, pedírselas al usuario o resolver con gráficos.
+- SFX del usuario (error/correct) todavía no están en el repo: se usan los sintetizados de `assets/sfx/`.

@@ -502,7 +502,8 @@ export const IconItem: React.FC<{
   labelColor?: string;
   card?: boolean;
   size?: number; // px del ícono
-}> = ({ icon, color, label, labelColor, card = true, size = 110 }) => (
+  labelSize?: ChipSize;
+}> = ({ icon, color, label, labelColor, card = true, size = 110, labelSize = "sm" }) => (
   <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
     <div
       style={
@@ -519,7 +520,7 @@ export const IconItem: React.FC<{
     >
       <IconGlyph name={icon} color={color} size={size} />
     </div>
-    {label ? <ChipBox text={label} color={labelColor ?? color} size="sm" /> : null}
+    {label ? <ChipBox text={label} color={labelColor ?? color} size={labelSize} /> : null}
   </div>
 );
 
@@ -530,6 +531,7 @@ export const Icon: React.FC<{
   labelColor?: string;
   card?: boolean;
   size?: number;
+  labelSize?: ChipSize;
   x: number;
   y: number;
 }> = ({ x, y, ...rest }) => {

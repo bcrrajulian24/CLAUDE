@@ -150,3 +150,33 @@ Comparando su versión corregida (`reel 2 editado correctamente`, 61,6 s) con nu
 4. **Música un poco más baja:** reel02 quedó alta en 0.19 (voz -20 LUFS). Usar ~0.15 con voz a -20 LUFS (≈ 10 dB bajo la voz); con voz más baja, bajar en proporción.
 5. **Subtítulos SIEMPRE** (salvo formato crudo hablando a cámara): palabra por palabra, blancos, minúsculas como se habla y con la puntuación, fuente bold geométrica (Montserrat 700, contorno fino oscuro + sombra suave), ~58 px, a la altura del pecho (y ≈ 0.83) y **centrados sobre la persona** (siguen su posición). Plan: `"subtitles": {"style": "word", "font": "montserrat", "size": 58, "y": 0.83}`.
 6. **Portada del recurso en el CTA SIEMPRE:** kind `resourceCover` (tarjeta oscura con borde amarillo con glow: "RECETARIO PDF" / número grande / título / pastilla amarilla "DE +700 KCAL" / subtítulo / 2 fotos de comida del banco). Si el usuario manda una portada, pasarla en `src`. Aparece cuando dice el recurso y queda hasta el final.
+
+## 10. F12 – Green screen clásico (reel de ejemplo del usuario, reel03 y reel04)
+Copiado del reel que editó el propio usuario (`reel ejemplo green screen`): **fondo negro**, él recortado **grande abajo**
+(cabeza a mitad de pantalla, hombros hasta el borde) y **arriba una imagen o gráfico a todo el ancho** que cambia en seco con cada idea
+(la imagen queda detrás de la cabeza). Es el estilo por defecto cuando el usuario pide "estilo green screen".
+- Crudo: celular vertical con fondo verde liso a pantalla completa (él ya está abajo). Verde reel03/04: `0x0CBC43`.
+  Layout `{"type": "mediaGreen", "scale": 1.15}` (escala anclada abajo al centro).
+- Overlays (`remotion-editor/src/MediaStyle.tsx`):
+  - `title`: gancho en 2 líneas, Montserrat 800 blanco con sombra, palabra clave en MAYÚSCULAS ("Tu rutina te\nmantiene FLACO"), y ≈ 0.43, primeros ~3 s.
+  - `media`: foto arriba (`fit: cover`, h 0.64) o infografía/foto de producto entera (`fit: contain`, `bg: white`, h 0.5). Zoom lento.
+  - `split`: antes | después lado a lado arriba (gancho y CTA). `delay` = segundos hasta que aparece el después (≤ 1 s).
+  - `board`: lámina clara arriba (h 0.5) con título en Anton; adentro se usan los componentes de F11 (`chip`, `icon` con `labelSize`, `bars`, `curve`, `bigNumber`, `meter`). Chips "lg"/"xl" (en "sm" no se leen).
+  - `watermark`: logo de Instagram + `@JULIANTHE.COACH` chico a la izquierda (y ≈ 0.585), todo el video.
+  - `outro`: al terminar de hablar, 3 s (`plan.tail`, la persona queda congelada) con todo oscurecido y el logo de IG grande que pasa de blanco a degradé + @usuario.
+  - CTA: `split` antes/después + `resourceCover` arriba (con `src` si existe la portada en `assets/leadmagnets/`) + `cta` ("PALABRA" 👇, y 0.885).
+- Ritmo: una imagen/lámina nueva cada 2–4 s; alternar fotos (banco del usuario, fotos antes/después) con láminas de gráficos.
+- Sin internet para imágenes en la nube (Pinterest/Unsplash/Wikimedia bloqueados): usar `assets/banco/`, `assets/fotos/`, `assets/rutinas/` y gráficos propios.
+- Helper: `jobs/common/f12.py` (clase `F12`: `media`, `food`, `board`, `split`, `chip`, `icon`, `s` para sfx, `save(music_vol)`), ejemplos en `jobs/reel03/overlays.py` y `jobs/reel04/overlays.py`.
+
+### 10.1 Flujo de cortes (reel03/04) — evita tomas repetidas
+1. `python3 -I scripts/make_plan.py <crudo> <job> --model medium` (normaliza + transcripción del crudo).
+2. `python3 -I scripts/chunk_takes.py <job>` → `jobs/<job>/chunks.txt`: transcribe cada tramo entre silencios POR SEPARADO.
+   Ahí aparecen las tomas repetidas y falsos arranques que la transcripción del crudo entero esconde ("El método..." / "combinás la fuerza y la pertro..." ×3).
+3. Escribir `jobs/<job>/keep.json` (`keep`: tramos del crudo, última toma completa de cada frase; `fix`: palabras mal transcritas)
+   y correr `python3 -I scripts/cut_keep.py <job>` (recorta silencios internos > 0.3 s).
+4. `python3 -I scripts/render_cut.py <job> --key 0x0CBC43` → `cut_keyed.webm`.
+5. `python3 -I scripts/words_from_cut.py <job>` → subtítulos transcritos sobre el audio YA cortado (tiempos exactos).
+6. `python3 -I scripts/check_takes.py <job>` → revisar que ningún tramo repita el arranque del anterior.
+7. `python3 -I jobs/<job>/overlays.py` → stills con `node stills.mjs ../jobs/<job>/plan.json out/x 30 300 ...` (un solo bundle) → render → `finalize.sh`.
+- Música: voz reel03 -21 LUFS → circadian 0.13; reel04 -26 LUFS → 0.08 (regla: 0.15 con voz a -20 LUFS, bajar en proporción).

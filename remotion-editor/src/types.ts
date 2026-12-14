@@ -28,6 +28,11 @@ export type Layout =
       // posiciones horizontales de la persona en el tiempo (centro, fracción del ancho); cambia en seco
       positions?: { at: number; x: number }[];
       tint?: string; // tinte suave del fondo
+    }
+  | {
+      type: "mediaGreen"; // F12: fondo negro, él recortado grande abajo, imágenes arriba a todo el ancho
+      scale?: number; // escala anclada abajo al centro (crudo reel03/04: 1.15)
+      shiftX?: number; // fracción del ancho
     };
 
 export type Overlay =
@@ -68,7 +73,14 @@ export type Overlay =
   | { kind: "neon"; from: number; to: number; text: string; color?: string; x?: number; y?: number; size?: number }
   | { kind: "label"; from: number; to: number; text: string; color: "red" | "green"; x: number; y: number }
   | { kind: "redX"; from: number; to: number; x?: number; y?: number; size?: number }
-  | { kind: "cta"; from: number; to: number; word: string; emoji?: string; color?: string }
+  | { kind: "cta"; from: number; to: number; word: string; emoji?: string; color?: string; y?: number }
+  // ----- F12 green screen clásico (ver MediaStyle.tsx) -----
+  | { kind: "media"; from: number; to: number; src: string; h?: number; y?: number; w?: number; fit?: "cover" | "contain"; zoom?: boolean; video?: boolean; focus?: string; bg?: string }
+  | { kind: "split"; from: number; to: number; left: string; right: string; h?: number; delay?: number }
+  | { kind: "board"; from: number; to: number; h?: number; title?: string; subtitle?: string }
+  | { kind: "title"; from: number; to: number; text: string; y?: number; size?: number; color?: string }
+  | { kind: "watermark"; from: number; to: number; handle: string; x?: number; y?: number; align?: "left" | "right" }
+  | { kind: "outro"; from: number; to: number; handle: string; y?: number }
   // ----- F11 infografía (ver InfoStyle.tsx). Colores: red orange yellow green blue purple gray teal o #hex -----
   | { kind: "chip"; from: number; to: number; text: string; color?: string; size?: "xl" | "lg" | "md" | "sm"; x?: number; y: number }
   | { kind: "stepper"; from: number; to: number; steps: string[]; active: number; color?: string; y?: number; intro?: boolean }
@@ -86,7 +98,7 @@ export type Overlay =
       h?: number;
       draw?: number;
     }
-  | { kind: "icon"; from: number; to: number; icon: string; color?: string; label?: string; labelColor?: string; card?: boolean; size?: number; x: number; y: number }
+  | { kind: "icon"; from: number; to: number; icon: string; color?: string; label?: string; labelColor?: string; card?: boolean; size?: number; labelSize?: "xl" | "lg" | "md" | "sm"; x: number; y: number }
   | { kind: "flow"; from: number; to: number; items: { icon: string; color?: string; label?: string; at: number }[]; y: number; size?: number }
   | {
       kind: "meter";
@@ -184,4 +196,5 @@ export type Plan = {
   music?: { src: string; volume: number; startAt?: number };
   sfx?: { src: string; at: number; volume: number }[];
   voiceVolume?: number;
+  tail?: number; // segundos extra al final con el último cuadro congelado (cierre con logo)
 };

@@ -2,6 +2,7 @@ import React from "react";
 import {
   AbsoluteFill,
   Audio,
+  Freeze,
   Img,
   OffthreadVideo,
   Sequence,
@@ -16,6 +17,7 @@ import "@fontsource/inter/800.css";
 import "@fontsource/inter/900.css";
 import "@fontsource/montserrat/700.css";
 import type { Overlay, Plan, Word } from "./types";
+import { Board, Media, Outro, Split, Title, Watermark } from "./MediaStyle";
 import { Bars, BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, PhotoTile, ResourceCover, Stepper, Wash } from "./InfoStyle";
 
 const FONT = "Inter, sans-serif";
@@ -440,7 +442,7 @@ const RedX: React.FC<Extract<Overlay, { kind: "redX" }>> = ({ x = 0.5, y = 0.3, 
   );
 };
 
-const Cta: React.FC<Extract<Overlay, { kind: "cta" }>> = ({ word, emoji = "👇", color = "white" }) => {
+const Cta: React.FC<Extract<Overlay, { kind: "cta" }>> = ({ word, emoji = "👇", color = "white", y = 0.895 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const full = `“${word.toUpperCase()}”`;
@@ -450,7 +452,7 @@ const Cta: React.FC<Extract<Overlay, { kind: "cta" }>> = ({ word, emoji = "👇"
     <div
       style={{
         position: "absolute",
-        top: 0.895 * 1920,
+        top: y * 1920,
         width: "100%",
         textAlign: "center",
         transform: "translateY(-50%)",
@@ -569,6 +571,18 @@ const renderOverlay = (o: Overlay) => {
     }
     case "bars":
       return <Bars items={o.items.map((it) => ({ ...it, at: it.at !== undefined ? it.at - o.from : undefined }))} x={o.x} y={o.y} w={o.w} h={o.h} />;
+    case "media":
+      return <Media {...o} dur={o.to - o.from} />;
+    case "split":
+      return <Split left={o.left} right={o.right} h={o.h} delay={o.delay} />;
+    case "board":
+      return <Board h={o.h} title={o.title} subtitle={o.subtitle} />;
+    case "title":
+      return <Title text={o.text} y={o.y} size={o.size} color={o.color} />;
+    case "watermark":
+      return <Watermark handle={o.handle} x={o.x} y={o.y} align={o.align} />;
+    case "outro":
+      return <Outro handle={o.handle} y={o.y} />;
     case "wash":
       return <Wash color={o.color} dur={o.to - o.from} />;
   }
@@ -600,12 +614,43 @@ const InfoPresenter: React.FC<{ plan: Plan }> = ({ plan }) => {
   );
 };
 
+// F12: persona grande anclada abajo; al final (plan.tail) queda congelada para el cierre
+const MediaPresenter: React.FC<{ plan: Plan }> = ({ plan }) => {
+  const { fps } = useVideoConfig();
+  const layout = plan.layout as Extract<Plan["layout"], { type: "mediaGreen" }>;
+  const total = plan.segments.reduce((a, s) => a + s.dur, 0);
+  const style: React.CSSProperties = {
+    transformOrigin: "50% 100%",
+    transform: `translateX(${(layout.shiftX ?? 0) * 100}%) scale(${layout.scale ?? 1.15})`,
+  };
+  const last = plan.segments[plan.segments.length - 1];
+  return (
+    <AbsoluteFill>
+      <CutVideo plan={plan} src={plan.video} transparent style={style} />
+      {plan.tail ? (
+        <Sequence from={sec(total, fps)} durationInFrames={sec(plan.tail, fps)} layout="none">
+          <Freeze frame={0}>
+            <OffthreadVideo
+              src={staticFile(plan.video)}
+              trimBefore={Math.max(0, sec(last.src + last.dur, fps) - 3)}
+              transparent
+              muted
+              style={{ width: "100%", height: "100%", objectFit: "cover", ...style }}
+            />
+          </Freeze>
+        </Sequence>
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
 // ---------- Composición principal ----------
 export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
   const { fps } = useVideoConfig();
   const subY = plan.subtitles.y ?? (plan.subtitles.style === "word" ? 0.78 : 0.66);
-  const bgs = plan.overlays.filter((o) => o.kind === "bg");
-  const rest = plan.overlays.filter((o) => o.kind !== "bg");
+  const BACK = ["bg", "media", "split", "board"];
+  const bgs = plan.overlays.filter((o) => BACK.includes(o.kind) || (o as { back?: boolean }).back);
+  const rest = plan.overlays.filter((o) => !bgs.includes(o));
   const layout = plan.layout;
 
   const seq = (o: Overlay, i: number) => (
@@ -661,6 +706,7 @@ export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
           />
         </AbsoluteFill>
       )}
+      {layout.type === "mediaGreen" && <MediaPresenter plan={plan} />}
       {rest.map(seq)}
 
       {plan.subtitles.style === "word" && (
