@@ -61,4 +61,12 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - "Estilo green screen" = fondo negro, él grande abajo, imagen/lámina arriba a todo el ancho, título blanco en el gancho, marca de agua @JULIANTHE.COACH y cierre con logo de IG.
 - Cortes: `chunk_takes.py` → `keep.json` → `cut_keep.py` → `render_cut.py` → `words_from_cut.py` → `check_takes.py` (§10.1).
 - Las imágenes de internet (Pinterest, Unsplash, Wikimedia) están bloqueadas en la nube; si faltan imágenes, pedírselas al usuario o resolver con gráficos.
-- SFX del usuario (error/correct) todavía no están en el repo: se usan los sintetizados de `assets/sfx/`.
+- ~~SFX del usuario pendientes~~ → ya están (ver abajo).
+
+## Reel05 (F13 pantalla dividida BIEN / MAL) — ver GUIA_DE_ESTILO.md §11–12
+- "Pantalla dividida" = los dos personajes lado a lado TODO el tiempo: FLACO CON +30 (izq., rojo) | AUMENTA DE PESO (der., verde),
+  mesa con un plato por lado, comidas que aparecen al nombrarlas y calorías neón rojo/verde debajo. Script clave: `scripts/compose_duo.py`.
+- **SFX del usuario** (click, error, correct) ya están en `assets/sfx/` y se usan en TODOS los reels de ahora en adelante
+  (volúmenes: click 0.35, error 0.5, correct 0.3). Los sintetizados viejos quedaron en `assets/sfx/sintetizados/`.
+- Recortes sin fondo de comidas del banco: `assets/banco/recortes/` (rembg `isnet-general-use`).
+- Al cortar con ffmpeg y `areverse`, poner `-t` ANTES de `-i` (si no, carga todo el audio del crudo y se queda sin memoria).

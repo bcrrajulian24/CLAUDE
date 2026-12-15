@@ -1,0 +1,64 @@
+{
+ "source": "/mnt/project-files/Proyecto Reel pantalla dividida.mp4",
+ "switch": 221.55,
+ "A": {
+  "name": "FLACO CON +30 (remera gris)",
+  "crop": [
+   292,
+   25,
+   274,
+   974
+  ],
+  "side": "left",
+  "idle": [
+   [
+    28.5,
+    43.5
+   ],
+   [
+    88.6,
+    105.5
+   ],
+   [
+    128.5,
+    141.5
+   ],
+   [
+    194.0,
+    215.5
+   ]
+  ]
+ },
+ "B": {
+  "name": "AUMENTA DE PESO (remera blanca)",
+  "crop": [
+   1,
+   25,
+   274,
+   974
+  ],
+  "side": "right",
+  "idle": [
+   [
+    256.3,
+    269.3
+   ],
+   [
+    272.2,
+    286.0
+   ],
+   [
+    292.5,
+    298.0
+   ],
+   [
+    315.2,
+    338.5
+   ],
+   [
+    373.8,
+    400.5
+   ]
+  ]
+ }
+}

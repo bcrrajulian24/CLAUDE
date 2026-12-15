@@ -180,3 +180,29 @@ Copiado del reel que editó el propio usuario (`reel ejemplo green screen`): **f
 6. `python3 -I scripts/check_takes.py <job>` → revisar que ningún tramo repita el arranque del anterior.
 7. `python3 -I jobs/<job>/overlays.py` → stills con `node stills.mjs ../jobs/<job>/plan.json out/x 30 300 ...` (un solo bundle) → render → `finalize.sh`.
 - Música: voz reel03 -21 LUFS → circadian 0.13; reel04 -26 LUFS → 0.08 (regla: 0.15 con voz a -20 LUFS, bajar en proporción).
+
+## 11. F13 – Pantalla dividida BIEN / MAL (reel05, ejemplo "Pantalla dividida BIEN Y MAL")
+Dos personajes **lado a lado todo el tiempo** (cada mitad 540×1920): izquierda **FLACO CON +30** (etiqueta roja), derecha
+**AUMENTA DE PESO** (etiqueta verde). Mientras uno habla, el otro aparece quieto escuchando (sin audio).
+Abajo una **mesa a todo el ancho** (y ≥ 0.715) con un **plato blanco fijo en cada mitad**; las comidas aparecen sobre el plato
+cuando las nombra (recortes PNG sin fondo del banco, `assets/banco/recortes/`), con productos al costado (whey, miel, yogur).
+Al cerrar cada comida: calorías neón debajo del plato (rojo `-400cal` / verde `+900cal`). En cada comida nueva los dos platos se vacían.
+- Crudo del usuario: export de CapCut 576×1024 con cada personaje en una mitad (A = remera gris a la derecha hasta `switch`,
+  B = remera blanca a la izquierda). Los silencios entre tomas son tramos "escuchando" que se usan como relleno (`idle`),
+  evitando los momentos en que se acerca a la cámara (revisar hoja de contacto a 2 fps).
+- Flujo: `make_plan.py` (sobre un recorte cualquiera del crudo, sólo para transcribir) → `chunk_takes.py` → `keep.json`
+  (las tomas en el ORDEN del reel: A desayuno, B desayuno, A almuerzo…) → `cut_keep.py` → **`compose_duo.py <job>`**
+  (lee `jobs/<job>/duo.json`: crop de cada personaje, lado, tramos idle; arma `cut.mp4` 1080×1920 y `plan.turns`)
+  → `words_from_cut.py` → `check_takes.py` → `jobs/<job>/overlays.py` → render → `finalize.sh`.
+- Componentes: overlay `table` (mesa + platos, PNG de `scripts/make_scene.py` en `assets/escena/`), `sticker` con
+  `outline: false` para las comidas, `label` con `size` 50, `neon` (y 0.915, size 80), subtítulos palabra por palabra
+  (Montserrat 50, y 0.575) que siguen al que habla (`subtitles.x` = lista `{at, x}` desde `plan.turns`).
+- CTA: se quitan etiquetas y comidas, portada del recurso arriba a la derecha y “PALABRA” 👇 amarillo sobre la mesa.
+- SFX: `click` (0.35) por cada comida, `error` (0.5) con las calorías rojas, `correct` (0.3) con las verdes, `zoom_in` en t=0 y en el CTA.
+  Música circadian 0.15 con voz a -20.5 LUFS.
+
+## 12. Efectos de sonido del usuario (desde reel05, para TODOS los reels)
+`assets/sfx/click.wav`, `error.wav`, `correct.wav` son ahora los efectos que mandó el usuario (recortados del silencio inicial;
+originales en `assets/sfx/originales/` y en la carpeta compartida `efectos-sonido/`). Los sintetizados viejos quedaron en
+`assets/sfx/sintetizados/` (no usarlos). Son más suaves que los sintetizados: volúmenes de referencia click 0.35, error 0.5,
+correct 0.3 (los volúmenes de reel01–04 eran para los sintetizados). `zoom_in.wav` sigue siendo el sintetizado.

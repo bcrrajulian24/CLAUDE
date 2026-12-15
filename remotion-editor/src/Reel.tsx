@@ -397,7 +397,7 @@ const Neon: React.FC<Extract<Overlay, { kind: "neon" }>> = ({ text, color = "#39
   );
 };
 
-const Label: React.FC<Extract<Overlay, { kind: "label" }>> = ({ text, color, x, y }) => {
+const Label: React.FC<Extract<Overlay, { kind: "label" }>> = ({ text, color, x, y, size = 40 }) => {
   const { width, height } = useVideoConfig();
   const p = usePop();
   return (
@@ -412,7 +412,7 @@ const Label: React.FC<Extract<Overlay, { kind: "label" }>> = ({ text, color, x, 
         borderRadius: 8,
         fontFamily: FONT,
         fontWeight: 900,
-        fontSize: 40,
+        fontSize: size,
         lineHeight: 1.05,
         color: "white",
         textAlign: "center",
@@ -422,6 +422,23 @@ const Label: React.FC<Extract<Overlay, { kind: "label" }>> = ({ text, color, x, 
     >
       {text}
     </div>
+  );
+};
+
+// F13: mesa (textura) desde y hasta abajo, con platos vacíos que quedan fijos
+const Table: React.FC<Extract<Overlay, { kind: "table" }>> = ({ y = 0.72, plates = [] }) => {
+  const { width, height } = useVideoConfig();
+  return (
+    <>
+      <Img src={staticFile("assets/escena/mesa.png")} style={{ position: "absolute", left: 0, top: y * height, width, height: (1 - y) * height, objectFit: "cover" }} />
+      {plates.map((p, i) => (
+        <Img
+          key={i}
+          src={staticFile("assets/escena/plato.png")}
+          style={{ position: "absolute", left: p.x * width, top: p.y * height, width: p.w * width, transform: "translate(-50%,-50%)" }}
+        />
+      ))}
+    </>
   );
 };
 
@@ -522,6 +539,8 @@ const renderOverlay = (o: Overlay) => {
       return <Neon {...o} />;
     case "photoCard":
       return <PhotoCard {...o} />;
+    case "table":
+      return <Table {...o} />;
     case "label":
       return <Label {...o} />;
     case "redX":
@@ -715,7 +734,7 @@ export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
           y={subY}
           font={plan.subtitles.font}
           size={plan.subtitles.size}
-          x={layout.type === "infoGreen" ? (layout.positions ?? 0.5) : 0.5}
+          x={plan.subtitles.x ?? (layout.type === "infoGreen" ? (layout.positions ?? 0.5) : 0.5)}
         />
       )}
       {plan.subtitles.style === "phrase" && <PhraseSubs words={plan.words} y={subY} maxWords={plan.subtitles.maxWords ?? 4} />}

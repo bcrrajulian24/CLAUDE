@@ -71,7 +71,9 @@ export type Overlay =
       rotate?: number;
     }
   | { kind: "neon"; from: number; to: number; text: string; color?: string; x?: number; y?: number; size?: number }
-  | { kind: "label"; from: number; to: number; text: string; color: "red" | "green"; x: number; y: number }
+  | { kind: "label"; from: number; to: number; text: string; color: "red" | "green"; x: number; y: number; size?: number }
+  // F13 pantalla dividida: mesa a todo el ancho abajo + platos vacíos fijos (las comidas van como sticker sin borde)
+  | { kind: "table"; from: number; to: number; y?: number; plates?: { x: number; y: number; w: number }[] }
   | { kind: "redX"; from: number; to: number; x?: number; y?: number; size?: number }
   | { kind: "cta"; from: number; to: number; word: string; emoji?: string; color?: string; y?: number }
   // ----- F12 green screen clásico (ver MediaStyle.tsx) -----
@@ -190,7 +192,7 @@ export type Plan = {
   video: string; // ruta dentro de public/
   segments: Segment[];
   words: Word[];
-  subtitles: { style: "word" | "phrase" | "none"; y?: number; maxWords?: number; font?: "inter" | "montserrat"; size?: number };
+  subtitles: { style: "word" | "phrase" | "none"; y?: number; x?: number | { at: number; x: number }[]; maxWords?: number; font?: "inter" | "montserrat"; size?: number };
   layout: Layout;
   overlays: Overlay[];
   music?: { src: string; volume: number; startAt?: number };
