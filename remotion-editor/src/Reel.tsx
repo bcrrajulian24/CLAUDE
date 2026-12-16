@@ -426,11 +426,11 @@ const Label: React.FC<Extract<Overlay, { kind: "label" }>> = ({ text, color, x, 
 };
 
 // F13: mesa (textura) desde y hasta abajo, con platos vacíos que quedan fijos
-const Table: React.FC<Extract<Overlay, { kind: "table" }>> = ({ y = 0.72, plates = [] }) => {
+const Table: React.FC<Extract<Overlay, { kind: "table" }>> = ({ y = 0.72, mesa = true, plates = [] }) => {
   const { width, height } = useVideoConfig();
   return (
     <>
-      <Img src={staticFile("assets/escena/mesa.png")} style={{ position: "absolute", left: 0, top: y * height, width, height: (1 - y) * height, objectFit: "cover" }} />
+      {mesa && <Img src={staticFile("assets/escena/mesa.png")} style={{ position: "absolute", left: 0, top: y * height, width, height: (1 - y) * height, objectFit: "cover" }} />}
       {plates.map((p, i) => (
         <Img
           key={i}

@@ -57,20 +57,24 @@ class Idle:
 idle = {k: Idle(D[k]["idle"]) for k in ("A", "B")}
 
 
+SPEED = D.get("speed", 1.0)  # p.ej. 1.2 = voz y video 20 % más rápidos (atempo mantiene el tono)
+
+
 def vf(who):
     x, y, w, h = D[who]["crop"]
-    return f"crop={w}:{h}:{x}:{y},scale=540:1920:flags=lanczos,unsharp=5:5:0.5,fps=30,setsar=1"
+    return f"crop={w}:{h}:{x}:{y},scale=540:1920:flags=lanczos,unsharp=5:5:0.5,setpts=PTS/{SPEED},fps=30,setsar=1"
 
 
 lst, turns, t = [], [], 0.0
 for i, s in enumerate(segs):
     who = "A" if s["src"] < D["switch"] else "B"
     other = "B" if who == "A" else "A"
-    dur = s["dur"]
+    dur = s["dur"]  # segundos del crudo
+    odur = dur / SPEED  # segundos en el reel
     # mitad del que habla (con audio)
     talk = os.path.join(parts, f"t{i:02d}.mov")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(s["src"]), "-t", str(dur), "-i", SRC, "-vf", vf(who),
-                    "-af", "afade=t=in:d=0.01,areverse,afade=t=in:d=0.015,areverse",
+                    "-af", f"atempo={SPEED},afade=t=in:d=0.01,areverse,afade=t=in:d=0.015,areverse",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p",
                     "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2", talk], check=True)
     # mitad del que escucha (sin audio, puede venir de varios tramos)
@@ -82,12 +86,12 @@ for i, s in enumerate(segs):
     cat = "".join(f"[v{k}]" for k in range(len(pieces)))
     lis = os.path.join(parts, f"l{i:02d}.mov")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex",
-                    ";".join(flt) + f";{cat}concat=n={len(pieces)}:v=1:a=0[o]", "-map", "[o]", "-t", str(dur),
+                    ";".join(flt) + f";{cat}concat=n={len(pieces)}:v=1:a=0[o]", "-map", "[o]", "-t", str(odur),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", lis], check=True)
     left, right = (talk, lis) if D[who]["side"] == "left" else (lis, talk)
     out = os.path.join(parts, f"p{i:02d}.mov")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", left, "-i", right, "-filter_complex",
-                    "[0:v][1:v]hstack=inputs=2[v]", "-map", "[v]", "-map", f"{0 if left == talk else 1}:a", "-t", str(dur),
+                    "[0:v][1:v]hstack=inputs=2[v]", "-map", "[v]", "-map", f"{0 if left == talk else 1}:a", "-t", str(odur),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p",
                     "-c:a", "pcm_s16le", out], check=True)
     lst.append(f"file 'p{i:02d}.mov'")
@@ -108,6 +112,16 @@ offs, o = [], 0.0
 for r in real:
     offs.append(round(o, 3))
     o += r
+# si ya había subtítulos de una composición anterior, se remapean tramo por tramo (evita re-transcribir)
+old = p.get("seg_bounds")
+if old and p.get("words") and len(old) == len(segs):
+    old_end = old[1:] + [p["segments"][0]["dur"]]
+    def remap(x):
+        k = max(i for i in range(len(old)) if old[i] <= x + 1e-6)
+        f = real[k] / max(1e-6, old_end[k] - old[k])
+        return round(offs[k] + (x - old[k]) * f, 3)
+    for w in p["words"]:
+        w["s"], w["e"] = remap(w["s"]), remap(w["e"])
 os.makedirs(PUB, exist_ok=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", cut, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", os.path.join(PUB, "cut.mp4")], check=True)
 p["video"] = f"jobs/{job}/cut.mp4"

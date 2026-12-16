@@ -73,7 +73,7 @@ export type Overlay =
   | { kind: "neon"; from: number; to: number; text: string; color?: string; x?: number; y?: number; size?: number }
   | { kind: "label"; from: number; to: number; text: string; color: "red" | "green"; x: number; y: number; size?: number }
   // F13 pantalla dividida: mesa a todo el ancho abajo + platos vacíos fijos (las comidas van como sticker sin borde)
-  | { kind: "table"; from: number; to: number; y?: number; plates?: { x: number; y: number; w: number }[] }
+  | { kind: "table"; from: number; to: number; y?: number; mesa?: boolean; plates?: { x: number; y: number; w: number }[] }
   | { kind: "redX"; from: number; to: number; x?: number; y?: number; size?: number }
   | { kind: "cta"; from: number; to: number; word: string; emoji?: string; color?: string; y?: number }
   // ----- F12 green screen clásico (ver MediaStyle.tsx) -----

@@ -182,9 +182,9 @@ Copiado del reel que editó el propio usuario (`reel ejemplo green screen`): **f
 - Música: voz reel03 -21 LUFS → circadian 0.13; reel04 -26 LUFS → 0.08 (regla: 0.15 con voz a -20 LUFS, bajar en proporción).
 
 ## 11. F13 – Pantalla dividida BIEN / MAL (reel05, ejemplo "Pantalla dividida BIEN Y MAL")
-Dos personajes **lado a lado todo el tiempo** (cada mitad 540×1920): izquierda **FLACO CON +30** (etiqueta roja), derecha
-**AUMENTA DE PESO** (etiqueta verde). Mientras uno habla, el otro aparece quieto escuchando (sin audio).
-Abajo una **mesa a todo el ancho** (y ≥ 0.715) con un **plato blanco fijo en cada mitad**; las comidas aparecen sobre el plato
+Dos personajes **lado a lado todo el tiempo** (cada mitad 540×1920): **izquierda AUMENTA DE PESO** (remera blanca, etiqueta verde),
+**derecha FLACO CON +30** (remera gris, etiqueta roja) → así "se miran el uno al otro" (corrección del usuario). Mientras uno habla, el otro aparece quieto escuchando (sin audio).
+**Sin mesa inventada**: se mantiene el fondo real de los clips; sólo un **plato blanco fijo en cada mitad** (overlay `table` con `mesa: false`); las comidas aparecen sobre el plato
 cuando las nombra (recortes PNG sin fondo del banco, `assets/banco/recortes/`), con productos al costado (whey, miel, yogur).
 Al cerrar cada comida: calorías neón debajo del plato (rojo `-400cal` / verde `+900cal`). En cada comida nueva los dos platos se vacían.
 - Crudo del usuario: export de CapCut 576×1024 con cada personaje en una mitad (A = remera gris a la derecha hasta `switch`,
@@ -197,12 +197,17 @@ Al cerrar cada comida: calorías neón debajo del plato (rojo `-400cal` / verde 
 - Componentes: overlay `table` (mesa + platos, PNG de `scripts/make_scene.py` en `assets/escena/`), `sticker` con
   `outline: false` para las comidas, `label` con `size` 50, `neon` (y 0.915, size 80), subtítulos palabra por palabra
   (Montserrat 50, y 0.575) que siguen al que habla (`subtitles.x` = lista `{at, x}` desde `plan.turns`).
-- CTA: se quitan etiquetas y comidas, portada del recurso arriba a la derecha y “PALABRA” 👇 amarillo sobre la mesa.
-- SFX: `click` (0.35) por cada comida, `error` (0.5) con las calorías rojas, `correct` (0.3) con las verdes, `zoom_in` en t=0 y en el CTA.
+- CTA: se quitan etiquetas y comidas, portada del recurso centrada y “PALABRA” 👇 amarillo abajo.
+- **Velocidad x1.2** de ambos clips (`"speed": 1.2` en duo.json; atempo mantiene el tono): su voz cruda se escucha lenta.
+- SFX: SOLO los 3 del usuario. `click` (1.0) cada vez que nombra un alimento (aunque no tenga sticker propio), `error` (0.5) con las
+  calorías rojas, `correct` (0.3) con las verdes. **Nada de `zoom_in`** ni otros efectos.
+- CTA: la portada REAL del recurso (`assets/leadmagnets/30-recetas-700cal.jpg`) **centrada** arriba (x 0.5, y 0.21, w 0.36).
+- Recortes de productos con fondo blanco (yogur bebible, yogur griego): rembg deja huecos blancos → unir máscara rembg + fondo por color
+  y rellenar huecos (o casco convexo para bolsas). Revisar SIEMPRE los recortes sobre fondo oscuro antes de usarlos.
   Música circadian 0.15 con voz a -20.5 LUFS.
 
 ## 12. Efectos de sonido del usuario (desde reel05, para TODOS los reels)
 `assets/sfx/click.wav`, `error.wav`, `correct.wav` son ahora los efectos que mandó el usuario (recortados del silencio inicial;
 originales en `assets/sfx/originales/` y en la carpeta compartida `efectos-sonido/`). Los sintetizados viejos quedaron en
-`assets/sfx/sintetizados/` (no usarlos). Son más suaves que los sintetizados: volúmenes de referencia click 0.35, error 0.5,
+`assets/sfx/sintetizados/` (no usarlos). Son más suaves que los sintetizados: volúmenes de referencia click 1.0 (con 0.35 no se oía), error 0.5,
 correct 0.3 (los volúmenes de reel01–04 eran para los sintetizados). `zoom_in.wav` sigue siendo el sintetizado.

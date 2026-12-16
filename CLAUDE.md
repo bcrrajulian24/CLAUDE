@@ -64,9 +64,10 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - ~~SFX del usuario pendientes~~ → ya están (ver abajo).
 
 ## Reel05 (F13 pantalla dividida BIEN / MAL) — ver GUIA_DE_ESTILO.md §11–12
-- "Pantalla dividida" = los dos personajes lado a lado TODO el tiempo: FLACO CON +30 (izq., rojo) | AUMENTA DE PESO (der., verde),
-  mesa con un plato por lado, comidas que aparecen al nombrarlas y calorías neón rojo/verde debajo. Script clave: `scripts/compose_duo.py`.
+- "Pantalla dividida" = los dos personajes lado a lado TODO el tiempo: AUMENTA DE PESO (izq., verde) | FLACO CON +30 (der., rojo), se miran;
+  SIN mesa inventada (fondo real), un plato por lado, comidas que aparecen al nombrarlas y calorías neón rojo/verde debajo.
+  Clips a x1.2. CTA con la portada real del recurso centrada. Script clave: `scripts/compose_duo.py`.
 - **SFX del usuario** (click, error, correct) ya están en `assets/sfx/` y se usan en TODOS los reels de ahora en adelante
-  (volúmenes: click 0.35, error 0.5, correct 0.3). Los sintetizados viejos quedaron en `assets/sfx/sintetizados/`.
+  (volúmenes: click 1.0 en CADA alimento nombrado, error 0.5, correct 0.3). **Sólo esos 3: nada de zoom_in ni otros efectos.**. Los sintetizados viejos quedaron en `assets/sfx/sintetizados/`.
 - Recortes sin fondo de comidas del banco: `assets/banco/recortes/` (rembg `isnet-general-use`).
 - Al cortar con ffmpeg y `areverse`, poner `-t` ANTES de `-i` (si no, carga todo el audio del crudo y se queda sin memoria).
