@@ -37,6 +37,9 @@ export type Layout =
 
 export type Overlay =
   | { kind: "hook"; from: number; to: number; text: string; y?: number; size?: number }
+  | { kind: "tierItem"; from: number; to: number; flyAt: number; row: number; slot: number; title: string; imgs: { src: string; h?: number; rotate?: number; dx?: number }[]; color?: string; y?: number; small?: number } // F7
+  | { kind: "pop"; from: number; to: number; imgs: { src: string; h?: number; rotate?: number; dx?: number }[]; h?: number; x?: number; y?: number; label?: string; labelColor?: string } // F7 imágenes de apoyo
+  | { kind: "glowCard"; from: number; to: number; src: string; x?: number; y?: number; h?: number } // F7 portada del CTA
   | { kind: "card"; from: number; to: number; text: string; y?: number } // cartel blanco con ‼️
   | { kind: "question"; from: number; to: number; title?: string; text: string }
   | { kind: "section"; from: number; to: number; text: string; y?: number }

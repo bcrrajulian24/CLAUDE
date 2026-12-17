@@ -71,3 +71,10 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
   (volúmenes: click 1.0 en CADA alimento nombrado, error 0.5, correct 0.3). **Sólo esos 3: nada de zoom_in ni otros efectos.**. Los sintetizados viejos quedaron en `assets/sfx/sintetizados/`.
 - Recortes sin fondo de comidas del banco: `assets/banco/recortes/` (rembg `isnet-general-use`).
 - Al cortar con ffmpeg y `areverse`, poner `-t` ANTES de `-i` (si no, carga todo el audio del crudo y se queda sin memoria).
+
+## Reel06 (F7 Tier list, copia de R07) — ver GUIA_DE_ESTILO.md §13
+- Crudo horizontal (1024×576) a la mesa: `raw.mp4` se normaliza a 1920×1080 (no usar el 1080×1920 de make_plan, recorta demasiado) y el layout `tierList` lo encuadra abajo (55 %).
+- Componentes en `remotion-editor/src/TierStyle.tsx`: `tierItem` (badge imágenes + título que aparece sobre él y vuela a su fila al decir "categoría X"), `pop` (imágenes de apoyo con etiqueta neón), `glowCard` (portada del recurso sobre la tabla en el CTA).
+- Imágenes de internet: `raw.githubusercontent.com` SÍ está permitido → íconos 3D de Microsoft Fluent Emoji (MIT) en `assets/iconos3d/` (comida chatarra, snacks, gimnasio, batería/glucógeno…). Comidas reales siguen saliendo del banco.
+- `make_plan`/`cut_keep` pueden comerse una palabra final dicha en voz baja ("músculo"): revisar el final de cada tramo contra `transcript.json`.
+- `finalize.sh` ahora mide y aplica ganancia + limitador (loudnorm de una pasada quedaba en -17 LUFS por los picos de los SFX).

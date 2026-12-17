@@ -18,6 +18,7 @@ import "@fontsource/inter/900.css";
 import "@fontsource/montserrat/700.css";
 import type { Overlay, Plan, Word } from "./types";
 import { Board, Media, Outro, Split, Title, Watermark } from "./MediaStyle";
+import { GlowCard, Pop, TierBoard, TierItem } from "./TierStyle";
 import { Bars, BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, PhotoTile, ResourceCover, Stepper, Wash } from "./InfoStyle";
 
 const FONT = "Inter, sans-serif";
@@ -487,44 +488,16 @@ const Cta: React.FC<Extract<Overlay, { kind: "cta" }>> = ({ word, emoji = "👇"
   );
 };
 
-const TierBoard: React.FC = () => {
-  const rows = [
-    ["S", "#ff4d4d"],
-    ["A", "#ff9f40"],
-    ["B", "#ffe14d"],
-    ["C", "#b6f25b"],
-    ["D", "#4ee05a"],
-  ];
-  return (
-    <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "45%", background: "#111" }}>
-      {rows.map(([l, c], i) => (
-        <div key={l} style={{ position: "absolute", top: `${i * 20}%`, height: "20%", width: "100%", borderBottom: "3px solid #000" }}>
-          <div
-            style={{
-              width: 170,
-              height: "100%",
-              background: c,
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              fontFamily: FONT,
-              fontWeight: 900,
-              fontSize: 84,
-              color: "black",
-            }}
-          >
-            {l}
-          </div>
-        </div>
-      ))}
-    </div>
-  );
-};
-
 const renderOverlay = (o: Overlay) => {
   switch (o.kind) {
     case "hook":
       return <Hook text={o.text} y={o.y ?? 0.22} size={o.size ?? 66} />;
+    case "tierItem":
+      return <TierItem {...o} />;
+    case "pop":
+      return <Pop {...o} />;
+    case "glowCard":
+      return <GlowCard {...o} />;
     case "card":
       return <Card text={o.text} y={o.y ?? 0.2} />;
     case "question":
