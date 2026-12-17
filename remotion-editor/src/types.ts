@@ -13,7 +13,7 @@ export type Segment = {
 export type Layout =
   | { type: "full" } // talking head a pantalla completa
   | { type: "splitTop" } // F2: mitad superior para imágenes, él abajo sobre negro
-  | { type: "tierList" } // F7: tabla arriba, él abajo
+  | { type: "tierList"; tiers?: string[] } // F7: tabla arriba, él abajo (tiers por defecto S,A,B,C,D)
   | { type: "sideBySide"; second: string } // F5: segundo crudo a la derecha
   | {
       type: "greenScreen"; // F4/F10: video recortado (webm con alfa) sobre imágenes de fondo
@@ -37,7 +37,7 @@ export type Layout =
 
 export type Overlay =
   | { kind: "hook"; from: number; to: number; text: string; y?: number; size?: number }
-  | { kind: "tierItem"; from: number; to: number; flyAt: number; row: number; slot: number; title: string; imgs: { src: string; h?: number; rotate?: number; dx?: number }[]; color?: string; y?: number; small?: number } // F7
+  | { kind: "tierItem"; from: number; to: number; flyAt: number; row: number; slot: number; title: string; imgs: { src: string; h?: number; rotate?: number; dx?: number }[]; color?: string; y?: number; small?: number; nrows?: number } // F7
   | { kind: "pop"; from: number; to: number; imgs: { src: string; h?: number; rotate?: number; dx?: number }[]; h?: number; x?: number; y?: number; label?: string; labelColor?: string } // F7 imágenes de apoyo
   | { kind: "glowCard"; from: number; to: number; src: string; x?: number; y?: number; h?: number } // F7 portada del CTA
   | { kind: "card"; from: number; to: number; text: string; y?: number } // cartel blanco con ‼️

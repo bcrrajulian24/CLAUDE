@@ -673,7 +673,7 @@ export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
           <CutVideo plan={plan} src={plan.video} />
         </div>
       )}
-      {layout.type === "tierList" && <TierBoard />}
+      {layout.type === "tierList" && <TierBoard tiers={layout.tiers} />}
 
       {layout.type === "greenScreen" && layout.baseBg && (
         <Img src={staticFile(layout.baseBg)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />

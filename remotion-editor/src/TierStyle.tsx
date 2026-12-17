@@ -6,22 +6,35 @@ import "@fontsource/montserrat/800.css";
 import "@fontsource/montserrat/800-italic.css";
 
 const MONT = "Montserrat, sans-serif";
-export const TIER_ROWS: [string, string][] = [
-  ["S", "#ff4d4d"],
-  ["A", "#ff9f40"],
-  ["B", "#ffe14d"],
-  ["C", "#b6f25b"],
-  ["D", "#4ee05a"],
-];
+// Colores por letra (R07). El usuario usa A/B/C/D (sin S): layout.tiers = ["A","B","C","D"].
+const TIER_COLORS: Record<string, string> = { S: "#ff4d4d", A: "#ff9f40", B: "#ffe14d", C: "#b6f25b", D: "#4ee05a" };
+export const DEFAULT_TIERS = ["S", "A", "B", "C", "D"];
 const BOARD_H = 0.45 * 1920;
-const ROW_H = BOARD_H / 5;
 const LETTER_W = 170;
 
+// Pic: PNG recortado (contorno blanco) o foto .jpg en tarjeta cuadrada con borde blanco (fotos reales de comida).
 export type Pic = { src: string; h?: number; rotate?: number; dx?: number };
+const isPhoto = (src: string) => /\.jpe?g$/i.test(src);
 
 const Pics: React.FC<{ imgs: Pic[]; h: number; gap?: number }> = ({ imgs, h, gap = -14 }) => (
   <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "center" }}>
-    {imgs.map((im, i) => (
+    {imgs.map((im, i) =>
+      isPhoto(im.src) ? (
+        <Img
+          key={i}
+          src={staticFile(im.src)}
+          style={{
+            width: h * 0.88 * (im.h ?? 1),
+            height: h * 0.88 * (im.h ?? 1),
+            objectFit: "cover",
+            marginLeft: i ? Math.max(gap, 8) : 0,
+            borderRadius: 18,
+            border: "5px solid white",
+            boxShadow: "0 0 12px rgba(255,255,255,0.6), 0 6px 12px rgba(0,0,0,0.5)",
+            transform: `translateX(${im.dx ?? 0}px) rotate(${im.rotate ?? 0}deg)`,
+          }}
+        />
+      ) : (
       <Img
         key={i}
         src={staticFile(im.src)}
@@ -32,7 +45,8 @@ const Pics: React.FC<{ imgs: Pic[]; h: number; gap?: number }> = ({ imgs, h, gap
           filter: "drop-shadow(0 0 3px white) drop-shadow(0 0 3px white) drop-shadow(0 6px 10px rgba(0,0,0,0.55))",
         }}
       />
-    ))}
+      ),
+    )}
   </div>
 );
 
@@ -77,7 +91,9 @@ export const TierItem: React.FC<{
   color?: string;
   y?: number;
   small?: number;
-}> = ({ from, flyAt, row, slot, title, imgs, color = "#d61f1f", y = 0.855, small = 0.6 }) => {
+  nrows?: number;
+}> = ({ from, flyAt, row, slot, title, imgs, color = "#d61f1f", y = 0.855, small = 0.6, nrows = 5 }) => {
+  const ROW_H = BOARD_H / nrows;
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const W = 620;
@@ -102,9 +118,11 @@ export const TierItem: React.FC<{
   );
 };
 
-export const TierBoard: React.FC = () => (
+export const TierBoard: React.FC<{ tiers?: string[] }> = ({ tiers = DEFAULT_TIERS }) => {
+  const ROW_H = BOARD_H / tiers.length;
+  return (
   <div style={{ position: "absolute", top: 0, left: 0, width: "100%", height: BOARD_H, background: "#0b0b0b" }}>
-    {TIER_ROWS.map(([l, c], i) => (
+    {tiers.map((l, i) => [l, TIER_COLORS[l] ?? "#888"]).map(([l, c], i) => (
       <div key={l} style={{ position: "absolute", top: i * ROW_H, height: ROW_H, width: "100%", borderBottom: "6px solid #000", boxSizing: "border-box", background: "#141414" }}>
         <div
           style={{
@@ -127,7 +145,8 @@ export const TierBoard: React.FC = () => (
       </div>
     ))}
   </div>
-);
+  );
+};
 
 // Imagen(es) de apoyo que aparecen sobre él mientras explica (pop + flotación suave), con etiqueta opcional.
 export const Pop: React.FC<{ imgs: Pic[]; h?: number; x?: number; y?: number; label?: string; labelColor?: string }> = ({
@@ -144,7 +163,7 @@ export const Pop: React.FC<{ imgs: Pic[]; h?: number; x?: number; y?: number; la
   const bob = Math.sin(frame / 9) * 5;
   return (
     <div style={{ position: "absolute", left: x * width, top: y * height + bob, transform: `translate(-50%,-50%) scale(${p})`, display: "flex", flexDirection: "column", alignItems: "center" }}>
-      <Pics imgs={imgs} h={h} gap={6} />
+      {imgs.length ? <Pics imgs={imgs} h={h} gap={6} /> : null}
       {label ? (
         <div
           style={{
@@ -152,7 +171,7 @@ export const Pop: React.FC<{ imgs: Pic[]; h?: number; x?: number; y?: number; la
             fontFamily: MONT,
             fontWeight: 800,
             fontStyle: "italic",
-            fontSize: 62,
+            fontSize: imgs.length ? 62 : 84,
             color: labelColor,
             whiteSpace: "nowrap",
             WebkitTextStroke: "3px rgba(0,0,0,0.85)",

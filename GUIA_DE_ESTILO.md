@@ -213,10 +213,10 @@ originales en `assets/sfx/originales/` y en la carpeta compartida `efectos-sonid
 correct 0.3 (los volúmenes de reel01–04 eran para los sintetizados). `zoom_in.wav` sigue siendo el sintetizado.
 
 ## 13. F7 – Tier list (reel06, copia de R07)
-- Tabla arriba (45 %): filas S rojo / A naranja / B amarillo / C verde claro / D verde, letra en cuadrado de color, fondo negro. Él abajo (55 %) en plano medio a la mesa.
+- **Velocidad x1.2.** Tabla arriba (45 %): el usuario usa **A / B / C / D sin S** (A naranja / B amarillo / C verde claro / D verde), letra en cuadrado de color, fondo negro. Él abajo (55 %) en plano medio a la mesa.
 - Gancho: cartel blanco "TIER LIST: <TEMA> ECTOMORFOS‼️" sobre la tabla los primeros ~2 s.
 - Cada ítem: badge (1–3 imágenes con contorno blanco + pastilla de color con el título en Montserrat 800 itálica) aparece sobre él al nombrarlo (click 1.0)
-  y vuela en arco a su fila al decir la categoría (D → `error` 0.5, S → `correct` 0.3, otras → click 0.6). En la fila queda a escala 0.6, uno al lado del otro.
-- Mientras explica: imágenes de apoyo `pop` (banco + íconos 3D) con etiqueta neón (rojo malo / verde bueno / amarillo matiz), una cada 2–3 s.
+  y vuela en arco a su fila al decir la categoría (D → `error` 0.5, A → `correct` 0.3, otras → click 0.6); X roja (`redX`, + error) sobre lo innecesario. En la fila queda a escala 0.6, uno al lado del otro.
+- Mientras explica: fotos reales de apoyo `pop` (banco + `assets/internet/`, NUNCA emojis) con etiqueta neón (rojo malo / verde bueno / amarillo matiz), una cada 2–3 s.
 - Subtítulos palabra por palabra Montserrat 62, y 0.725. CTA: portada real del recurso con borde blanco y glow sobre la tabla + “PALABRA” 👇 (y 0.86).
 - Script: `jobs/reel06/overlays.py`.

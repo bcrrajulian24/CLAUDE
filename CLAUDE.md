@@ -73,8 +73,14 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - Al cortar con ffmpeg y `areverse`, poner `-t` ANTES de `-i` (si no, carga todo el audio del crudo y se queda sin memoria).
 
 ## Reel06 (F7 Tier list, copia de R07) — ver GUIA_DE_ESTILO.md §13
-- Crudo horizontal (1024×576) a la mesa: `raw.mp4` se normaliza a 1920×1080 (no usar el 1080×1920 de make_plan, recorta demasiado) y el layout `tierList` lo encuadra abajo (55 %).
-- Componentes en `remotion-editor/src/TierStyle.tsx`: `tierItem` (badge imágenes + título que aparece sobre él y vuela a su fila al decir "categoría X"), `pop` (imágenes de apoyo con etiqueta neón), `glowCard` (portada del recurso sobre la tabla en el CTA).
-- Imágenes de internet: `raw.githubusercontent.com` SÍ está permitido → íconos 3D de Microsoft Fluent Emoji (MIT) en `assets/iconos3d/` (comida chatarra, snacks, gimnasio, batería/glucógeno…). Comidas reales siguen saliendo del banco.
+- **Velocidad x1.2 en TODOS los reels viralizables** (todo formato salvo el crudo hablando a cámara / talking head): acelerar `parts/cut.mov`
+  con `setpts=PTS/1.2` + `atempo=1.2`, re-transcribir con `words_from_cut.py` y dividir los tiempos de overlays por `plan.speed`.
+- **Tier list del usuario = A, B, C, D (SIN fila S)**: `layout.tiers = ["A","B","C","D"]`. Nunca mover un ítem a otra categoría distinta de la que dice.
+- **NADA de emojis** (ni íconos 3D tipo WhatsApp/Facebook) para comidas: sólo fotos reales (banco del usuario, recortes, o fotos reales de internet en tarjeta con borde blanco).
+  Si no hay foto para una idea abstracta (insulina, glucógeno, nutricionistas), sólo etiqueta neón grande.
+- Fotos reales de internet: Pinterest/Unsplash/Wikimedia bloqueados, pero huggingface.co sí → dataset Food-101 (`ethz/food101`, parquet de validación)
+  para comida chatarra (hamburguesa, papas fritas, donas, pizza, pancho) en `assets/internet/` (ver LEEME.md).
+- Crudo horizontal (1024×576) a la mesa: `raw.mp4` se normaliza a 1920×1080 (no el 1080×1920 de make_plan, recorta demasiado) y el layout `tierList` lo encuadra abajo (55 %).
+- Componentes en `remotion-editor/src/TierStyle.tsx`: `tierItem` (badge fotos + título que aparece sobre él y vuela a su fila al decir "categoría X"; `nrows`, `small` 0.7 con 4 filas), `pop` (fotos de apoyo con etiqueta neón, o sólo etiqueta), `glowCard` (portada del recurso sobre la tabla en el CTA). Fotos `.jpg` se muestran en tarjeta, PNG como recorte.
 - `make_plan`/`cut_keep` pueden comerse una palabra final dicha en voz baja ("músculo"): revisar el final de cada tramo contra `transcript.json`.
 - `finalize.sh` ahora mide y aplica ganancia + limitador (loudnorm de una pasada quedaba en -17 LUFS por los picos de los SFX).
