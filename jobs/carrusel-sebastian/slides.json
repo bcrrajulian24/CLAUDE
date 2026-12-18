@@ -1,0 +1,85 @@
+{
+ "name": "SEBASTIÁN",
+ "slides": [
+  {
+   "id": "01_portada",
+   "type": "cover",
+   "left": {
+    "img": "antes_frente",
+    "kg": "80 kg",
+    "pos": "50% 30%"
+   },
+   "right": {
+    "img": "ahora_frente",
+    "kg": "86,5 kg",
+    "pos": "50% 30%"
+   },
+   "title": "Cómo Sebastián ganó<br><mark>+6,5 kg en 90 días</mark> siendo<br><b>ECTOMORFO</b>"
+  },
+  {
+   "id": "02_slide1",
+   "type": "media",
+   "text": [
+    "Sebastián llevaba tiempo estancado sin pasar la [[barrera de los 80 kg]].",
+    "Ya entrenaba y comía “bastante”, pero la balanza no se movía y su físico seguía igual."
+   ],
+   "media": [
+    {
+     "img": "antes_perfil",
+     "pos": "50% 40%"
+    }
+   ],
+   "size": "single"
+  },
+  {
+   "id": "03_slide2",
+   "type": "chart",
+   "text": [
+    "Ajustamos su alimentación [[priorizando carbohidratos]] y comidas fáciles de sostener, y su peso empezó a subir desde las primeras semanas."
+   ]
+  },
+  {
+   "id": "04_slide3",
+   "type": "media",
+   "text": [
+    "Con una rutina de 4 días enfocada en mejorar la técnica y [[progresar en cargas]], ganó la masa muscular que nunca tuvo: ahora puede [[llenar las remeras]] y entrenar con confianza."
+   ],
+   "media": [
+    {
+     "img": "ahora_biceps",
+     "pos": "50% 35%"
+    },
+    {
+     "video": true
+    }
+   ],
+   "size": "pair"
+  },
+  {
+   "id": "05_slide4",
+   "type": "media",
+   "text": [
+    "3 meses después logramos un [[nuevo récord de peso corporal]] (80 vs 86,5 kg), ganando masa muscular y mejorando su estructura.",
+    "Su proceso continúa: el próximo objetivo son los 90 kg."
+   ],
+   "media": [
+    {
+     "img": "antes_frente",
+     "pos": "50% 32%",
+     "badge": "ANTES · 80 kg"
+    },
+    {
+     "img": "ahora_frente",
+     "pos": "50% 32%",
+     "badge": "AHORA · <span class=r>86,5 kg</span>"
+    }
+   ],
+   "size": "pair2"
+  },
+  {
+   "id": "06_slide5",
+   "type": "cta",
+   "html": "Comenta <b>\"SEBA\"</b> si quieres [[ganar 5-7 kg]] y dejar de verte como un adolescente"
+  }
+ ]
+}
