@@ -29,6 +29,7 @@ function css(story) {
   .badge{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);white-space:nowrap;background:rgba(20,20,20,.72);color:#fff;
     font-weight:600;font-size:${story ? 28 : 25}px;letter-spacing:-0.02em;padding:9px 20px;border-radius:40px}
   .r{color:#FF3B3B}
+  .g{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 10' preserveAspectRatio='none'><path d='M1 6.5 C 40 3.5, 120 3, 199 5.5' stroke='%232F6BFF' stroke-width='3' fill='none' stroke-linecap='round'/></svg>") left bottom/100% 8px no-repeat;padding-bottom:5px}
   /* portada */
   .cover{position:absolute;inset:0;display:flex;background:#000}
   .cover .half{flex:1;position:relative;overflow:hidden}
@@ -79,7 +80,7 @@ function chartSVG() {
 function slideHTML(s, story) {
   let body = '';
   if (s.type === 'cover') {
-    const half = (m, side) => `<div class="half">${m.shift ? `<img src="${IMG}${m.img}.jpg" style="position:absolute;inset:0;object-position:50% 0%;filter:blur(28px);transform:scale(1.15)">` : ''}<img src="${IMG}${m.img}.jpg" style="position:relative;object-position:${m.pos};${m.shift ? `transform:translateY(${m.shift}%);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 9%)` : ''}"><div class="kg" style="${side}:26px">${m.kg}</div></div>`;
+    const half = (m, side) => `<div class="half">${m.fitw ? `<img src="${IMG}${m.img}.jpg" style="position:absolute;inset:0;object-position:50% 0%;filter:blur(28px);transform:scale(1.15)"><img src="${IMG}${m.img}.jpg" style="position:absolute;width:${m.fitw[story ? 1 : 0]}%;height:auto;left:${(100 - m.fitw[story ? 1 : 0]) / 2}%;top:${m.top[story ? 1 : 0]}%;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 85%,transparent 100%)">` : `<img src="${IMG}${m.img}.jpg" style="object-position:${m.pos}">`}<div class="kg" style="${side}:26px">${m.kg}</div></div>`;
     body = `<div class="cover">${half(s.left, 'left')}${half(s.right, 'right')}<div class="grad"></div><div class="ctitle">${s.title}</div></div>`;
   } else if (s.type === 'cta') {
     body = `<div class="cta">${fmt(s.html)}</div>`;
