@@ -7,12 +7,13 @@
    "left": {
     "img": "antes_frente",
     "kg": "80 kg",
-    "pos": "50% 30%"
+    "pos": "50% 0%",
+    "shift": 11
    },
    "right": {
-    "img": "ahora_frente",
+    "img": "ahora_biceps",
     "kg": "86,5 kg",
-    "pos": "50% 30%"
+    "pos": "50% 0%"
    },
    "title": "Cómo Sebastián ganó<br><mark>+6,5 kg en 90 días</mark> siendo<br><b>ECTOMORFO</b>"
   },
@@ -35,7 +36,7 @@
    "id": "03_slide2",
    "type": "chart",
    "text": [
-    "Ajustamos su alimentación [[priorizando carbohidratos]] y comidas fáciles de sostener, y su peso empezó a subir desde las primeras semanas."
+    "Ajustando su alimentación, [[priorizando los carbohidratos]] en vez de la proteína y solo con 4 comidas diarias, alcanzó pesos que nunca había alcanzado en el primer mes de trabajo."
    ]
   },
   {
@@ -59,8 +60,7 @@
    "id": "05_slide4",
    "type": "media",
    "text": [
-    "3 meses después logramos un [[nuevo récord de peso corporal]] (80 vs 86,5 kg), ganando masa muscular y mejorando su estructura.",
-    "Su proceso continúa: el próximo objetivo son los 90 kg."
+    "3 meses después logramos un [[nuevo récord de peso corporal]] (80 vs 86,5 kg), ganando masa muscular y mejorando su estructura."
    ],
    "media": [
     {

@@ -79,7 +79,7 @@ function chartSVG() {
 function slideHTML(s, story) {
   let body = '';
   if (s.type === 'cover') {
-    const half = (m, side) => `<div class="half"><img src="${IMG}${m.img}.jpg" style="object-position:${m.pos}"><div class="kg" style="${side}:26px">${m.kg}</div></div>`;
+    const half = (m, side) => `<div class="half">${m.shift ? `<img src="${IMG}${m.img}.jpg" style="position:absolute;inset:0;object-position:50% 0%;filter:blur(28px);transform:scale(1.15)">` : ''}<img src="${IMG}${m.img}.jpg" style="position:relative;object-position:${m.pos};${m.shift ? `transform:translateY(${m.shift}%);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 9%)` : ''}"><div class="kg" style="${side}:26px">${m.kg}</div></div>`;
     body = `<div class="cover">${half(s.left, 'left')}${half(s.right, 'right')}<div class="grad"></div><div class="ctitle">${s.title}</div></div>`;
   } else if (s.type === 'cta') {
     body = `<div class="cta">${fmt(s.html)}</div>`;
@@ -87,7 +87,7 @@ function slideHTML(s, story) {
     const txt = `<div class="txt">${s.text.map(t => `<p>${fmt(t)}</p>`).join('')}</div>`;
     let media = '';
     if (s.type === 'chart') {
-      media = `<div class="chart"><h3>Análisis de progreso</h3><div class="sub">Peso, calorías y pasos — toda la data registrada</div><img src="${IMG}grafica.jpg" style="width:100%;display:block;margin-top:18px"></div>`;
+      media = `<div class="card" style="width:${story ? 1000 : 960}px;margin-bottom:${story ? 120 : 90}px"><img src="${IMG}captura_loom.jpg" style="width:100%;height:auto;display:block"></div>`;
     } else {
       const sz = { single: story ? [540, 950] : [460, 740], pair: story ? [440, 780] : [400, 650], pair2: story ? [450, 800] : [420, 640] }[s.size];
       media = s.media.map(m => m.video ? `<div class="card video" data-video="1" style="width:${sz[0]}px;height:${sz[1]}px"></div>` : photo(m, sz[0], sz[1])).join('');
