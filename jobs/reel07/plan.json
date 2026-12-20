@@ -791,21 +791,13 @@
    "style": "word",
    "font": "montserrat",
    "size": 60,
-   "y": 0.915
+   "y": 0.872
   },
   "layout": {
    "type": "splitTop",
    "top": 0.5
   },
   "overlays": [
-   {
-    "kind": "watermark",
-    "from": 0,
-    "to": 39.13,
-    "handle": "@JULIANTHE.COACH",
-    "x": 0.04,
-    "y": 0.515
-   },
    {
     "kind": "title",
     "from": 0,
@@ -1276,7 +1268,7 @@
    {
     "kind": "resourceCover",
     "from": 34.04,
-    "to": 41.63,
+    "to": 39.13,
     "x": 0.5,
     "y": 0.235,
     "w": 0.3,
@@ -1288,13 +1280,6 @@
     "to": 39.13,
     "word": "CARBOS",
     "y": 0.47
-   },
-   {
-    "kind": "outro",
-    "from": 39.13,
-    "to": 41.63,
-    "handle": "@JULIANTHE.COACH",
-    "y": 0.4
    }
   ],
   "source_segments": [
@@ -1316,7 +1301,6 @@
    22.9,
    33.8
   ],
-  "tail": 2.5,
   "sfx": [
    {
     "src": "assets/sfx/click.wav",

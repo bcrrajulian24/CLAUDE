@@ -88,7 +88,14 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 ## Reel07 (F2 B-roll dividido, talking head) — desayuno pan con huevo → tostada francesa
 - Crudo a cámara (720×1280, sin green screen) → velocidad NORMAL (excepción talking head). Layout `splitTop` (`top` 0.5, opcional `focus`):
   arriba fotos/láminas del banco (look F12: fondo negro o lámina clara, recortes que se suman al nombrarlos, neón de calorías), él abajo.
-  `plan.tail` ahora también congela el último cuadro en `splitTop` (cierre con logo de IG).
-- Subtítulos a y 0.915 (en este encuadre la cara llega a ~0.84) y CTA “CARBOS” arriba de él (y 0.47) bajo la portada real.
+  (`plan.tail` también congela el último cuadro en `splitTop`, pero ya NO se usa: ver regla de abajo).
+- Subtítulos a y 0.872 (entre barbilla y cuello en este encuadre) y CTA “CARBOS” arriba de él (y 0.47) bajo la portada real.
 - Neón sobre lámina clara se lee mal: usar fondo negro para comparaciones de calorías y chips en las láminas.
 - Música circadian 0.12 con voz cruda a -22 LUFS. Script: `jobs/reel07/overlays.py`.
+
+## Reglas del usuario (feedback reel07) — OBLIGATORIAS en TODOS los formatos
+- **NADA de marca de agua @JULIANTHE.COACH ni cierre congelado con pantalla negra y logo de IG** (`watermark`/`outro`/`plan.tail`):
+  venían de un reel descargado de Instagram, no son parte de la edición; quedan feos. El reel corta cuando termina de hablar.
+  (Esto reemplaza lo que dice GUIA_DE_ESTILO.md §10 y el `save()` de `jobs/common/f12.py`.)
+- **Subtítulos SIEMPRE entre la barbilla y el cuello** (justo debajo de la boca/barba), no más abajo en el pecho: así el ojo no salta
+  entre el borde inferior y las imágenes de arriba. Medir en un still dónde queda la barbilla en cada encuadre.

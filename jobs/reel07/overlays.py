@@ -118,19 +118,17 @@ R.s("error", t(123), 0.5)
 R.chip(t(130), t(134), "Progresar", "green", 0.17, "md", x=0.74)
 R.s("correct", t(130), 0.3)
 # 13. CTA: portada real del recurso (10 carbos rápida / 10 lenta) + "CARBOS"
-R.add(kind="resourceCover", **{"from": t(134), "to": E + 2.5}, x=0.5, y=0.235, w=0.3, src="assets/leadmagnets/carbos-rapida-lenta.jpg")
+R.add(kind="resourceCover", **{"from": t(134), "to": E}, x=0.5, y=0.235, w=0.3, src="assets/leadmagnets/carbos-rapida-lenta.jpg")
 R.s("click", t(134), 1.0)
 R.add(kind="cta", **{"from": t(135), "to": E}, word="CARBOS", y=0.47)
 
 # ---- guardar (layout dividido, sin zoom_in, música más baja) ----
 p = R.p
-TAIL = 2.5
+TAIL = 0  # sin cierre congelado ni logo: corta cuando termina de hablar
 p["layout"] = {"type": "splitTop", "top": 0.5}
-p["subtitles"] = {"style": "word", "font": "montserrat", "size": 60, "y": 0.915}
-p["tail"] = TAIL
+p["subtitles"] = {"style": "word", "font": "montserrat", "size": 60, "y": 0.872}
+p.pop("tail", None)
 total = E + TAIL
-R.ov.insert(0, {"kind": "watermark", "from": 0, "to": E, "handle": HANDLE, "x": 0.04, "y": 0.515})
-R.ov.append({"kind": "outro", "from": E, "to": total, "handle": HANDLE, "y": 0.4})
 for o in R.ov:
     o["from"], o["to"] = round(o["from"], 2), round(min(o["to"], total), 2)
 p["overlays"] = R.ov
