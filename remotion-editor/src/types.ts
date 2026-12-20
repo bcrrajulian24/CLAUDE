@@ -12,7 +12,7 @@ export type Segment = {
 
 export type Layout =
   | { type: "full" } // talking head a pantalla completa
-  | { type: "splitTop" } // F2: mitad superior para imágenes, él abajo sobre negro
+  | { type: "splitTop"; top?: number; focus?: string } // F2: imágenes arriba, él abajo desde `top` (fracción, default 0.5); focus = object-position del crudo
   | { type: "tierList"; tiers?: string[] } // F7: tabla arriba, él abajo (tiers por defecto S,A,B,C,D)
   | { type: "sideBySide"; second: string } // F5: segundo crudo a la derecha
   | {

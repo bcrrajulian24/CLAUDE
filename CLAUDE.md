@@ -84,3 +84,11 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - Componentes en `remotion-editor/src/TierStyle.tsx`: `tierItem` (badge fotos + título que aparece sobre él y vuela a su fila al decir "categoría X"; `nrows`, `small` 0.7 con 4 filas), `pop` (fotos de apoyo con etiqueta neón, o sólo etiqueta), `glowCard` (portada del recurso sobre la tabla en el CTA). Fotos `.jpg` se muestran en tarjeta, PNG como recorte.
 - `make_plan`/`cut_keep` pueden comerse una palabra final dicha en voz baja ("músculo"): revisar el final de cada tramo contra `transcript.json`.
 - `finalize.sh` ahora mide y aplica ganancia + limitador (loudnorm de una pasada quedaba en -17 LUFS por los picos de los SFX).
+
+## Reel07 (F2 B-roll dividido, talking head) — desayuno pan con huevo → tostada francesa
+- Crudo a cámara (720×1280, sin green screen) → velocidad NORMAL (excepción talking head). Layout `splitTop` (`top` 0.5, opcional `focus`):
+  arriba fotos/láminas del banco (look F12: fondo negro o lámina clara, recortes que se suman al nombrarlos, neón de calorías), él abajo.
+  `plan.tail` ahora también congela el último cuadro en `splitTop` (cierre con logo de IG).
+- Subtítulos a y 0.915 (en este encuadre la cara llega a ~0.84) y CTA “CARBOS” arriba de él (y 0.47) bajo la portada real.
+- Neón sobre lámina clara se lee mal: usar fondo negro para comparaciones de calorías y chips en las láminas.
+- Música circadian 0.12 con voz cruda a -22 LUFS. Script: `jobs/reel07/overlays.py`.

@@ -606,6 +606,25 @@ const InfoPresenter: React.FC<{ plan: Plan }> = ({ plan }) => {
   );
 };
 
+// Último fotograma congelado durante plan.tail (cierre con el logo) para layouts sin recorte
+const TailFreeze: React.FC<{ plan: Plan; style?: React.CSSProperties }> = ({ plan, style }) => {
+  const { fps } = useVideoConfig();
+  const total = plan.segments.reduce((a, s) => a + s.dur, 0);
+  const last = plan.segments[plan.segments.length - 1];
+  return (
+    <Sequence from={sec(total, fps)} durationInFrames={sec(plan.tail ?? 0, fps)} layout="none">
+      <Freeze frame={0}>
+        <OffthreadVideo
+          src={staticFile(plan.video)}
+          trimBefore={Math.max(0, sec(last.src + last.dur, fps) - 3)}
+          muted
+          style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", ...style }}
+        />
+      </Freeze>
+    </Sequence>
+  );
+};
+
 // F12: persona grande anclada abajo; al final (plan.tail) queda congelada para el cierre
 const MediaPresenter: React.FC<{ plan: Plan }> = ({ plan }) => {
   const { fps } = useVideoConfig();
@@ -669,8 +688,18 @@ export const Reel: React.FC<{ plan: Plan }> = ({ plan }) => {
         </>
       )}
       {(layout.type === "splitTop" || layout.type === "tierList") && (
-        <div style={{ position: "absolute", left: 0, top: layout.type === "tierList" ? "45%" : "50%", width: "100%", bottom: 0, overflow: "hidden" }}>
-          <CutVideo plan={plan} src={plan.video} />
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: layout.type === "tierList" ? "45%" : `${(layout.top ?? 0.5) * 100}%`,
+            width: "100%",
+            bottom: 0,
+            overflow: "hidden",
+          }}
+        >
+          <CutVideo plan={plan} src={plan.video} style={layout.type === "splitTop" && layout.focus ? { objectPosition: layout.focus } : undefined} />
+          {layout.type === "splitTop" && plan.tail ? <TailFreeze plan={plan} style={layout.focus ? { objectPosition: layout.focus } : undefined} /> : null}
         </div>
       )}
       {layout.type === "tierList" && <TierBoard tiers={layout.tiers} />}
