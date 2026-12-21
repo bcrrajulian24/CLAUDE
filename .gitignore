@@ -1,7 +1,7 @@
 node_modules/
 out/
 __pycache__/
-remotion-editor/public/assets/
+remotion-editor/public/assets
 remotion-editor/public/jobs/
 jobs/*/raw*
 entregas/
