@@ -18,6 +18,7 @@ import "@fontsource/inter/900.css";
 import "@fontsource/montserrat/700.css";
 import type { Overlay, Plan, Word } from "./types";
 import { Board, Media, Outro, Split, Title, Watermark } from "./MediaStyle";
+import { FoodSticker } from "./VerdictStyle";
 import { GlowCard, Pop, TierBoard, TierItem } from "./TierStyle";
 import { Bars, BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, PhotoTile, ResourceCover, Stepper, Wash } from "./InfoStyle";
 
@@ -103,7 +104,7 @@ const WordSubs: React.FC<{ words: Word[]; y: number; x?: number | { at: number; 
         textAlign: "center",
         fontFamily: mont ? "Montserrat, sans-serif" : FONT,
         fontWeight: mont ? 700 : 800,
-        fontSize: size,
+        fontSize: cur.size ?? size,
         letterSpacing: mont ? -0.5 : undefined,
         color: "white",
         // F11: contorno fino oscuro + sombra suave (como la versión corregida del usuario)
@@ -498,6 +499,8 @@ const renderOverlay = (o: Overlay) => {
       return <Pop {...o} />;
     case "glowCard":
       return <GlowCard {...o} />;
+    case "foodSticker":
+      return <FoodSticker {...o} />;
     case "card":
       return <Card text={o.text} y={o.y ?? 0.2} />;
     case "question":

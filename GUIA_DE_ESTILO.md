@@ -220,3 +220,11 @@ correct 0.3 (los volúmenes de reel01–04 eran para los sintetizados). `zoom_in
 - Mientras explica: fotos reales de apoyo `pop` (banco + `assets/internet/`, NUNCA emojis) con etiqueta neón (rojo malo / verde bueno / amarillo matiz), una cada 2–3 s.
 - Subtítulos palabra por palabra Montserrat 62, y 0.725. CTA: portada real del recurso con borde blanco y glow sobre la tabla + “PALABRA” 👇 (y 0.86).
 - Script: `jobs/reel06/overlays.py`.
+
+## 14. F6 – "Voz en off y sticker de alimentos" (reel09, copia de R06)
+- Plano fijo de él a pantalla completa (`layout full`). Dos carteles fijos arriba (y 0.165): rojo FLACO… / verde AUMENTA DE PESO, visibles desde el fotograma 0 (`from` negativo).
+- Overlay `foodSticker` (`remotion-editor/src/VerdictStyle.tsx`): aparece grande (y 0.735, borde blanco con halo) cuando la voz en off nombra la comida, admite varias
+  partes que se suman al nombrarlas (`parts[].at`), y en `flyAt` (gesto de la mano) vuela a su columna (`toX`, `toY`: 0.236 + 0.066 por fila).
+- Subtítulos Montserrat entre barbilla y cuello (y 0.55): voz en off a 78 px (`words[].size`), su respuesta a 60 px.
+- SFX: `click` por alimento, `error` / `correct` al aterrizar en la columna.
+- CTA: se van carteles y comidas; portada del recurso sobre la cabeza y “PALABRA” 👇 amarilla (y 0.895). Script: `jobs/reel09/overlays.py`.

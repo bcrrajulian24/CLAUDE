@@ -109,3 +109,9 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - Recortes nuevos en `assets/banco/recortes/`: atún, huevo duro, aceite, bife, banana en rodajas, vaso de leche, yogur entero, huevos con tostadas + café (dos capas de la misma foto).
 - **Feedback v2:** el crudo ya venía a la velocidad que quería → `"speed": 1.0` (62 s). El x1.2 lo pidió porque su voz sonaba lenta en otros crudos: si el crudo ya viene ágil, no acelerarlo de más.
   Cartel rojo de este reel: "FLACO EL / PRÓXIMO AÑO" (dos líneas) en vez de "FLACO CON +30". El resto quedó aprobado ("todo perfecto").
+
+## Reel09 (F6 "voz en off y sticker de alimentos", copia de R06) — ver GUIA_DE_ESTILO.md §14
+- Así llama el usuario al estilo de R06: la voz en off nombra la comida (sticker grande sobre él), él da el veredicto y el sticker vuela a su columna.
+- **Lado de cada cartel = hacia donde señala con la mano** en el crudo (reel09: FLACO izquierda, AUMENTA derecha). Mirar hoja de contacto a 4 fps.
+- Crudo ya ágil (~200 palabras/min) → velocidad 1.0. Voz a -21.7 LUFS → música 0.12, click 0.85, error 0.42, correct 0.26.
+- Recortes nuevos en `assets/banco/recortes/`: avena_yogur_frutillas, ensalada_pollo, bife_con_papas, batido_proteina.

@@ -1,0 +1,701 @@
+{
+ "plan": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "video": "jobs/reel09/raw.mp4",
+  "segments": [
+   {
+    "src": 0.07,
+    "dur": 11.65
+   },
+   {
+    "src": 11.9,
+    "dur": 11.78
+   }
+  ],
+  "words": [
+   {
+    "w": "Bowl",
+    "s": 0.0,
+    "e": 0.51,
+    "size": 78
+   },
+   {
+    "w": "de",
+    "s": 0.51,
+    "e": 0.71,
+    "size": 78
+   },
+   {
+    "w": "avena",
+    "s": 0.71,
+    "e": 1.01,
+    "size": 78
+   },
+   {
+    "w": "con",
+    "s": 1.01,
+    "e": 1.21,
+    "size": 78
+   },
+   {
+    "w": "yogur",
+    "s": 1.21,
+    "e": 1.61,
+    "size": 78
+   },
+   {
+    "w": "griego.",
+    "s": 1.61,
+    "e": 1.97,
+    "size": 78
+   },
+   {
+    "w": "Se",
+    "s": 2.01,
+    "e": 2.17
+   },
+   {
+    "w": "queda",
+    "s": 2.17,
+    "e": 2.31
+   },
+   {
+    "w": "flaco",
+    "s": 2.31,
+    "e": 2.57
+   },
+   {
+    "w": "otro",
+    "s": 2.57,
+    "e": 2.73
+   },
+   {
+    "w": "año",
+    "s": 2.73,
+    "e": 2.87
+   },
+   {
+    "w": "más.",
+    "s": 2.87,
+    "e": 3.17
+   },
+   {
+    "w": "Ensalada,",
+    "s": 3.65,
+    "e": 4.09,
+    "size": 78
+   },
+   {
+    "w": "atún,",
+    "s": 4.23,
+    "e": 4.39,
+    "size": 78
+   },
+   {
+    "w": "huevo",
+    "s": 4.55,
+    "e": 4.79,
+    "size": 78
+   },
+   {
+    "w": "y",
+    "s": 4.79,
+    "e": 5.01,
+    "size": 78
+   },
+   {
+    "w": "pollo.",
+    "s": 5.01,
+    "e": 5.23,
+    "size": 78
+   },
+   {
+    "w": "Se",
+    "s": 5.37,
+    "e": 5.49
+   },
+   {
+    "w": "queda",
+    "s": 5.49,
+    "e": 5.61
+   },
+   {
+    "w": "flaco",
+    "s": 5.61,
+    "e": 5.85
+   },
+   {
+    "w": "el",
+    "s": 5.85,
+    "e": 6.01
+   },
+   {
+    "w": "próximo",
+    "s": 6.01,
+    "e": 6.27
+   },
+   {
+    "w": "año.",
+    "s": 6.27,
+    "e": 6.51
+   },
+   {
+    "w": "Pasta",
+    "s": 6.77,
+    "e": 7.03,
+    "size": 78
+   },
+   {
+    "w": "con",
+    "s": 7.03,
+    "e": 7.23,
+    "size": 78
+   },
+   {
+    "w": "albóndigas.",
+    "s": 7.23,
+    "e": 7.85,
+    "size": 78
+   },
+   {
+    "w": "Aumenta",
+    "s": 8.09,
+    "e": 8.39
+   },
+   {
+    "w": "de",
+    "s": 8.39,
+    "e": 8.55
+   },
+   {
+    "w": "peso,",
+    "s": 8.55,
+    "e": 8.71
+   },
+   {
+    "w": "excelente",
+    "s": 9.01,
+    "e": 9.19
+   },
+   {
+    "w": "almuerzo.",
+    "s": 9.19,
+    "e": 9.65
+   },
+   {
+    "w": "Batido",
+    "s": 9.93,
+    "e": 10.27,
+    "size": 78
+   },
+   {
+    "w": "de",
+    "s": 10.27,
+    "e": 10.53,
+    "size": 78
+   },
+   {
+    "w": "proteína.",
+    "s": 10.53,
+    "e": 10.95,
+    "size": 78
+   },
+   {
+    "w": "Se",
+    "s": 11.03,
+    "e": 11.17
+   },
+   {
+    "w": "queda",
+    "s": 11.17,
+    "e": 11.33
+   },
+   {
+    "w": "flaco.",
+    "s": 11.33,
+    "e": 11.67
+   },
+   {
+    "w": "Carne",
+    "s": 11.89,
+    "e": 12.17,
+    "size": 78
+   },
+   {
+    "w": "magra",
+    "s": 12.17,
+    "e": 12.35,
+    "size": 78
+   },
+   {
+    "w": "con",
+    "s": 12.35,
+    "e": 12.55,
+    "size": 78
+   },
+   {
+    "w": "papas",
+    "s": 12.55,
+    "e": 12.85,
+    "size": 78
+   },
+   {
+    "w": "al",
+    "s": 12.85,
+    "e": 12.99,
+    "size": 78
+   },
+   {
+    "w": "horno.",
+    "s": 12.99,
+    "e": 13.25,
+    "size": 78
+   },
+   {
+    "w": "El",
+    "s": 13.45,
+    "e": 13.59
+   },
+   {
+    "w": "mismo",
+    "s": 13.59,
+    "e": 13.79
+   },
+   {
+    "w": "peso",
+    "s": 13.79,
+    "e": 14.07
+   },
+   {
+    "w": "de",
+    "s": 14.07,
+    "e": 14.33
+   },
+   {
+    "w": "tu",
+    "s": 14.19,
+    "e": 14.33
+   },
+   {
+    "w": "adolescencia.",
+    "s": 14.33,
+    "e": 14.91
+   },
+   {
+    "w": "Tostadas",
+    "s": 15.15,
+    "e": 15.59,
+    "size": 78
+   },
+   {
+    "w": "francesas.",
+    "s": 15.59,
+    "e": 16.33,
+    "size": 78
+   },
+   {
+    "w": "Aumenta.",
+    "s": 16.59,
+    "e": 16.93
+   },
+   {
+    "w": "Y",
+    "s": 17.07,
+    "e": 17.17
+   },
+   {
+    "w": "si",
+    "s": 17.17,
+    "e": 17.29
+   },
+   {
+    "w": "querés",
+    "s": 17.29,
+    "e": 17.49
+   },
+   {
+    "w": "recibir",
+    "s": 17.49,
+    "e": 17.71
+   },
+   {
+    "w": "una",
+    "s": 17.71,
+    "e": 17.95
+   },
+   {
+    "w": "lista",
+    "s": 17.95,
+    "e": 18.13
+   },
+   {
+    "w": "de",
+    "s": 18.13,
+    "e": 18.29
+   },
+   {
+    "w": "los",
+    "s": 18.29,
+    "e": 18.43
+   },
+   {
+    "w": "20",
+    "s": 18.43,
+    "e": 18.73
+   },
+   {
+    "w": "mejores",
+    "s": 18.73,
+    "e": 19.09
+   },
+   {
+    "w": "carbohidratos",
+    "s": 19.09,
+    "e": 19.69
+   },
+   {
+    "w": "y",
+    "s": 19.69,
+    "e": 19.97
+   },
+   {
+    "w": "grasas",
+    "s": 19.97,
+    "e": 20.27
+   },
+   {
+    "w": "para",
+    "s": 20.27,
+    "e": 20.45
+   },
+   {
+    "w": "subir",
+    "s": 20.45,
+    "e": 20.71
+   },
+   {
+    "w": "de",
+    "s": 20.71,
+    "e": 20.95
+   },
+   {
+    "w": "peso,",
+    "s": 20.95,
+    "e": 21.13
+   },
+   {
+    "w": "comentá",
+    "s": 21.33,
+    "e": 21.63
+   },
+   {
+    "w": "lista",
+    "s": 21.63,
+    "e": 21.85
+   },
+   {
+    "w": "y",
+    "s": 21.85,
+    "e": 22.03
+   },
+   {
+    "w": "te",
+    "s": 22.03,
+    "e": 22.13
+   },
+   {
+    "w": "la",
+    "s": 22.13,
+    "e": 22.25
+   },
+   {
+    "w": "dejo",
+    "s": 22.25,
+    "e": 22.47
+   },
+   {
+    "w": "por",
+    "s": 22.47,
+    "e": 22.63
+   },
+   {
+    "w": "mensaje",
+    "s": 22.63,
+    "e": 23.05
+   },
+   {
+    "w": "privado.",
+    "s": 23.05,
+    "e": 23.43
+   }
+  ],
+  "subtitles": {
+   "style": "word",
+   "font": "montserrat",
+   "size": 60,
+   "y": 0.55,
+   "x": 0.475
+  },
+  "layout": {
+   "type": "full"
+  },
+  "overlays": [
+   {
+    "kind": "label",
+    "from": -0.6,
+    "to": 17.07,
+    "text": "FLACO EL\nPRÓXIMO AÑO",
+    "color": "red",
+    "x": 0.215,
+    "y": 0.165,
+    "size": 46
+   },
+   {
+    "kind": "label",
+    "from": -0.6,
+    "to": 17.07,
+    "text": "AUMENTA\nDE PESO",
+    "color": "green",
+    "x": 0.785,
+    "y": 0.165,
+    "size": 46
+   },
+   {
+    "kind": "foodSticker",
+    "from": -0.6,
+    "to": 17.07,
+    "flyAt": 2.03,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/avena_yogur_frutillas.png",
+      "h": 330,
+      "at": -0.6,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.475,
+    "toX": 0.215,
+    "toY": 0.236,
+    "small": 0.36
+   },
+   {
+    "kind": "foodSticker",
+    "from": 3.65,
+    "to": 17.07,
+    "flyAt": 5.43,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/ensalada_pollo.png",
+      "h": 310,
+      "at": 3.65,
+      "dx": 0,
+      "dy": -10
+     },
+     {
+      "src": "assets/banco/recortes/atun_bowl.png",
+      "h": 165,
+      "at": 4.23,
+      "dx": -185,
+      "dy": 95
+     },
+     {
+      "src": "assets/banco/recortes/huevo_duro.png",
+      "h": 130,
+      "at": 4.55,
+      "dx": 175,
+      "dy": 105
+     }
+    ],
+    "x": 0.475,
+    "toX": 0.215,
+    "toY": 0.302,
+    "small": 0.34
+   },
+   {
+    "kind": "foodSticker",
+    "from": 6.77,
+    "to": 17.07,
+    "flyAt": 7.91,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/spaghetti_albondigas.png",
+      "h": 350,
+      "at": 6.77,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.475,
+    "toX": 0.785,
+    "toY": 0.236,
+    "small": 0.35
+   },
+   {
+    "kind": "foodSticker",
+    "from": 9.93,
+    "to": 17.07,
+    "flyAt": 10.98,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/batido_proteina.png",
+      "h": 390,
+      "at": 9.93,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.475,
+    "toX": 0.215,
+    "toY": 0.368,
+    "small": 0.31
+   },
+   {
+    "kind": "foodSticker",
+    "from": 11.89,
+    "to": 17.07,
+    "flyAt": 13.45,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/bife_con_papas.png",
+      "h": 310,
+      "at": 11.89,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.475,
+    "toX": 0.215,
+    "toY": 0.434,
+    "small": 0.36
+   },
+   {
+    "kind": "foodSticker",
+    "from": 15.15,
+    "to": 17.07,
+    "flyAt": 16.37,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/tostada_francesa_banana_mani.png",
+      "h": 340,
+      "at": 15.15,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.475,
+    "toX": 0.785,
+    "toY": 0.302,
+    "small": 0.36
+   },
+   {
+    "kind": "resourceCover",
+    "from": 17.85,
+    "to": 23.43,
+    "x": 0.5,
+    "y": 0.195,
+    "w": 0.36,
+    "kicker": "LISTA COMPLETA",
+    "big": "20",
+    "title": "MEJORES",
+    "pill": "CARBOS Y GRASAS",
+    "subtitle": "PARA SUBIR DE PESO",
+    "images": [
+     "assets/banco/papas_horno.jpg",
+     "assets/banco/palta.jpg"
+    ]
+   },
+   {
+    "kind": "cta",
+    "from": 21.33,
+    "to": 23.43,
+    "word": "LISTA",
+    "y": 0.895,
+    "color": "#ffe34d"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 0,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 2.39,
+    "volume": 0.42
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 3.65,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 4.23,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 4.55,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 5.79,
+    "volume": 0.42
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 6.77,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 8.27,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 9.93,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 11.34,
+    "volume": 0.42
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 11.89,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 13.81,
+    "volume": 0.42
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 15.15,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 16.73,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 17.85,
+    "volume": 0.85
+   }
+  ],
+  "music": {
+   "src": "assets/musica/circadian-rhythm-instrumental.mp3",
+   "volume": 0.12
+  }
+ }
+}

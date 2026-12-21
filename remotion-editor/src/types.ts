@@ -1,7 +1,7 @@
 // Plan de edición: lo genera scripts/make_plan.py y lo completa Claude a mano para cada reel.
 // Todos los tiempos están en SEGUNDOS sobre la línea de tiempo FINAL (ya cortada).
 
-export type Word = { w: string; s: number; e: number };
+export type Word = { w: string; s: number; e: number; size?: number }; // size: tamaño propio (p. ej. la voz en off de F6)
 
 export type Segment = {
   // tramo del video crudo que se conserva (segundos del crudo)
@@ -40,6 +40,7 @@ export type Overlay =
   | { kind: "tierItem"; from: number; to: number; flyAt: number; row: number; slot: number; title: string; imgs: { src: string; h?: number; rotate?: number; dx?: number }[]; color?: string; y?: number; small?: number; nrows?: number } // F7
   | { kind: "pop"; from: number; to: number; imgs: { src: string; h?: number; rotate?: number; dx?: number }[]; h?: number; x?: number; y?: number; label?: string; labelColor?: string } // F7 imágenes de apoyo
   | { kind: "glowCard"; from: number; to: number; src: string; x?: number; y?: number; h?: number } // F7 portada del CTA
+  | { kind: "foodSticker"; from: number; to: number; flyAt: number; parts: { src: string; dx?: number; dy?: number; h: number; at?: number; rotate?: number }[]; x?: number; y?: number; toX: number; toY: number; small?: number } // F6
   | { kind: "card"; from: number; to: number; text: string; y?: number } // cartel blanco con ‼️
   | { kind: "question"; from: number; to: number; title?: string; text: string }
   | { kind: "section"; from: number; to: number; text: string; y?: number }
