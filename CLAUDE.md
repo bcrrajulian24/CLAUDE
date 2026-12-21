@@ -107,3 +107,5 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - **Más fotos reales de alimentos (licencia CC BY):** Open Images se puede bajar desde la nube (etiquetas en storage.googleapis.com/openimages,
   fotos en open-images-dataset.s3.amazonaws.com); buscar la clase por nombre en inglés y elegir en hoja de contacto.
 - Recortes nuevos en `assets/banco/recortes/`: atún, huevo duro, aceite, bife, banana en rodajas, vaso de leche, yogur entero, huevos con tostadas + café (dos capas de la misma foto).
+- **Feedback v2:** el crudo ya venía a la velocidad que quería → `"speed": 1.0` (62 s). El x1.2 lo pidió porque su voz sonaba lenta en otros crudos: si el crudo ya viene ágil, no acelerarlo de más.
+  Cartel rojo de este reel: "FLACO EL / PRÓXIMO AÑO" (dos líneas) en vez de "FLACO CON +30". El resto quedó aprobado ("todo perfecto").

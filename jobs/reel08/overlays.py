@@ -67,7 +67,7 @@ ALM, MER, CENA = T[2], T[4], T[6]
 COM = t("comentá", T[7])
 
 ov.append({"kind": "table", "from": 0, "to": COM, "y": 0.715, "mesa": False, "plates": [{"x": L, "y": PY, "w": PW}, {"x": R, "y": PY, "w": PW}]})
-ov.append({"kind": "label", "from": 0, "to": COM, "text": "FLACO\nCON +30", "color": "red", "x": L, "y": 0.25, "size": 50})
+ov.append({"kind": "label", "from": 0, "to": COM, "text": "FLACO EL\nPRÓXIMO AÑO", "color": "red", "x": L, "y": 0.25, "size": 50})
 ov.append({"kind": "label", "from": 0, "to": COM, "text": "AUMENTA\nDE PESO", "color": "green", "x": R, "y": 0.25, "size": 50})
 
 # ===== DESAYUNO =====

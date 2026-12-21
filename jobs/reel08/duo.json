@@ -1,7 +1,7 @@
 {
  "source": "/tmp/w/in.mp4",
  "switch": 77.0,
- "speed": 1.2,
+ "speed": 1.0,
  "idle_per_turn": true,
  "A": {
   "name": "FLACO CON +30 (remera clara)",
