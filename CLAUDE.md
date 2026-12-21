@@ -99,3 +99,11 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
   (Esto reemplaza lo que dice GUIA_DE_ESTILO.md §10 y el `save()` de `jobs/common/f12.py`.)
 - **Subtítulos SIEMPRE entre la barbilla y el cuello** (justo debajo de la boca/barba), no más abajo en el pecho: así el ojo no salta
   entre el borde inferior y las imágenes de arriba. Medir en un still dónde queda la barbilla en cada encuadre.
+
+## Reel08 (F13 pantalla dividida, crudo 720×1280 de CapCut con cada personaje en su mitad)
+- **Lados:** lo que manda es que "se miren entre ellos". En este crudo el flaco (remera clara) mira a la derecha → va a la IZQUIERDA; mirar la hoja de contacto antes de decidir.
+- `duo.json` → `"idle_per_turn": true`: cada turno usa el tramo de "escuchando" que grabó para esa respuesta (reacciones en contexto).
+- Voz cruda a -23.9 LUFS → música 0.10, click 0.75, error 0.36, correct 0.22 (mismas proporciones que reel05).
+- **Más fotos reales de alimentos (licencia CC BY):** Open Images se puede bajar desde la nube (etiquetas en storage.googleapis.com/openimages,
+  fotos en open-images-dataset.s3.amazonaws.com); buscar la clase por nombre en inglés y elegir en hoja de contacto.
+- Recortes nuevos en `assets/banco/recortes/`: atún, huevo duro, aceite, bife, banana en rodajas, vaso de leche, yogur entero, huevos con tostadas + café (dos capas de la misma foto).

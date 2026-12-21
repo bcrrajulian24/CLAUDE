@@ -11,6 +11,7 @@ Lee jobs/<job>/duo.json:
   crop: zona del crudo donde está cada personaje (relación 540:1920 = 0.28125).
   idle: tramos del crudo donde ese personaje está quieto en silencio (escuchando) -> se usan
         en su mitad mientras habla el otro (sin audio).
+Opcional: "speed": 1.2, "idle_per_turn": true (un tramo idle por turno, en orden).
 y plan.segments (de cut_keep.py; src = segundos del crudo). Cada segmento habla A si src < switch, si no B.
 Salida: jobs/<job>/parts/cut.mov (1080x1920 + audio del que habla), public/jobs/<job>/cut.mp4,
 plan.video -> cut.mp4, plan.segments = [un tramo], plan.source_segments, plan.seg_bounds y plan.turns
@@ -39,6 +40,11 @@ class Idle:
     def __init__(self, ranges):
         self.r, self.i, self.t = ranges, 0, ranges[0][0]
 
+    def next_range(self):
+        if self.t > self.r[self.i][0]:
+            self.i = (self.i + 1) % len(self.r)
+            self.t = self.r[self.i][0]
+
     def take(self, dur):
         out = []
         while dur > 1e-3:
@@ -66,9 +72,14 @@ def vf(who):
 
 
 lst, turns, t = [], [], 0.0
+prev_who = None
 for i, s in enumerate(segs):
     who = "A" if s["src"] < D["switch"] else "B"
     other = "B" if who == "A" else "A"
+    # idle_per_turn: cada turno nuevo usa el tramo idle siguiente (reacciones grabadas en contexto)
+    if D.get("idle_per_turn") and who != prev_who:
+        idle[other].next_range()
+    prev_who = who
     dur = s["dur"]  # segundos del crudo
     odur = dur / SPEED  # segundos en el reel
     # mitad del que habla (con audio)
