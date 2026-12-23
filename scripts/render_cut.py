@@ -27,7 +27,7 @@ os.makedirs(parts)
 lst = []
 for i, s in enumerate(p["segments"]):
     out = os.path.join(parts, f"p{i:02d}.mov")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(s["src"]), "-i", os.path.join(pub, "raw.mp4"), "-t", str(s["dur"]),
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(s["src"]), "-t", str(s["dur"]), "-i", os.path.join(pub, "raw.mp4"),
                     "-af", "afade=t=in:d=0.01,areverse,afade=t=in:d=0.015,areverse",
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p",
                     "-c:a", "pcm_s16le", "-ar", "48000", out], check=True)

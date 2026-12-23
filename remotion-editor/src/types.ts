@@ -202,5 +202,6 @@ export type Plan = {
   music?: { src: string; volume: number; startAt?: number };
   sfx?: { src: string; at: number; volume: number }[];
   voiceVolume?: number;
+  videoStyle?: { zoom?: number; filter?: string }; // variaciones: leve punch-in y color sobre el crudo (jobs/trials)
   tail?: number; // segundos extra al final con el último cuadro congelado (cierre con logo)
 };

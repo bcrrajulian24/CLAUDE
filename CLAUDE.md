@@ -115,3 +115,14 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - **Lado de cada cartel = hacia donde señala con la mano** en el crudo (reel09: FLACO izquierda, AUMENTA derecha). Mirar hoja de contacto a 4 fps.
 - Crudo ya ágil (~200 palabras/min) → velocidad 1.0. Voz a -21.7 LUFS → música 0.12, click 0.85, error 0.42, correct 0.26.
 - Recortes nuevos en `assets/banco/recortes/`: avena_yogur_frutillas, ensalada_pollo, bife_con_papas, batido_proteina.
+
+## Variaciones para Trial Reels (2 por reel, A y B)
+- `jobs/trials/build.py` lee cada `jobs/reelXX/plan.json` y escribe `jobs/trials/planes/reelXX_{A,B}.json`. Para un reel nuevo: agregar su función `rNN`.
+- **A** = canción Blade Runner (viene ~7 dB más fuerte que Circadian: volumen base × 0.42). **B** = Circadian desde otro tramo, más baja (base × 0.75).
+  Además cambian fotos de comida, fotos de antes/después, encuadre (`plan.videoStyle.zoom`), color (`plan.videoStyle.filter`) y en algunos el título del gancho.
+- Los cortes salen de `jobs/trials/recut.sh` (reconstruye los `cut*` desde los crudos). Render en lote con un solo bundle: `node lote.mjs bundle|stills|video` en `remotion-editor/`.
+- **Fotos libres nuevas (CC0):** `assets/libres/` (+ `recortes/`, `catalogo.json`, `LEEME.md`), sacadas del dataset PD12M. Usarlas para dar variedad junto al banco.
+- NO usar del banco: `ensalada_verde` (caras dibujadas en los tomates), `ramen` y `palta` (marcas de agua / crédito de bancos pagos).
+- Fotos con fondo negro sobre lámina clara: usar siempre el recorte PNG. Foto horizontal en tarjeta cuadrada: revisar que no quede cortada.
+- Subtítulos de reel02: `subtitles.x` acepta la misma lista que `layout.positions` (la cabeza está 0.045 a la izquierda del centro del recuadro).
+- `finalize.sh` corrige la ganancia hasta quedar a menos de 0.4 dB de -14 LUFS.

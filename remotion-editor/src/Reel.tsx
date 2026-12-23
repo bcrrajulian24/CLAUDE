@@ -51,8 +51,9 @@ const CutVideo: React.FC<{ plan: Plan; src: string; style?: React.CSSProperties;
                 width: "100%",
                 height: "100%",
                 objectFit: "cover",
-                transform: `scale(${seg.zoom ?? 1})`,
+                transform: `scale(${(seg.zoom ?? 1) * (plan.videoStyle?.zoom ?? 1)})`,
                 ...style,
+                filter: [plan.videoStyle?.filter, style?.filter].filter(Boolean).join(" ") || undefined,
               }}
             />
           </Sequence>

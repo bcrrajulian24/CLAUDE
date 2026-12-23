@@ -488,7 +488,11 @@ export const ICONS: Record<string, (c: string) => React.ReactNode> = {
   ),
 };
 
-export const IconGlyph: React.FC<{ name: string; color?: string; size: number }> = ({ name, color, size }) => (
+// name con "/" = foto real (regla del usuario: comidas siempre con foto, nunca ícono)
+export const IconGlyph: React.FC<{ name: string; color?: string; size: number }> = ({ name, color, size }) =>
+  name.includes("/") ? (
+    <Img src={staticFile(name)} style={{ width: size, height: size, objectFit: name.endsWith(".png") ? "contain" : "cover", borderRadius: 10, display: "block" }} />
+  ) : (
   <svg width={size} height={size} viewBox="0 0 100 100" style={{ overflow: "visible", display: "block" }}>
     {(ICONS[name] ?? ICONS.question)(col(color ?? "red"))}
   </svg>
