@@ -8,7 +8,7 @@ import fs from "fs";
 import path from "path";
 const BIN = "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell";
 const [mode, outDir, n, ...plans] = process.argv.slice(2);
-const DIR = "/tmp/bundle";
+const DIR = process.env.BUNDLE ?? "/tmp/bundle";
 if (mode === "bundle") {
   await bundle({ entryPoint: path.resolve("src/index.ts"), rspack: true, outDir: DIR, symlinkPublicDir: true });
   process.exit(0);

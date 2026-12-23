@@ -63,6 +63,7 @@ export type Overlay =
       area?: "full" | "top" | "upper"; // upper: foto nítida arriba (62%) + versión desenfocada de relleno
       zoom?: boolean; // ken burns suave
       video?: boolean;
+      blurSrc?: string; // relleno ya desenfocado y oscurecido (evita calcular el blur en cada cuadro)
     }
   | {
       kind: "photoCard"; // foto en tarjeta blanca redondeada con glow (como las ilustraciones de R03)

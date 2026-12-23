@@ -1606,7 +1606,8 @@
     "from": 0.0,
     "to": 7.37,
     "src": "assets/banco/desayuno_pan_huevo_cafe.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_banco_desayuno_pan_huevo_cafe.jpg"
    },
    {
     "kind": "redX",
@@ -1676,21 +1677,24 @@
     "from": 7.37,
     "to": 9.9,
     "src": "assets/banco/desayuno_pan_huevo_cafe.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_banco_desayuno_pan_huevo_cafe.jpg"
    },
    {
     "kind": "bg",
     "from": 9.9,
     "to": 16.7,
     "src": "assets/libres/tostada_francesa_plato.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_libres_tostada_francesa_plato.jpg"
    },
    {
     "kind": "bg",
     "from": 16.7,
     "to": 21.9,
     "src": "assets/banco/tostada_francesa_banana_mani.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_banco_tostada_francesa_banana_mani.jpg"
    },
    {
     "kind": "photoCard",
@@ -1737,7 +1741,8 @@
     "from": 21.9,
     "to": 26.6,
     "src": "assets/productos/cafe_leche.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_productos_cafe_leche.jpg"
    },
    {
     "kind": "photoCard",
@@ -1764,7 +1769,8 @@
     "from": 26.6,
     "to": 29.67,
     "src": "assets/banco/tostada_francesa_banana_mani.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_banco_tostada_francesa_banana_mani.jpg"
    },
    {
     "kind": "neon",
@@ -1788,7 +1794,8 @@
     "from": 29.67,
     "to": 32.9,
     "src": "assets/libres/avena_frutillas.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_libres_avena_frutillas.jpg"
    },
    {
     "kind": "redX",
@@ -1803,14 +1810,16 @@
     "from": 32.9,
     "to": 39.3,
     "src": "assets/banco/cereales_bowl.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_banco_cereales_bowl.jpg"
    },
    {
     "kind": "bg",
     "from": 39.3,
     "to": 44.703,
     "src": "assets/banco/cereales_banana_mani_yogur.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_banco_cereales_banana_mani_yogur.jpg"
    },
    {
     "kind": "photoCard",
@@ -1904,7 +1913,8 @@
     "from": 44.703,
     "to": 47.333,
     "src": "assets/banco/whey_gold_standard.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_banco_whey_gold_standard.jpg"
    },
    {
     "kind": "redX",
@@ -1919,7 +1929,8 @@
     "from": 47.333,
     "to": 66.67,
     "src": "assets/productos/batido.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_productos_batido.jpg"
    },
    {
     "kind": "photoCard",
@@ -2016,7 +2027,8 @@
     "from": 62.9,
     "to": 66.67,
     "src": "assets/banco/proteina_scoop_polvo.jpg",
-    "area": "upper"
+    "area": "upper",
+    "blurSrc": "jobs/trials/blur/assets_banco_proteina_scoop_polvo.jpg"
    },
    {
     "kind": "redX",

@@ -126,3 +126,5 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - Fotos con fondo negro sobre lámina clara: usar siempre el recorte PNG. Foto horizontal en tarjeta cuadrada: revisar que no quede cortada.
 - Subtítulos de reel02: `subtitles.x` acepta la misma lista que `layout.positions` (la cabeza está 0.045 a la izquierda del centro del recuadro).
 - `finalize.sh` corrige la ganancia hasta quedar a menos de 0.4 dB de -14 LUFS.
+- Reel05 original tenía los subtítulos al pecho (y 0.575); en las variaciones van a 0.505, bajo la barbilla.
+- El relleno desenfocado de los fondos `upper` (reel01) se calcula una sola vez (`bg.blurSrc`): el blur en cada cuadro hacía muy lento el render.

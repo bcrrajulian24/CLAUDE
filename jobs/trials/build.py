@@ -85,7 +85,23 @@ class V:
         for o in self.ov:
             o["to"] = round(min(o["to"], self.end), 3)
 
+    def desenfoques(self):
+        """Relleno desenfocado de los fondos "upper", calculado una sola vez (un cuarto de tamaño)."""
+        from PIL import Image, ImageEnhance, ImageFilter, ImageOps
+        d = os.path.join(ROOT, "remotion-editor/public/jobs/trials/blur")
+        os.makedirs(d, exist_ok=True)
+        for o in self.ov:
+            if o["kind"] != "bg" or o.get("area") != "upper" or o.get("video"):
+                continue
+            n = o["src"].replace("/", "_")
+            if not os.path.exists(f"{d}/{n}"):
+                im = ImageOps.exif_transpose(Image.open(os.path.join(ROOT, o["src"]))).convert("RGB")
+                im = ImageOps.fit(im, (270, 480)).filter(ImageFilter.GaussianBlur(10))
+                ImageEnhance.Color(ImageEnhance.Brightness(im).enhance(0.38)).enhance(0.8).save(f"{d}/{n}", quality=95)
+            o["blurSrc"] = f"jobs/trials/blur/{n}"
+
     def save(self):
+        self.desenfoques()
         self.p["sfx"].sort(key=lambda s: s["at"])
         for d, k, o in self.items():
             assert os.path.exists(os.path.join(ROOT, d[k])), d[k]
@@ -192,6 +208,7 @@ def r04(x, A):
 
 # ---------------------------------------------------------------- reel05
 def r05(x, A):
+    x.p["subtitles"]["y"] = 0.505  # justo bajo la barbilla (regla del reel07; el original iba al pecho)
     x.swap("ensalada_verde", LR + ("ensalada_verduras.png" if A else "ensalada_lechuga.png"))
     x.swap("desayuno_pan_huevo_cafe", R + "desayuno_completo.png")
     x.swap("tostada_francesa", LR + "tostada_francesa_plato.png")

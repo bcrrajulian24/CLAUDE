@@ -306,7 +306,7 @@ const Sticker: React.FC<Extract<Overlay, { kind: "sticker" }>> = ({ src, x, y, h
   );
 };
 
-const Bg: React.FC<Extract<Overlay, { kind: "bg" }>> = ({ src, area = "full", video, zoom = true, from, to }) => {
+const Bg: React.FC<Extract<Overlay, { kind: "bg" }>> = ({ src, blurSrc, area = "full", video, zoom = true, from, to }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const z = zoom ? interpolate(frame, [0, Math.max(1, (to - from) * fps)], [1.0, 1.08]) : 1;
@@ -315,7 +315,11 @@ const Bg: React.FC<Extract<Overlay, { kind: "bg" }>> = ({ src, area = "full", vi
   if (area === "upper") {
     return (
       <>
-        {media({ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: "blur(40px) brightness(0.38) saturate(0.8)", transform: "scale(1.2)" })}
+        {blurSrc ? (
+          <Img src={staticFile(blurSrc)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", transform: "scale(1.2)" }} />
+        ) : (
+          media({ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", filter: "blur(40px) brightness(0.38) saturate(0.8)", transform: "scale(1.2)" })
+        )}
         <div
           style={{
             position: "absolute",
