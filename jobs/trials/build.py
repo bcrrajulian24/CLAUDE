@@ -100,8 +100,16 @@ class V:
                 ImageEnhance.Color(ImageEnhance.Brightness(im).enhance(0.38)).enhance(0.8).save(f"{d}/{n}", quality=95)
             o["blurSrc"] = f"jobs/trials/blur/{n}"
 
+    def sincronizar(self):
+        """Subtítulos y gráficos de estos reels siguen al audio original (sin silencios entre tramos): cada tramo de
+        video se muestra sólo lo que dura su audio, así labios, voz y subtítulos quedan juntos (scripts/sync_audio.py)."""
+        if self.n in (3, 4, 5, 8):
+            tr = json.load(open(os.path.join(ROOT, f"jobs/reel{self.n:02d}/sync.json")))
+            self.p["segments"] = [{"src": x["v"], "dur": x["da"]} for x in tr]
+
     def save(self):
         self.desenfoques()
+        self.sincronizar()
         self.p["sfx"].sort(key=lambda s: s["at"])
         for d, k, o in self.items():
             assert os.path.exists(os.path.join(ROOT, d[k])), d[k]

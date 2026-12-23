@@ -128,3 +128,6 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - `finalize.sh` corrige la ganancia hasta quedar a menos de 0.4 dB de -14 LUFS.
 - Reel05 original tenía los subtítulos al pecho (y 0.575); en las variaciones van a 0.505, bajo la barbilla.
 - El relleno desenfocado de los fondos `upper` (reel01) se calcula una sola vez (`bg.blurSrc`): el blur en cada cuadro hacía muy lento el render.
+- **Sincronía labios/voz:** al unir los tramos, el audio se adelantaba hasta 0,3 s hacia el final (el video de cada tramo se redondea a cuadros enteros).
+  Después de `render_cut.py` / `compose_duo.py` y ANTES de `words_from_cut.py`, correr `python3 -I scripts/sync_audio.py <job>`.
+- `node lote.mjs audio` renderiza sólo el sonido (20 s): si cambia únicamente la música o el volumen, no hace falta renderizar el video de nuevo.
