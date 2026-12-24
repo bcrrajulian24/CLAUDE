@@ -139,3 +139,10 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - "Peso de adolescente → peso de hombre": `antes-05` + `despues-02`. Subtítulos y 0.868, x 0.45 (barbilla de este encuadre). CTA “TOP” + portada 30 recetas.
 - Velocidad x1.2 (queda en ~255 palabras/min). Voz -21.8 LUFS → música 0.12, click 0.85, error 0.42, correct 0.26.
 - Fotos nuevas CC0 en `assets/libres/`: datiles, pan_blanco_*, crema_de_arroz. Después de cambiar de rama, correr `npm install` otra vez.
+
+### Reel10 v2 (correcciones del usuario: así quiere los TOP green screen)
+- **Gancho sin spoiler:** los alimentos del TOP van DESENFOCADOS (tarjetas `blur_*` + "?" que aparecen); nunca mostrar ni nombrar cuáles son antes de llegar a cada uno (la línea de tiempo muestra "#2", "#3"… hasta que los menciona).
+- **Carteles y características en estilo F11 / reel02_B:** fondo claro (`infoGreen`), `chip`, `photo`, `stepper`, `panel`, `meter`, `curve`, `bigNumber`. Nada de carteles verdes/rojos planos ni fotos a pantalla completa.
+- Encuadre: persona `scale 0.84`, x 0.58 / 0.64, `fadeRight: false`; gráficos entre y 0.085 y 0.49; subtítulos y 0.89.
+- Se sacó "de cereales enteros" con dos `segments` en `plan_v2.json`; el audio de `cut_keyed_v2.webm` lleva micro-fundidos en ese corte.
+- Archivos: `jobs/reel10/tiles_v2.py`, `overlays_v2.py`, `plan_v2.json`.

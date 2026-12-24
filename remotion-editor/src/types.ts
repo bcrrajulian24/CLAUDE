@@ -28,6 +28,7 @@ export type Layout =
       // posiciones horizontales de la persona en el tiempo (centro, fracción del ancho); cambia en seco
       positions?: { at: number; x: number }[];
       tint?: string; // tinte suave del fondo
+      fadeRight?: boolean; // false = no difuminar el borde derecho (queda pegado al de la pantalla)
     }
   | {
       type: "mediaGreen"; // F12: fondo negro, él recortado grande abajo, imágenes arriba a todo el ancho

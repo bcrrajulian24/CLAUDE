@@ -607,7 +607,8 @@ const InfoPresenter: React.FC<{ plan: Plan }> = ({ plan }) => {
           transformOrigin: "50% 100%",
           transform: `translateX(${(x - 0.5) * 100}%) scale(${scale})`,
           // los brazos tocan el borde del cuadro: se difuminan los laterales para que no quede un corte recto
-          WebkitMaskImage: "linear-gradient(to right, transparent 1%, black 9%, black 91%, transparent 99%)",
+          // (layout.fadeRight === false: el borde derecho coincide con el de la pantalla y no hace falta)
+          WebkitMaskImage: `linear-gradient(to right, transparent 1%, black 9%, ${layout.fadeRight === false ? "black 100%" : "black 91%, transparent 99%"})`,
         }}
       />
     </AbsoluteFill>

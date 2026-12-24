@@ -1,0 +1,2288 @@
+{
+ "plan": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "video": "jobs/reel10/cut_keyed_v2.webm",
+  "segments": [
+   {
+    "src": 0,
+    "dur": 13.7667
+   },
+   {
+    "src": 14.6333,
+    "dur": 37.4667
+   }
+  ],
+  "words": [
+   {
+    "w": "Top",
+    "s": 0.0,
+    "e": 0.28
+   },
+   {
+    "w": "5",
+    "s": 0.28,
+    "e": 0.7
+   },
+   {
+    "w": "mejores",
+    "s": 0.7,
+    "e": 1.12
+   },
+   {
+    "w": "alimentos",
+    "s": 1.12,
+    "e": 1.54
+   },
+   {
+    "w": "para",
+    "s": 1.54,
+    "e": 1.74
+   },
+   {
+    "w": "dejar",
+    "s": 1.74,
+    "e": 2.04
+   },
+   {
+    "w": "de",
+    "s": 2.04,
+    "e": 2.14
+   },
+   {
+    "w": "tener",
+    "s": 2.14,
+    "e": 2.26
+   },
+   {
+    "w": "el",
+    "s": 2.26,
+    "e": 2.36
+   },
+   {
+    "w": "peso",
+    "s": 2.36,
+    "e": 2.56
+   },
+   {
+    "w": "corporal",
+    "s": 2.56,
+    "e": 2.92
+   },
+   {
+    "w": "de",
+    "s": 2.92,
+    "e": 3.0
+   },
+   {
+    "w": "un",
+    "s": 3.0,
+    "e": 3.14
+   },
+   {
+    "w": "adolescente",
+    "s": 3.14,
+    "e": 3.6
+   },
+   {
+    "w": "y",
+    "s": 3.6,
+    "e": 3.7
+   },
+   {
+    "w": "pasar",
+    "s": 3.7,
+    "e": 4.06
+   },
+   {
+    "w": "a",
+    "s": 4.06,
+    "e": 4.08
+   },
+   {
+    "w": "tener",
+    "s": 4.08,
+    "e": 4.44
+   },
+   {
+    "w": "el",
+    "s": 4.44,
+    "e": 4.62
+   },
+   {
+    "w": "de",
+    "s": 4.62,
+    "e": 4.66
+   },
+   {
+    "w": "un",
+    "s": 4.66,
+    "e": 4.82
+   },
+   {
+    "w": "hombre.",
+    "s": 4.82,
+    "e": 5.2
+   },
+   {
+    "w": "Número",
+    "s": 5.2,
+    "e": 5.58
+   },
+   {
+    "w": "1",
+    "s": 5.58,
+    "e": 5.68
+   },
+   {
+    "w": "el",
+    "s": 5.68,
+    "e": 5.86
+   },
+   {
+    "w": "Nestum",
+    "s": 5.86,
+    "e": 6.08
+   },
+   {
+    "w": "o",
+    "s": 6.08,
+    "e": 6.22
+   },
+   {
+    "w": "la",
+    "s": 6.22,
+    "e": 6.36
+   },
+   {
+    "w": "crema",
+    "s": 6.36,
+    "e": 6.54
+   },
+   {
+    "w": "de",
+    "s": 6.54,
+    "e": 6.6
+   },
+   {
+    "w": "arroz,",
+    "s": 6.6,
+    "e": 6.78
+   },
+   {
+    "w": "en",
+    "s": 6.84,
+    "e": 6.86
+   },
+   {
+    "w": "lugar",
+    "s": 6.86,
+    "e": 7.0
+   },
+   {
+    "w": "de",
+    "s": 7.0,
+    "e": 7.14
+   },
+   {
+    "w": "comer",
+    "s": 7.14,
+    "e": 7.38
+   },
+   {
+    "w": "avena",
+    "s": 7.38,
+    "e": 7.78
+   },
+   {
+    "w": "que",
+    "s": 7.78,
+    "e": 7.94
+   },
+   {
+    "w": "se",
+    "s": 7.94,
+    "e": 8.12
+   },
+   {
+    "w": "digiere",
+    "s": 8.12,
+    "e": 8.34
+   },
+   {
+    "w": "mucho",
+    "s": 8.34,
+    "e": 8.58
+   },
+   {
+    "w": "más",
+    "s": 8.58,
+    "e": 8.74
+   },
+   {
+    "w": "lento",
+    "s": 8.74,
+    "e": 8.86
+   },
+   {
+    "w": "y",
+    "s": 8.86,
+    "e": 8.96
+   },
+   {
+    "w": "tiene",
+    "s": 8.96,
+    "e": 9.1
+   },
+   {
+    "w": "mucho",
+    "s": 9.1,
+    "e": 9.32
+   },
+   {
+    "w": "más",
+    "s": 9.32,
+    "e": 9.48
+   },
+   {
+    "w": "fibra,",
+    "s": 9.48,
+    "e": 9.62
+   },
+   {
+    "w": "el",
+    "s": 9.68,
+    "e": 9.76
+   },
+   {
+    "w": "Nestum",
+    "s": 9.76,
+    "e": 9.94
+   },
+   {
+    "w": "se",
+    "s": 9.94,
+    "e": 10.12
+   },
+   {
+    "w": "digiere",
+    "s": 10.12,
+    "e": 10.3
+   },
+   {
+    "w": "más",
+    "s": 10.3,
+    "e": 10.5
+   },
+   {
+    "w": "rápido",
+    "s": 10.5,
+    "e": 10.66
+   },
+   {
+    "w": "y",
+    "s": 10.66,
+    "e": 10.76
+   },
+   {
+    "w": "te",
+    "s": 10.76,
+    "e": 10.86
+   },
+   {
+    "w": "aporta",
+    "s": 10.86,
+    "e": 11.14
+   },
+   {
+    "w": "mucho",
+    "s": 11.14,
+    "e": 11.46
+   },
+   {
+    "w": "más",
+    "s": 11.46,
+    "e": 11.64
+   },
+   {
+    "w": "calorías",
+    "s": 11.64,
+    "e": 12.2
+   },
+   {
+    "w": "Número",
+    "s": 12.2,
+    "e": 12.7
+   },
+   {
+    "w": "2",
+    "s": 12.7,
+    "e": 12.7
+   },
+   {
+    "w": "El",
+    "s": 12.7,
+    "e": 12.86
+   },
+   {
+    "w": "pan",
+    "s": 12.86,
+    "e": 13.0
+   },
+   {
+    "w": "blanco,",
+    "s": 13.0,
+    "e": 13.26
+   },
+   {
+    "w": "esta",
+    "s": 13.4,
+    "e": 13.42
+   },
+   {
+    "w": "variante",
+    "s": 13.42,
+    "e": 13.72
+   },
+   {
+    "w": "son",
+    "s": 13.767,
+    "e": 13.913
+   },
+   {
+    "w": "mucho",
+    "s": 13.913,
+    "e": 14.153
+   },
+   {
+    "w": "más",
+    "s": 14.153,
+    "e": 14.473
+   },
+   {
+    "w": "calóricos",
+    "s": 14.473,
+    "e": 14.913
+   },
+   {
+    "w": "y",
+    "s": 14.913,
+    "e": 15.053
+   },
+   {
+    "w": "más",
+    "s": 15.053,
+    "e": 15.333
+   },
+   {
+    "w": "fáciles",
+    "s": 15.333,
+    "e": 15.733
+   },
+   {
+    "w": "de",
+    "s": 15.733,
+    "e": 15.873
+   },
+   {
+    "w": "digerir,",
+    "s": 15.873,
+    "e": 16.193
+   },
+   {
+    "w": "por",
+    "s": 16.353,
+    "e": 16.413
+   },
+   {
+    "w": "lo",
+    "s": 16.413,
+    "e": 16.593
+   },
+   {
+    "w": "tanto",
+    "s": 16.593,
+    "e": 16.753
+   },
+   {
+    "w": "mejoran",
+    "s": 16.753,
+    "e": 17.133
+   },
+   {
+    "w": "tu",
+    "s": 17.133,
+    "e": 17.273
+   },
+   {
+    "w": "rendimiento",
+    "s": 17.273,
+    "e": 17.673
+   },
+   {
+    "w": "en",
+    "s": 17.673,
+    "e": 17.813
+   },
+   {
+    "w": "el",
+    "s": 17.813,
+    "e": 17.913
+   },
+   {
+    "w": "gimnasio",
+    "s": 17.913,
+    "e": 18.213
+   },
+   {
+    "w": "de",
+    "s": 18.213,
+    "e": 18.373
+   },
+   {
+    "w": "manera",
+    "s": 18.373,
+    "e": 18.573
+   },
+   {
+    "w": "mucho",
+    "s": 18.573,
+    "e": 18.833
+   },
+   {
+    "w": "más",
+    "s": 18.833,
+    "e": 19.093
+   },
+   {
+    "w": "efectiva",
+    "s": 19.093,
+    "e": 19.473
+   },
+   {
+    "w": "Número",
+    "s": 19.473,
+    "e": 19.913
+   },
+   {
+    "w": "3",
+    "s": 19.913,
+    "e": 19.993
+   },
+   {
+    "w": "Los",
+    "s": 19.993,
+    "e": 20.173
+   },
+   {
+    "w": "dátiles,",
+    "s": 20.173,
+    "e": 20.513
+   },
+   {
+    "w": "esto",
+    "s": 20.533,
+    "e": 20.753
+   },
+   {
+    "w": "podés",
+    "s": 20.753,
+    "e": 20.993
+   },
+   {
+    "w": "agregarlo",
+    "s": 20.993,
+    "e": 21.493
+   },
+   {
+    "w": "a",
+    "s": 21.493,
+    "e": 21.553
+   },
+   {
+    "w": "cualquier",
+    "s": 21.553,
+    "e": 21.833
+   },
+   {
+    "w": "desayuno,",
+    "s": 21.833,
+    "e": 22.253
+   },
+   {
+    "w": "prácticamente",
+    "s": 22.433,
+    "e": 22.833
+   },
+   {
+    "w": "hasta",
+    "s": 22.833,
+    "e": 23.153
+   },
+   {
+    "w": "los",
+    "s": 23.153,
+    "e": 23.333
+   },
+   {
+    "w": "huevos",
+    "s": 23.333,
+    "e": 23.513
+   },
+   {
+    "w": "se",
+    "s": 23.513,
+    "e": 23.653
+   },
+   {
+    "w": "los",
+    "s": 23.653,
+    "e": 23.733
+   },
+   {
+    "w": "podés",
+    "s": 23.733,
+    "e": 23.853
+   },
+   {
+    "w": "poner",
+    "s": 23.853,
+    "e": 24.113
+   },
+   {
+    "w": "y",
+    "s": 24.113,
+    "e": 24.673
+   },
+   {
+    "w": "son",
+    "s": 24.673,
+    "e": 24.853
+   },
+   {
+    "w": "carbohidratos",
+    "s": 24.853,
+    "e": 25.233
+   },
+   {
+    "w": "de",
+    "s": 25.233,
+    "e": 25.433
+   },
+   {
+    "w": "rápida",
+    "s": 25.433,
+    "e": 25.633
+   },
+   {
+    "w": "absorción",
+    "s": 25.633,
+    "e": 26.013
+   },
+   {
+    "w": "por",
+    "s": 26.013,
+    "e": 26.173
+   },
+   {
+    "w": "lo que",
+    "s": 26.173,
+    "e": 26.353
+   },
+   {
+    "w": "también",
+    "s": 26.353,
+    "e": 26.633
+   },
+   {
+    "w": "van",
+    "s": 26.633,
+    "e": 26.813
+   },
+   {
+    "w": "a",
+    "s": 26.813,
+    "e": 26.953
+   },
+   {
+    "w": "mejorar",
+    "s": 26.953,
+    "e": 27.153
+   },
+   {
+    "w": "muchísimo",
+    "s": 27.153,
+    "e": 27.573
+   },
+   {
+    "w": "tu",
+    "s": 27.573,
+    "e": 27.753
+   },
+   {
+    "w": "rendimiento",
+    "s": 27.753,
+    "e": 28.153
+   },
+   {
+    "w": "en",
+    "s": 28.153,
+    "e": 28.293
+   },
+   {
+    "w": "el",
+    "s": 28.293,
+    "e": 28.373
+   },
+   {
+    "w": "gimnasio",
+    "s": 28.373,
+    "e": 28.733
+   },
+   {
+    "w": "Número",
+    "s": 28.733,
+    "e": 29.033
+   },
+   {
+    "w": "4",
+    "s": 29.033,
+    "e": 29.233
+   },
+   {
+    "w": "La",
+    "s": 29.233,
+    "e": 29.453
+   },
+   {
+    "w": "mantequilla",
+    "s": 29.453,
+    "e": 29.953
+   },
+   {
+    "w": "de",
+    "s": 29.953,
+    "e": 30.093
+   },
+   {
+    "w": "maní,",
+    "s": 30.093,
+    "e": 30.253
+   },
+   {
+    "w": "este",
+    "s": 30.373,
+    "e": 30.413
+   },
+   {
+    "w": "es",
+    "s": 30.413,
+    "e": 30.533
+   },
+   {
+    "w": "un",
+    "s": 30.533,
+    "e": 30.613
+   },
+   {
+    "w": "alimento",
+    "s": 30.613,
+    "e": 30.873
+   },
+   {
+    "w": "excelente,",
+    "s": 30.873,
+    "e": 31.293
+   },
+   {
+    "w": "va",
+    "s": 31.313,
+    "e": 31.433
+   },
+   {
+    "w": "con",
+    "s": 31.433,
+    "e": 31.673
+   },
+   {
+    "w": "casi",
+    "s": 31.673,
+    "e": 31.913
+   },
+   {
+    "w": "todas",
+    "s": 31.913,
+    "e": 32.113
+   },
+   {
+    "w": "las",
+    "s": 32.113,
+    "e": 32.333
+   },
+   {
+    "w": "recetas",
+    "s": 32.333,
+    "e": 32.633
+   },
+   {
+    "w": "y",
+    "s": 32.633,
+    "e": 32.833
+   },
+   {
+    "w": "suma",
+    "s": 32.833,
+    "e": 33.073
+   },
+   {
+    "w": "muchísimos",
+    "s": 33.073,
+    "e": 33.513
+   },
+   {
+    "w": "más",
+    "s": 33.513,
+    "e": 33.673
+   },
+   {
+    "w": "calorías",
+    "s": 33.673,
+    "e": 34.133
+   },
+   {
+    "w": "en",
+    "s": 34.133,
+    "e": 34.533
+   },
+   {
+    "w": "simplemente",
+    "s": 34.533,
+    "e": 34.953
+   },
+   {
+    "w": "un",
+    "s": 34.953,
+    "e": 35.253
+   },
+   {
+    "w": "agregado",
+    "s": 35.253,
+    "e": 35.613
+   },
+   {
+    "w": "que",
+    "s": 35.613,
+    "e": 35.733
+   },
+   {
+    "w": "haces",
+    "s": 35.733,
+    "e": 35.953
+   },
+   {
+    "w": "en",
+    "s": 35.953,
+    "e": 36.113
+   },
+   {
+    "w": "cada",
+    "s": 36.113,
+    "e": 36.233
+   },
+   {
+    "w": "comida",
+    "s": 36.233,
+    "e": 36.493
+   },
+   {
+    "w": "Número",
+    "s": 36.493,
+    "e": 37.013
+   },
+   {
+    "w": "5",
+    "s": 37.013,
+    "e": 37.193
+   },
+   {
+    "w": "La",
+    "s": 37.193,
+    "e": 37.353
+   },
+   {
+    "w": "miel,",
+    "s": 37.353,
+    "e": 37.473
+   },
+   {
+    "w": "solo",
+    "s": 37.673,
+    "e": 37.773
+   },
+   {
+    "w": "en",
+    "s": 37.773,
+    "e": 37.913
+   },
+   {
+    "w": "una",
+    "s": 37.913,
+    "e": 38.013
+   },
+   {
+    "w": "cucharada",
+    "s": 38.013,
+    "e": 38.433
+   },
+   {
+    "w": "bien",
+    "s": 38.433,
+    "e": 38.693
+   },
+   {
+    "w": "cargada",
+    "s": 38.693,
+    "e": 38.993
+   },
+   {
+    "w": "sopera",
+    "s": 38.993,
+    "e": 39.313
+   },
+   {
+    "w": "tenés",
+    "s": 39.313,
+    "e": 39.573
+   },
+   {
+    "w": "60",
+    "s": 39.573,
+    "e": 39.973
+   },
+   {
+    "w": "calorías",
+    "s": 39.973,
+    "e": 40.433
+   },
+   {
+    "w": "o",
+    "s": 40.433,
+    "e": 40.473
+   },
+   {
+    "w": "sea",
+    "s": 40.473,
+    "e": 40.633
+   },
+   {
+    "w": "imaginate",
+    "s": 40.633,
+    "e": 41.033
+   },
+   {
+    "w": "con",
+    "s": 41.033,
+    "e": 41.153
+   },
+   {
+    "w": "lo",
+    "s": 41.153,
+    "e": 41.253
+   },
+   {
+    "w": "fácil",
+    "s": 41.253,
+    "e": 41.493
+   },
+   {
+    "w": "que",
+    "s": 41.493,
+    "e": 41.593
+   },
+   {
+    "w": "es",
+    "s": 41.593,
+    "e": 41.713
+   },
+   {
+    "w": "meterla,",
+    "s": 41.713,
+    "e": 42.173
+   },
+   {
+    "w": "si",
+    "s": 42.393,
+    "e": 42.513
+   },
+   {
+    "w": "en",
+    "s": 42.513,
+    "e": 42.673
+   },
+   {
+    "w": "dos",
+    "s": 42.673,
+    "e": 42.853
+   },
+   {
+    "w": "comidas",
+    "s": 42.853,
+    "e": 43.113
+   },
+   {
+    "w": "al",
+    "s": 43.113,
+    "e": 43.293
+   },
+   {
+    "w": "día",
+    "s": 43.293,
+    "e": 43.513
+   },
+   {
+    "w": "empezás",
+    "s": 43.513,
+    "e": 43.873
+   },
+   {
+    "w": "a",
+    "s": 43.873,
+    "e": 43.973
+   },
+   {
+    "w": "incluir",
+    "s": 43.973,
+    "e": 44.173
+   },
+   {
+    "w": "dos",
+    "s": 44.173,
+    "e": 44.373
+   },
+   {
+    "w": "cucharadas",
+    "s": 44.373,
+    "e": 44.733
+   },
+   {
+    "w": "de",
+    "s": 44.733,
+    "e": 44.893
+   },
+   {
+    "w": "miel",
+    "s": 44.893,
+    "e": 45.093
+   },
+   {
+    "w": "por",
+    "s": 45.093,
+    "e": 45.453
+   },
+   {
+    "w": "cada",
+    "s": 45.453,
+    "e": 45.633
+   },
+   {
+    "w": "comida",
+    "s": 45.633,
+    "e": 45.913
+   },
+   {
+    "w": "Comentá",
+    "s": 45.913,
+    "e": 46.433
+   },
+   {
+    "w": "“TOP”",
+    "s": 46.433,
+    "e": 46.673
+   },
+   {
+    "w": "acá",
+    "s": 46.673,
+    "e": 46.933
+   },
+   {
+    "w": "abajo",
+    "s": 46.933,
+    "e": 47.113
+   },
+   {
+    "w": "y",
+    "s": 47.113,
+    "e": 47.233
+   },
+   {
+    "w": "te",
+    "s": 47.233,
+    "e": 47.333
+   },
+   {
+    "w": "dejo",
+    "s": 47.333,
+    "e": 47.533
+   },
+   {
+    "w": "una",
+    "s": 47.533,
+    "e": 47.633
+   },
+   {
+    "w": "lista",
+    "s": 47.633,
+    "e": 47.813
+   },
+   {
+    "w": "de",
+    "s": 47.813,
+    "e": 48.053
+   },
+   {
+    "w": "30",
+    "s": 48.053,
+    "e": 48.313
+   },
+   {
+    "w": "recetas",
+    "s": 48.313,
+    "e": 48.673
+   },
+   {
+    "w": "de",
+    "s": 48.673,
+    "e": 48.853
+   },
+   {
+    "w": "más",
+    "s": 48.853,
+    "e": 48.973
+   },
+   {
+    "w": "de",
+    "s": 48.973,
+    "e": 49.293
+   },
+   {
+    "w": "700",
+    "s": 49.293,
+    "e": 49.653
+   },
+   {
+    "w": "calorías",
+    "s": 49.653,
+    "e": 50.133
+   },
+   {
+    "w": "para",
+    "s": 50.133,
+    "e": 50.333
+   },
+   {
+    "w": "que",
+    "s": 50.333,
+    "e": 50.493
+   },
+   {
+    "w": "apliques",
+    "s": 50.493,
+    "e": 50.713
+   },
+   {
+    "w": "en",
+    "s": 50.713,
+    "e": 50.853
+   },
+   {
+    "w": "tu",
+    "s": 50.853,
+    "e": 50.933
+   },
+   {
+    "w": "dieta",
+    "s": 50.933,
+    "e": 51.133
+   }
+  ],
+  "subtitles": {
+   "style": "word",
+   "font": "montserrat",
+   "size": 60,
+   "y": 0.89,
+   "x": [
+    {
+     "at": 0,
+     "x": 0.513
+    },
+    {
+     "at": 2.2,
+     "x": 0.573
+    },
+    {
+     "at": 5.17,
+     "x": 0.513
+    },
+    {
+     "at": 12.17,
+     "x": 0.573
+    },
+    {
+     "at": 19.473,
+     "x": 0.513
+    },
+    {
+     "at": 28.713,
+     "x": 0.573
+    },
+    {
+     "at": 36.473,
+     "x": 0.513
+    },
+    {
+     "at": 45.893,
+     "x": 0.573
+    }
+   ]
+  },
+  "layout": {
+   "type": "infoGreen",
+   "scale": 0.84,
+   "positions": [
+    {
+     "at": 0,
+     "x": 0.58
+    },
+    {
+     "at": 2.2,
+     "x": 0.64
+    },
+    {
+     "at": 5.17,
+     "x": 0.58
+    },
+    {
+     "at": 12.17,
+     "x": 0.64
+    },
+    {
+     "at": 19.473,
+     "x": 0.58
+    },
+    {
+     "at": 28.713,
+     "x": 0.64
+    },
+    {
+     "at": 36.473,
+     "x": 0.58
+    },
+    {
+     "at": 45.893,
+     "x": 0.64
+    }
+   ],
+   "fadeRight": false
+  },
+  "overlays": [
+   {
+    "kind": "bigNumber",
+    "from": -0.6,
+    "to": 2.2,
+    "value": 0,
+    "text": "TOP 5",
+    "y": 0.105,
+    "size": 190,
+    "color": "orange"
+   },
+   {
+    "kind": "photo",
+    "from": -0.5,
+    "to": 2.2,
+    "src": "assets/fondos/reel10v2/blur_nestum.jpg",
+    "x": 0.2,
+    "y": 0.245,
+    "w": 0.255,
+    "label": null,
+    "color": null,
+    "rotate": -3
+   },
+   {
+    "kind": "bigNumber",
+    "from": 0.15,
+    "to": 2.2,
+    "value": 0,
+    "text": "?",
+    "x": 0.2,
+    "y": 0.245,
+    "size": 150,
+    "color": "orange"
+   },
+   {
+    "kind": "photo",
+    "from": -0.5,
+    "to": 2.2,
+    "src": "assets/fondos/reel10v2/blur_pan.jpg",
+    "x": 0.5,
+    "y": 0.245,
+    "w": 0.255,
+    "label": null,
+    "color": null,
+    "rotate": 2
+   },
+   {
+    "kind": "bigNumber",
+    "from": 0.43,
+    "to": 2.2,
+    "value": 0,
+    "text": "?",
+    "x": 0.5,
+    "y": 0.245,
+    "size": 150,
+    "color": "yellow"
+   },
+   {
+    "kind": "photo",
+    "from": -0.5,
+    "to": 2.2,
+    "src": "assets/fondos/reel10v2/blur_datiles.jpg",
+    "x": 0.8,
+    "y": 0.245,
+    "w": 0.255,
+    "label": null,
+    "color": null,
+    "rotate": 3
+   },
+   {
+    "kind": "bigNumber",
+    "from": 0.71,
+    "to": 2.2,
+    "value": 0,
+    "text": "?",
+    "x": 0.8,
+    "y": 0.245,
+    "size": 150,
+    "color": "red"
+   },
+   {
+    "kind": "photo",
+    "from": -0.5,
+    "to": 2.2,
+    "src": "assets/fondos/reel10v2/blur_mani.jpg",
+    "x": 0.35,
+    "y": 0.415,
+    "w": 0.255,
+    "label": null,
+    "color": null,
+    "rotate": -2
+   },
+   {
+    "kind": "bigNumber",
+    "from": 0.99,
+    "to": 2.2,
+    "value": 0,
+    "text": "?",
+    "x": 0.35,
+    "y": 0.415,
+    "size": 150,
+    "color": "green"
+   },
+   {
+    "kind": "photo",
+    "from": -0.5,
+    "to": 2.2,
+    "src": "assets/fondos/reel10v2/blur_miel.jpg",
+    "x": 0.65,
+    "y": 0.415,
+    "w": 0.255,
+    "label": null,
+    "color": null,
+    "rotate": 3
+   },
+   {
+    "kind": "bigNumber",
+    "from": 1.27,
+    "to": 2.2,
+    "value": 0,
+    "text": "?",
+    "x": 0.65,
+    "y": 0.415,
+    "size": 150,
+    "color": "blue"
+   },
+   {
+    "kind": "photo",
+    "from": 2.2,
+    "to": 5.17,
+    "src": "assets/fondos/reel10v2/antes.jpg",
+    "x": 0.27,
+    "y": 0.245,
+    "w": 0.42,
+    "label": "Peso de adolescente",
+    "color": "red",
+    "rotate": -3
+   },
+   {
+    "kind": "photo",
+    "from": 3.0,
+    "to": 5.17,
+    "src": "assets/fondos/reel10v2/despues.jpg",
+    "x": 0.73,
+    "y": 0.245,
+    "w": 0.42,
+    "label": "Peso de hombre",
+    "color": "green",
+    "rotate": 3
+   },
+   {
+    "kind": "icon",
+    "from": 3.0,
+    "to": 5.17,
+    "icon": "chartUp",
+    "color": "green",
+    "x": 0.5,
+    "y": 0.245,
+    "size": 110,
+    "card": false
+   },
+   {
+    "kind": "chip",
+    "from": 4.62,
+    "to": 5.17,
+    "text": "Subir de peso",
+    "color": "green",
+    "y": 0.445,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "stepper",
+    "from": 5.17,
+    "to": 12.17,
+    "steps": [
+     "Nestum",
+     "#2",
+     "#3",
+     "#4",
+     "#5"
+    ],
+    "active": 0,
+    "color": "orange",
+    "intro": true
+   },
+   {
+    "kind": "chip",
+    "from": 5.17,
+    "to": 12.17,
+    "text": "#1 Nestum",
+    "color": "orange",
+    "y": 0.165,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "stepper",
+    "from": 12.17,
+    "to": 19.473,
+    "steps": [
+     "Nestum",
+     "Pan blanco",
+     "#3",
+     "#4",
+     "#5"
+    ],
+    "active": 1,
+    "color": "yellow",
+    "intro": false
+   },
+   {
+    "kind": "chip",
+    "from": 12.17,
+    "to": 19.473,
+    "text": "#2 Pan blanco",
+    "color": "yellow",
+    "y": 0.165,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "stepper",
+    "from": 19.473,
+    "to": 28.713,
+    "steps": [
+     "Nestum",
+     "Pan blanco",
+     "Dátiles",
+     "#4",
+     "#5"
+    ],
+    "active": 2,
+    "color": "red",
+    "intro": false
+   },
+   {
+    "kind": "chip",
+    "from": 19.473,
+    "to": 28.713,
+    "text": "#3 Dátiles",
+    "color": "red",
+    "y": 0.165,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "stepper",
+    "from": 28.713,
+    "to": 36.473,
+    "steps": [
+     "Nestum",
+     "Pan blanco",
+     "Dátiles",
+     "Maní",
+     "#5"
+    ],
+    "active": 3,
+    "color": "green",
+    "intro": false
+   },
+   {
+    "kind": "chip",
+    "from": 28.713,
+    "to": 36.473,
+    "text": "#4 Mantequilla de maní",
+    "color": "green",
+    "y": 0.165,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "stepper",
+    "from": 36.473,
+    "to": 45.893,
+    "steps": [
+     "Nestum",
+     "Pan blanco",
+     "Dátiles",
+     "Maní",
+     "Miel"
+    ],
+    "active": 4,
+    "color": "blue",
+    "intro": false
+   },
+   {
+    "kind": "chip",
+    "from": 36.473,
+    "to": 45.893,
+    "text": "#5 Miel",
+    "color": "blue",
+    "y": 0.165,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "photo",
+    "from": 5.3,
+    "to": 6.84,
+    "src": "assets/fondos/reel10v2/nestum.jpg",
+    "x": 0.28,
+    "y": 0.33,
+    "w": 0.38,
+    "label": "Nestum",
+    "color": "orange",
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 6.2,
+    "to": 6.84,
+    "src": "assets/fondos/reel10v2/crema.jpg",
+    "x": 0.72,
+    "y": 0.33,
+    "w": 0.38,
+    "label": "Crema de arroz",
+    "color": "orange",
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 6.84,
+    "to": 9.66,
+    "src": "assets/fondos/reel10v2/avena.jpg",
+    "x": 0.28,
+    "y": 0.33,
+    "w": 0.38,
+    "label": "Avena",
+    "color": "red",
+    "rotate": 0,
+    "cross": 7.95
+   },
+   {
+    "kind": "icon",
+    "from": 8.12,
+    "to": 9.66,
+    "icon": "clock",
+    "color": "red",
+    "x": 0.72,
+    "y": 0.29,
+    "label": "Digestión lenta",
+    "size": 120,
+    "labelSize": "md"
+   },
+   {
+    "kind": "chip",
+    "from": 9.1,
+    "to": 9.66,
+    "text": "Mucha más fibra",
+    "color": "red",
+    "y": 0.42,
+    "size": "md",
+    "x": 0.72
+   },
+   {
+    "kind": "photo",
+    "from": 9.66,
+    "to": 12.17,
+    "src": "assets/fondos/reel10v2/nestum.jpg",
+    "x": 0.28,
+    "y": 0.325,
+    "w": 0.38,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "icon",
+    "from": 10.2,
+    "to": 12.17,
+    "icon": "bolt",
+    "color": "yellow",
+    "x": 0.72,
+    "y": 0.3,
+    "label": "Digestión rápida",
+    "size": 120,
+    "labelSize": "md"
+   },
+   {
+    "kind": "meter",
+    "from": 10.9,
+    "to": 12.17,
+    "mode": "fill",
+    "y": 0.475,
+    "w": 0.84,
+    "label": "Calorías",
+    "value": 0.95,
+    "color": "orange"
+   },
+   {
+    "kind": "photo",
+    "from": 12.45,
+    "to": 13.833,
+    "src": "assets/fondos/reel10v2/pan.jpg",
+    "x": 0.5,
+    "y": 0.345,
+    "w": 0.52,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 13.833,
+    "to": 16.633,
+    "src": "assets/fondos/reel10v2/pan_rebanadas.jpg",
+    "x": 0.28,
+    "y": 0.33,
+    "w": 0.38,
+    "label": "Pan blanco",
+    "color": "yellow",
+    "rotate": 0
+   },
+   {
+    "kind": "icon",
+    "from": 14.033,
+    "to": 16.633,
+    "icon": "fire",
+    "color": "orange",
+    "x": 0.72,
+    "y": 0.29,
+    "label": "Más calorías",
+    "size": 120,
+    "labelSize": "md"
+   },
+   {
+    "kind": "chip",
+    "from": 15.333,
+    "to": 16.633,
+    "text": "Fácil de digerir",
+    "color": "green",
+    "y": 0.42,
+    "size": "md",
+    "x": 0.72
+   },
+   {
+    "kind": "curve",
+    "from": 16.633,
+    "to": 19.473,
+    "shape": "rise",
+    "shape2": "flat",
+    "color": "green",
+    "axis": "Rendimiento",
+    "y": 0.34,
+    "w": 0.78,
+    "h": 0.17,
+    "draw": 1.9
+   },
+   {
+    "kind": "chip",
+    "from": 17.273,
+    "to": 19.473,
+    "text": "Rendimiento en el gimnasio",
+    "color": "green",
+    "y": 0.485,
+    "size": "lg",
+    "x": 0.5
+   },
+   {
+    "kind": "photo",
+    "from": 19.933,
+    "to": 21.433,
+    "src": "assets/fondos/reel10v2/datiles.jpg",
+    "x": 0.5,
+    "y": 0.345,
+    "w": 0.52,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 21.433,
+    "to": 24.633,
+    "src": "assets/fondos/reel10v2/desayuno.jpg",
+    "x": 0.28,
+    "y": 0.33,
+    "w": 0.38,
+    "label": "Cualquier desayuno",
+    "color": "orange",
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 23.183,
+    "to": 24.633,
+    "src": "assets/fondos/reel10v2/huevos.jpg",
+    "x": 0.72,
+    "y": 0.33,
+    "w": 0.38,
+    "label": "Hasta los huevos",
+    "color": "yellow",
+    "rotate": 0
+   },
+   {
+    "kind": "panel",
+    "from": 24.633,
+    "to": 28.713,
+    "title": "Carbohidratos",
+    "y": 0.33,
+    "h": 0.215,
+    "size": 120,
+    "items": [
+     {
+      "icon": "assets/fondos/reel10v2/datiles.jpg",
+      "color": "red",
+      "label": "Dátiles",
+      "at": 24.733
+     },
+     {
+      "icon": "bolt",
+      "color": "yellow",
+      "label": "Rápida absorción",
+      "at": 25.483
+     },
+     {
+      "icon": "dumbbell",
+      "color": "green",
+      "label": "Más rendimiento",
+      "at": 27.533
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "from": 29.233,
+    "to": 31.333,
+    "src": "assets/fondos/reel10v2/mani.jpg",
+    "x": 0.28,
+    "y": 0.33,
+    "w": 0.38,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 30.433,
+    "to": 31.333,
+    "src": "assets/fondos/reel10v2/mani_cuchara.jpg",
+    "x": 0.72,
+    "y": 0.33,
+    "w": 0.38,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 31.333,
+    "to": 32.783,
+    "src": "assets/fondos/reel10v2/tostada.jpg",
+    "x": 0.2,
+    "y": 0.3,
+    "w": 0.27,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 31.683,
+    "to": 32.783,
+    "src": "assets/fondos/reel10v2/avena_yogur.jpg",
+    "x": 0.5,
+    "y": 0.3,
+    "w": 0.27,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 32.033,
+    "to": 32.783,
+    "src": "assets/fondos/reel10v2/batido.jpg",
+    "x": 0.8,
+    "y": 0.3,
+    "w": 0.27,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "chip",
+    "from": 31.833,
+    "to": 32.783,
+    "text": "Va con casi todo",
+    "color": "green",
+    "y": 0.425,
+    "size": "lg",
+    "x": 0.5
+   },
+   {
+    "kind": "photo",
+    "from": 32.783,
+    "to": 34.483,
+    "src": "assets/fondos/reel10v2/mani_cuchara.jpg",
+    "x": 0.28,
+    "y": 0.325,
+    "w": 0.38,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "icon",
+    "from": 33.033,
+    "to": 34.483,
+    "icon": "fire",
+    "color": "orange",
+    "x": 0.72,
+    "y": 0.3,
+    "label": "Muchas más calorías",
+    "size": 120,
+    "labelSize": "md"
+   },
+   {
+    "kind": "meter",
+    "from": 33.233,
+    "to": 34.483,
+    "mode": "fill",
+    "y": 0.475,
+    "w": 0.84,
+    "label": "Calorías",
+    "value": 0.95,
+    "color": "orange"
+   },
+   {
+    "kind": "panel",
+    "from": 34.483,
+    "to": 36.473,
+    "title": "Un simple agregado",
+    "y": 0.33,
+    "h": 0.215,
+    "size": 120,
+    "items": [
+     {
+      "icon": "assets/fondos/reel10v2/avena_yogur.jpg",
+      "color": "gray",
+      "label": "Tu comida",
+      "at": 34.583
+     },
+     {
+      "icon": "assets/fondos/reel10v2/mani_cuchara.jpg",
+      "color": "green",
+      "label": "+ Maní",
+      "at": 35.233
+     },
+     {
+      "icon": "fire",
+      "color": "orange",
+      "label": "+ Calorías",
+      "at": 35.933
+     }
+    ]
+   },
+   {
+    "kind": "photo",
+    "from": 37.233,
+    "to": 39.183,
+    "src": "assets/fondos/reel10v2/miel.jpg",
+    "x": 0.5,
+    "y": 0.345,
+    "w": 0.52,
+    "label": null,
+    "color": null,
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 39.183,
+    "to": 42.393,
+    "src": "assets/fondos/reel10v2/miel.jpg",
+    "x": 0.28,
+    "y": 0.33,
+    "w": 0.38,
+    "label": "1 cucharada sopera",
+    "color": "yellow",
+    "rotate": 0
+   },
+   {
+    "kind": "bigNumber",
+    "from": 39.183,
+    "to": 42.393,
+    "value": 60,
+    "start": 0,
+    "x": 0.73,
+    "y": 0.3,
+    "size": 210,
+    "color": "orange"
+   },
+   {
+    "kind": "chip",
+    "from": 39.973,
+    "to": 42.393,
+    "text": "calorías",
+    "color": "orange",
+    "y": 0.39,
+    "size": "lg",
+    "x": 0.73
+   },
+   {
+    "kind": "photo",
+    "from": 42.513,
+    "to": 45.033,
+    "src": "assets/fondos/reel10v2/avena_yogur.jpg",
+    "x": 0.28,
+    "y": 0.305,
+    "w": 0.32,
+    "label": "Comida 1",
+    "color": "gray",
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 42.883,
+    "to": 45.033,
+    "src": "assets/fondos/reel10v2/tostada.jpg",
+    "x": 0.72,
+    "y": 0.305,
+    "w": 0.32,
+    "label": "Comida 2",
+    "color": "gray",
+    "rotate": 0
+   },
+   {
+    "kind": "chip",
+    "from": 44.173,
+    "to": 45.033,
+    "text": "2 cucharadas",
+    "color": "yellow",
+    "y": 0.468,
+    "size": "md",
+    "x": 0.28
+   },
+   {
+    "kind": "chip",
+    "from": 44.373,
+    "to": 45.033,
+    "text": "2 cucharadas",
+    "color": "yellow",
+    "y": 0.468,
+    "size": "md",
+    "x": 0.72
+   },
+   {
+    "kind": "bigNumber",
+    "from": 45.033,
+    "to": 45.893,
+    "value": 0,
+    "text": "+240",
+    "y": 0.3,
+    "size": 250,
+    "color": "green"
+   },
+   {
+    "kind": "chip",
+    "from": 45.083,
+    "to": 45.893,
+    "text": "calorías por día",
+    "color": "green",
+    "y": 0.42,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 45.893,
+    "to": 51.233,
+    "text": "Comentá “TOP”",
+    "color": "blue",
+    "y": 0.1,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "resourceCover",
+    "from": 47.033,
+    "to": 51.233,
+    "x": 0.29,
+    "y": 0.32,
+    "w": 0.38,
+    "src": "assets/leadmagnets/30-recetas-700cal.jpg"
+   },
+   {
+    "kind": "bigNumber",
+    "from": 47.633,
+    "to": 51.233,
+    "value": 30,
+    "start": 0,
+    "x": 0.74,
+    "y": 0.25,
+    "size": 220,
+    "color": "orange"
+   },
+   {
+    "kind": "chip",
+    "from": 48.333,
+    "to": 51.233,
+    "text": "recetas",
+    "color": "orange",
+    "y": 0.345,
+    "size": "xl",
+    "x": 0.74
+   },
+   {
+    "kind": "chip",
+    "from": 49.133,
+    "to": 51.233,
+    "text": "+700 calorías",
+    "color": "green",
+    "y": 0.415,
+    "size": "lg",
+    "x": 0.74
+   }
+  ],
+  "source_segments": [
+   {
+    "src": 31.31,
+    "dur": 6.15
+   },
+   {
+    "src": 75.84,
+    "dur": 8.38
+   },
+   {
+    "src": 138.61,
+    "dur": 9.76
+   },
+   {
+    "src": 174.45,
+    "dur": 11.01
+   },
+   {
+    "src": 205.83,
+    "dur": 9.4
+   },
+   {
+    "src": 239.99,
+    "dur": 6.62
+   },
+   {
+    "src": 246.77,
+    "dur": 4.64
+   },
+   {
+    "src": 261.31,
+    "dur": 6.26
+   }
+  ],
+  "sfx": [
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 0.15,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 0.43,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 0.71,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 0.99,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 1.27,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 2.2,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 3.0,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 4.62,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 5.3,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 6.2,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 6.84,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 7.95,
+    "volume": 0.42
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 8.12,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 9.66,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 10.2,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 11.2,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 12.45,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 13.833,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 14.033,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 14.333,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 15.333,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 18.533,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 19.933,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 21.433,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 23.183,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 24.733,
+    "volume": 0.68
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 25.483,
+    "volume": 0.68
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 27.533,
+    "volume": 0.68
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 27.633,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 29.233,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 30.433,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 31.333,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 31.683,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 32.033,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 33.033,
+    "volume": 0.595
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 33.633,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 34.583,
+    "volume": 0.68
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 35.233,
+    "volume": 0.68
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 35.933,
+    "volume": 0.68
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 37.233,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 39.973,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 42.513,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 42.883,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 44.173,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 45.083,
+    "volume": 0.26
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 45.893,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 47.133,
+    "volume": 0.85
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 49.133,
+    "volume": 0.26
+   }
+  ],
+  "speed": 1.2,
+  "music": {
+   "src": "assets/musica/circadian-rhythm-instrumental.mp3",
+   "volume": 0.12
+  }
+ }
+}
