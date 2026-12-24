@@ -131,3 +131,11 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - **Sincronía labios/voz:** al unir los tramos, el audio se adelantaba hasta 0,3 s hacia el final (el video de cada tramo se redondea a cuadros enteros).
   Después de `render_cut.py` / `compose_duo.py` y ANTES de `words_from_cut.py`, correr `python3 -I scripts/sync_audio.py <job>`.
 - `node lote.mjs audio` renderiza sólo el sonido (20 s): si cambia únicamente la música o el volumen, no hace falta renderizar el video de nuevo.
+
+## Reel10 (F4 TOP 5 "estilo TOP green screen", crudo SIN pantalla verde)
+- "Estilo TOP green screen" = lista tipo R04/reel01: alimento grande de fondo (blanco o foto a pantalla completa), él recortado abajo, cartel blanco "#N ALIMENTO".
+- Crudo con cortina roja: el recorte se hace con Robust Video Matting (`scripts/matte_rvm.py` + `scripts/matte_encode.py`), no con chroma key.
+- Fondos 1080x1920 compuestos en `jobs/reel10/fondos.py`; datos en carteles `label` verdes/rojos (el neón no se lee sobre blanco). Gancho sobre fondo oscuro con neón "TOP 5".
+- "Peso de adolescente → peso de hombre": `antes-05` + `despues-02`. Subtítulos y 0.868, x 0.45 (barbilla de este encuadre). CTA “TOP” + portada 30 recetas.
+- Velocidad x1.2 (queda en ~255 palabras/min). Voz -21.8 LUFS → música 0.12, click 0.85, error 0.42, correct 0.26.
+- Fotos nuevas CC0 en `assets/libres/`: datiles, pan_blanco_*, crema_de_arroz. Después de cambiar de rama, correr `npm install` otra vez.

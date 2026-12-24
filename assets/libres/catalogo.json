@@ -208,5 +208,35 @@
   "url": "https://pd12m.s3.us-west-2.amazonaws.com/images/f9c9d3ce-d8ee-52f8-9502-0c65281643c0.jpeg",
   "desc": "The image shows a white plate topped with meatballs covered in a red sauce and garnished with coriander leaves.",
   "licencia": "CC0 / dominio público (dataset PD12M)"
+ },
+ "datiles": {
+  "fuente": "PD12M",
+  "url": "https://pd12m.s3.us-west-2.amazonaws.com/images/f242c6a6-fd33-5f8b-bf55-a009ea5ed655.jpeg",
+  "desc": "The image shows a box full of dried dates sitting on top of a table. The box is filled to the brim with the dark brown, wrinkled dates, and the table is a light",
+  "licencia": "CC0 / dominio público (dataset PD12M)"
+ },
+ "pan_blanco_tostado": {
+  "fuente": "PD12M",
+  "url": "https://pd12m.s3.us-west-2.amazonaws.com/images/cbda2c45-1014-5b97-906c-5c54e69253b0.jpeg",
+  "desc": "The image shows two slices of white bread on a white background. The bread is a golden-brown color and appears to be freshly baked, with a slightly crisp crust ",
+  "licencia": "CC0 / dominio público (dataset PD12M)"
+ },
+ "pan_blanco_rebanadas": {
+  "fuente": "PD12M",
+  "url": "https://pd12m.s3.us-west-2.amazonaws.com/images/94881748-27d4-51f6-bbba-64efa995d3d5.jpeg",
+  "desc": "The image shows four slices of white bread on a silver tray placed on a table. The bread is arranged in a neat row, with each slice overlapping the one below it",
+  "licencia": "CC0 / dominio público (dataset PD12M)"
+ },
+ "pan_blanco_bolsa": {
+  "fuente": "PD12M",
+  "url": "https://pd12m.s3.us-west-2.amazonaws.com/images/b37a558c-8280-530a-8815-83e0e70a729f.jpeg",
+  "desc": "The image shows a bag of English toast sitting next to a piece of bread on a white surface. The bread is a light golden-brown color and appears to be freshly to",
+  "licencia": "CC0 / dominio público (dataset PD12M)"
+ },
+ "crema_de_arroz": {
+  "fuente": "PD12M",
+  "url": "https://pd12m.s3.us-west-2.amazonaws.com/images/6f514bb6-d818-54e5-a7ed-73637dbddd69.jpeg",
+  "desc": "The image shows a bowl of porridge with a spoon in it, sitting on a table. The porridge is a creamy white color, and the spoon is silver.",
+  "licencia": "CC0 / dominio público (dataset PD12M)"
  }
 }

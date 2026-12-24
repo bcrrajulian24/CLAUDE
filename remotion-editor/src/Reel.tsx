@@ -423,7 +423,7 @@ const Label: React.FC<Extract<Overlay, { kind: "label" }>> = ({ text, color, x, 
         lineHeight: 1.05,
         color: "white",
         textAlign: "center",
-        whiteSpace: "pre-line",
+        whiteSpace: "pre",
         textShadow: "0 2px 4px rgba(0,0,0,0.35)",
       }}
     >
