@@ -1,0 +1,1980 @@
+{
+ "plan": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "video": "jobs/reel11/cut_keyed.webm",
+  "segments": [
+   {
+    "src": 0,
+    "dur": 43.4
+   }
+  ],
+  "words": [
+   {
+    "w": "Esta",
+    "s": 0.0,
+    "e": 0.3
+   },
+   {
+    "w": "de",
+    "s": 0.3,
+    "e": 0.42
+   },
+   {
+    "w": "acá",
+    "s": 0.42,
+    "e": 0.52
+   },
+   {
+    "w": "es",
+    "s": 0.52,
+    "e": 0.66
+   },
+   {
+    "w": "la",
+    "s": 0.66,
+    "e": 0.84
+   },
+   {
+    "w": "tabla",
+    "s": 0.84,
+    "e": 1.1
+   },
+   {
+    "w": "de",
+    "s": 1.1,
+    "e": 1.34
+   },
+   {
+    "w": "carbohidratos",
+    "s": 1.34,
+    "e": 1.72
+   },
+   {
+    "w": "que",
+    "s": 1.72,
+    "e": 1.94
+   },
+   {
+    "w": "necesitás",
+    "s": 1.94,
+    "e": 2.3
+   },
+   {
+    "w": "conocer",
+    "s": 2.3,
+    "e": 2.66
+   },
+   {
+    "w": "si",
+    "s": 2.66,
+    "e": 2.76
+   },
+   {
+    "w": "sos",
+    "s": 2.76,
+    "e": 2.94
+   },
+   {
+    "w": "un",
+    "s": 2.94,
+    "e": 3.1
+   },
+   {
+    "w": "ectomorfo",
+    "s": 3.1,
+    "e": 3.5
+   },
+   {
+    "w": "que",
+    "s": 3.5,
+    "e": 3.62
+   },
+   {
+    "w": "no",
+    "s": 3.62,
+    "e": 3.78
+   },
+   {
+    "w": "puede",
+    "s": 3.78,
+    "e": 3.96
+   },
+   {
+    "w": "subir",
+    "s": 3.96,
+    "e": 4.16
+   },
+   {
+    "w": "de",
+    "s": 4.16,
+    "e": 4.34
+   },
+   {
+    "w": "peso.",
+    "s": 4.34,
+    "e": 4.48
+   },
+   {
+    "w": "Básicamente",
+    "s": 4.56,
+    "e": 4.96
+   },
+   {
+    "w": "es",
+    "s": 4.96,
+    "e": 5.02
+   },
+   {
+    "w": "porque",
+    "s": 5.02,
+    "e": 5.3
+   },
+   {
+    "w": "sabes",
+    "s": 5.3,
+    "e": 5.54
+   },
+   {
+    "w": "que",
+    "s": 5.54,
+    "e": 5.74
+   },
+   {
+    "w": "priorizar",
+    "s": 5.74,
+    "e": 6.06
+   },
+   {
+    "w": "la",
+    "s": 6.06,
+    "e": 6.26
+   },
+   {
+    "w": "proteína",
+    "s": 6.26,
+    "e": 6.48
+   },
+   {
+    "w": "está",
+    "s": 6.48,
+    "e": 6.66
+   },
+   {
+    "w": "mal,",
+    "s": 6.66,
+    "e": 6.84
+   },
+   {
+    "w": "pero",
+    "s": 6.98,
+    "e": 7.18
+   },
+   {
+    "w": "seguís",
+    "s": 7.18,
+    "e": 7.44
+   },
+   {
+    "w": "utilizando",
+    "s": 7.44,
+    "e": 7.98
+   },
+   {
+    "w": "mal",
+    "s": 7.98,
+    "e": 8.14
+   },
+   {
+    "w": "los",
+    "s": 8.14,
+    "e": 8.34
+   },
+   {
+    "w": "carbohidratos",
+    "s": 8.34,
+    "e": 8.68
+   },
+   {
+    "w": "que",
+    "s": 8.68,
+    "e": 9.0
+   },
+   {
+    "w": "consumís.",
+    "s": 9.0,
+    "e": 9.28
+   },
+   {
+    "w": "Existen",
+    "s": 9.44,
+    "e": 9.72
+   },
+   {
+    "w": "diferentes",
+    "s": 9.72,
+    "e": 10.08
+   },
+   {
+    "w": "tipos",
+    "s": 10.08,
+    "e": 10.3
+   },
+   {
+    "w": "de",
+    "s": 10.3,
+    "e": 10.5
+   },
+   {
+    "w": "carbohidratos",
+    "s": 10.5,
+    "e": 10.84
+   },
+   {
+    "w": "y",
+    "s": 10.84,
+    "e": 11.04
+   },
+   {
+    "w": "en",
+    "s": 11.04,
+    "e": 11.16
+   },
+   {
+    "w": "su",
+    "s": 11.16,
+    "e": 11.3
+   },
+   {
+    "w": "color",
+    "s": 11.3,
+    "e": 11.54
+   },
+   {
+    "w": "en",
+    "s": 11.54,
+    "e": 11.8
+   },
+   {
+    "w": "esta",
+    "s": 11.8,
+    "e": 11.92
+   },
+   {
+    "w": "tabla",
+    "s": 11.92,
+    "e": 12.1
+   },
+   {
+    "w": "te",
+    "s": 12.1,
+    "e": 12.26
+   },
+   {
+    "w": "muestro",
+    "s": 12.26,
+    "e": 12.62
+   },
+   {
+    "w": "los",
+    "s": 12.62,
+    "e": 12.86
+   },
+   {
+    "w": "de",
+    "s": 12.86,
+    "e": 13.04
+   },
+   {
+    "w": "más",
+    "s": 13.04,
+    "e": 13.36
+   },
+   {
+    "w": "rápida",
+    "s": 13.36,
+    "e": 13.64
+   },
+   {
+    "w": "absorción",
+    "s": 13.64,
+    "e": 14.06
+   },
+   {
+    "w": "y",
+    "s": 14.06,
+    "e": 14.18
+   },
+   {
+    "w": "los",
+    "s": 14.18,
+    "e": 14.32
+   },
+   {
+    "w": "de",
+    "s": 14.32,
+    "e": 14.5
+   },
+   {
+    "w": "más",
+    "s": 14.5,
+    "e": 14.64
+   },
+   {
+    "w": "lenta",
+    "s": 14.64,
+    "e": 14.84
+   },
+   {
+    "w": "absorción,",
+    "s": 14.84,
+    "e": 15.36
+   },
+   {
+    "w": "además",
+    "s": 15.54,
+    "e": 15.74
+   },
+   {
+    "w": "de",
+    "s": 15.74,
+    "e": 15.9
+   },
+   {
+    "w": "los",
+    "s": 15.9,
+    "e": 15.98
+   },
+   {
+    "w": "de",
+    "s": 15.98,
+    "e": 16.14
+   },
+   {
+    "w": "absorción",
+    "s": 16.14,
+    "e": 16.5
+   },
+   {
+    "w": "media.",
+    "s": 16.5,
+    "e": 16.8
+   },
+   {
+    "w": "Tenés",
+    "s": 17.0,
+    "e": 17.2
+   },
+   {
+    "w": "que",
+    "s": 17.2,
+    "e": 17.4
+   },
+   {
+    "w": "saber",
+    "s": 17.4,
+    "e": 17.64
+   },
+   {
+    "w": "que",
+    "s": 17.64,
+    "e": 17.9
+   },
+   {
+    "w": "consumir",
+    "s": 17.9,
+    "e": 18.22
+   },
+   {
+    "w": "los",
+    "s": 18.22,
+    "e": 18.36
+   },
+   {
+    "w": "que",
+    "s": 18.36,
+    "e": 18.46
+   },
+   {
+    "w": "son",
+    "s": 18.46,
+    "e": 18.64
+   },
+   {
+    "w": "de",
+    "s": 18.64,
+    "e": 18.8
+   },
+   {
+    "w": "más",
+    "s": 18.8,
+    "e": 18.9
+   },
+   {
+    "w": "rápida",
+    "s": 18.9,
+    "e": 19.14
+   },
+   {
+    "w": "absorción,",
+    "s": 19.14,
+    "e": 19.46
+   },
+   {
+    "w": "los",
+    "s": 19.48,
+    "e": 19.62
+   },
+   {
+    "w": "que",
+    "s": 19.62,
+    "e": 19.74
+   },
+   {
+    "w": "están",
+    "s": 19.74,
+    "e": 19.82
+   },
+   {
+    "w": "más",
+    "s": 19.82,
+    "e": 20.06
+   },
+   {
+    "w": "arriba",
+    "s": 20.06,
+    "e": 20.28
+   },
+   {
+    "w": "en",
+    "s": 20.28,
+    "e": 20.4
+   },
+   {
+    "w": "la",
+    "s": 20.4,
+    "e": 20.5
+   },
+   {
+    "w": "tabla,",
+    "s": 20.5,
+    "e": 20.88
+   },
+   {
+    "w": "antes",
+    "s": 20.88,
+    "e": 21.16
+   },
+   {
+    "w": "de",
+    "s": 21.16,
+    "e": 21.36
+   },
+   {
+    "w": "entrenar",
+    "s": 21.36,
+    "e": 21.68
+   },
+   {
+    "w": "y",
+    "s": 21.68,
+    "e": 21.9
+   },
+   {
+    "w": "después",
+    "s": 21.9,
+    "e": 22.12
+   },
+   {
+    "w": "de",
+    "s": 22.12,
+    "e": 22.22
+   },
+   {
+    "w": "entrenar",
+    "s": 22.22,
+    "e": 22.58
+   },
+   {
+    "w": "es",
+    "s": 22.58,
+    "e": 22.7
+   },
+   {
+    "w": "lo",
+    "s": 22.7,
+    "e": 22.94
+   },
+   {
+    "w": "más",
+    "s": 22.94,
+    "e": 23.22
+   },
+   {
+    "w": "importante.",
+    "s": 23.22,
+    "e": 23.76
+   },
+   {
+    "w": "Y",
+    "s": 23.76,
+    "e": 24.34
+   },
+   {
+    "w": "los",
+    "s": 24.34,
+    "e": 24.62
+   },
+   {
+    "w": "que",
+    "s": 24.62,
+    "e": 24.72
+   },
+   {
+    "w": "tienen",
+    "s": 24.72,
+    "e": 24.96
+   },
+   {
+    "w": "más",
+    "s": 24.96,
+    "e": 25.22
+   },
+   {
+    "w": "fibra",
+    "s": 25.22,
+    "e": 25.46
+   },
+   {
+    "w": "y",
+    "s": 25.46,
+    "e": 25.54
+   },
+   {
+    "w": "los",
+    "s": 25.54,
+    "e": 25.64
+   },
+   {
+    "w": "que",
+    "s": 25.64,
+    "e": 25.8
+   },
+   {
+    "w": "demoran",
+    "s": 25.8,
+    "e": 26.08
+   },
+   {
+    "w": "un",
+    "s": 26.08,
+    "e": 26.2
+   },
+   {
+    "w": "poquito",
+    "s": 26.2,
+    "e": 26.4
+   },
+   {
+    "w": "más",
+    "s": 26.4,
+    "e": 26.62
+   },
+   {
+    "w": "en",
+    "s": 26.62,
+    "e": 26.76
+   },
+   {
+    "w": "digerirse",
+    "s": 26.76,
+    "e": 27.14
+   },
+   {
+    "w": "van",
+    "s": 27.14,
+    "e": 27.42
+   },
+   {
+    "w": "en",
+    "s": 27.42,
+    "e": 27.76
+   },
+   {
+    "w": "el",
+    "s": 27.76,
+    "e": 27.92
+   },
+   {
+    "w": "resto",
+    "s": 27.92,
+    "e": 28.16
+   },
+   {
+    "w": "del",
+    "s": 28.16,
+    "e": 28.36
+   },
+   {
+    "w": "día",
+    "s": 28.36,
+    "e": 28.48
+   },
+   {
+    "w": "en",
+    "s": 28.48,
+    "e": 28.62
+   },
+   {
+    "w": "las",
+    "s": 28.62,
+    "e": 28.76
+   },
+   {
+    "w": "ventanas",
+    "s": 28.76,
+    "e": 29.1
+   },
+   {
+    "w": "separadas",
+    "s": 29.1,
+    "e": 29.68
+   },
+   {
+    "w": "a",
+    "s": 29.68,
+    "e": 29.9
+   },
+   {
+    "w": "las",
+    "s": 29.9,
+    "e": 30.0
+   },
+   {
+    "w": "horas",
+    "s": 30.0,
+    "e": 30.16
+   },
+   {
+    "w": "de",
+    "s": 30.16,
+    "e": 30.42
+   },
+   {
+    "w": "pre",
+    "s": 30.42,
+    "e": 30.5
+   },
+   {
+    "w": "y",
+    "s": 30.5,
+    "e": 30.64
+   },
+   {
+    "w": "post",
+    "s": 30.64,
+    "e": 30.88
+   },
+   {
+    "w": "entrenamiento.",
+    "s": 30.88,
+    "e": 31.36
+   },
+   {
+    "w": "Si",
+    "s": 31.46,
+    "e": 31.54
+   },
+   {
+    "w": "aplicás",
+    "s": 31.54,
+    "e": 31.92
+   },
+   {
+    "w": "esto",
+    "s": 31.92,
+    "e": 32.06
+   },
+   {
+    "w": "en",
+    "s": 32.06,
+    "e": 32.14
+   },
+   {
+    "w": "los",
+    "s": 32.14,
+    "e": 32.28
+   },
+   {
+    "w": "carbohidratos",
+    "s": 32.28,
+    "e": 32.64
+   },
+   {
+    "w": "vas",
+    "s": 32.64,
+    "e": 32.92
+   },
+   {
+    "w": "a",
+    "s": 32.92,
+    "e": 33.04
+   },
+   {
+    "w": "lograr",
+    "s": 33.04,
+    "e": 33.5
+   },
+   {
+    "w": "mejorar",
+    "s": 33.5,
+    "e": 33.8
+   },
+   {
+    "w": "tu",
+    "s": 33.8,
+    "e": 33.96
+   },
+   {
+    "w": "rendimiento",
+    "s": 33.96,
+    "e": 34.38
+   },
+   {
+    "w": "y",
+    "s": 34.38,
+    "e": 34.58
+   },
+   {
+    "w": "mejorar",
+    "s": 34.58,
+    "e": 34.74
+   },
+   {
+    "w": "tu",
+    "s": 34.74,
+    "e": 34.94
+   },
+   {
+    "w": "recuperación",
+    "s": 34.94,
+    "e": 35.48
+   },
+   {
+    "w": "y",
+    "s": 35.48,
+    "e": 36.22
+   },
+   {
+    "w": "a",
+    "s": 36.22,
+    "e": 36.36
+   },
+   {
+    "w": "su",
+    "s": 36.36,
+    "e": 36.42
+   },
+   {
+    "w": "vez",
+    "s": 36.42,
+    "e": 36.54
+   },
+   {
+    "w": "aportar",
+    "s": 36.54,
+    "e": 36.94
+   },
+   {
+    "w": "las",
+    "s": 36.94,
+    "e": 37.04
+   },
+   {
+    "w": "calorías",
+    "s": 37.04,
+    "e": 37.36
+   },
+   {
+    "w": "suficientes",
+    "s": 37.36,
+    "e": 37.82
+   },
+   {
+    "w": "para",
+    "s": 37.82,
+    "e": 38.04
+   },
+   {
+    "w": "subir",
+    "s": 38.04,
+    "e": 38.2
+   },
+   {
+    "w": "de",
+    "s": 38.2,
+    "e": 38.36
+   },
+   {
+    "w": "peso.",
+    "s": 38.36,
+    "e": 38.52
+   },
+   {
+    "w": "Comentá",
+    "s": 38.68,
+    "e": 38.92
+   },
+   {
+    "w": "“carbos”",
+    "s": 38.92,
+    "e": 39.34
+   },
+   {
+    "w": "acá",
+    "s": 39.34,
+    "e": 39.5
+   },
+   {
+    "w": "abajo",
+    "s": 39.5,
+    "e": 39.64
+   },
+   {
+    "w": "y",
+    "s": 39.64,
+    "e": 39.76
+   },
+   {
+    "w": "te",
+    "s": 39.76,
+    "e": 39.84
+   },
+   {
+    "w": "dejo",
+    "s": 39.84,
+    "e": 40.0
+   },
+   {
+    "w": "la",
+    "s": 40.0,
+    "e": 40.12
+   },
+   {
+    "w": "lista",
+    "s": 40.12,
+    "e": 40.28
+   },
+   {
+    "w": "de",
+    "s": 40.28,
+    "e": 40.42
+   },
+   {
+    "w": "los",
+    "s": 40.42,
+    "e": 40.58
+   },
+   {
+    "w": "10",
+    "s": 40.58,
+    "e": 40.78
+   },
+   {
+    "w": "mejores",
+    "s": 40.78,
+    "e": 41.08
+   },
+   {
+    "w": "de",
+    "s": 41.08,
+    "e": 41.26
+   },
+   {
+    "w": "rápida",
+    "s": 41.26,
+    "e": 41.5
+   },
+   {
+    "w": "absorción",
+    "s": 41.5,
+    "e": 41.86
+   },
+   {
+    "w": "y",
+    "s": 41.86,
+    "e": 42.0
+   },
+   {
+    "w": "de",
+    "s": 42.0,
+    "e": 42.02
+   },
+   {
+    "w": "los",
+    "s": 42.02,
+    "e": 42.12
+   },
+   {
+    "w": "10",
+    "s": 42.12,
+    "e": 42.26
+   },
+   {
+    "w": "mejores",
+    "s": 42.26,
+    "e": 42.48
+   },
+   {
+    "w": "de",
+    "s": 42.48,
+    "e": 42.68
+   },
+   {
+    "w": "lenta",
+    "s": 42.68,
+    "e": 42.9
+   },
+   {
+    "w": "absorción.",
+    "s": 42.9,
+    "e": 43.26
+   }
+  ],
+  "subtitles": {
+   "style": "word",
+   "font": "montserrat",
+   "size": 60,
+   "y": 0.872,
+   "x": 0.735
+  },
+  "layout": {
+   "type": "infoGreen",
+   "scale": 0.9,
+   "positions": [
+    {
+     "at": 0,
+     "x": 0.55
+    }
+   ],
+   "edgeLeft": [
+    0.31,
+    0.37
+   ],
+   "fadeRight": false
+  },
+  "overlays": [
+   {
+    "kind": "rowTable",
+    "from": -1.2,
+    "to": 4.56,
+    "rows": [
+     "assets/tablas/carbos/00.png",
+     "assets/tablas/carbos/01.png",
+     "assets/tablas/carbos/02.png",
+     "assets/tablas/carbos/03.png",
+     "assets/tablas/carbos/04.png",
+     "assets/tablas/carbos/05.png",
+     "assets/tablas/carbos/06.png",
+     "assets/tablas/carbos/07.png",
+     "assets/tablas/carbos/08.png",
+     "assets/tablas/carbos/09.png",
+     "assets/tablas/carbos/10.png",
+     "assets/tablas/carbos/11.png",
+     "assets/tablas/carbos/12.png",
+     "assets/tablas/carbos/13.png"
+    ],
+    "y": 0.115,
+    "h": 0.655,
+    "zones": [],
+    "steps": []
+   },
+   {
+    "kind": "chip",
+    "from": -1,
+    "to": 4.56,
+    "text": "Tabla de carbohidratos",
+    "color": "orange",
+    "y": 0.078,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "photo",
+    "from": 2.94,
+    "to": 4.56,
+    "src": "assets/fondos/reel11/antes_a.jpg",
+    "x": 0.81,
+    "y": 0.225,
+    "w": 0.31,
+    "label": "Ectomorfo",
+    "color": "red",
+    "rotate": -3
+   },
+   {
+    "kind": "photo",
+    "from": 3.6,
+    "to": 4.56,
+    "src": "assets/fondos/reel11/despues_a.jpg",
+    "x": 0.81,
+    "y": 0.455,
+    "w": 0.31,
+    "label": null,
+    "color": null,
+    "rotate": 3
+   },
+   {
+    "kind": "chip",
+    "from": 4.56,
+    "to": 6.98,
+    "text": "Priorizar la proteína",
+    "color": "red",
+    "y": 0.1,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "photo",
+    "from": 5.3,
+    "to": 6.98,
+    "src": "assets/fondos/reel11/whey.jpg",
+    "x": 0.27,
+    "y": 0.3,
+    "w": 0.42,
+    "label": "Proteína",
+    "color": "red",
+    "rotate": 0,
+    "cross": 6.48
+   },
+   {
+    "kind": "photo",
+    "from": 5.74,
+    "to": 6.98,
+    "src": "assets/fondos/reel11/pollo.jpg",
+    "x": 0.73,
+    "y": 0.3,
+    "w": 0.42,
+    "label": "Más proteína",
+    "color": "red",
+    "rotate": 0,
+    "cross": 6.6
+   },
+   {
+    "kind": "chip",
+    "from": 6.98,
+    "to": 9.4,
+    "text": "Carbohidratos mal usados",
+    "color": "orange",
+    "y": 0.1,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "photo",
+    "from": 7.44,
+    "to": 9.4,
+    "src": "assets/fondos/reel11/arroz.jpg",
+    "x": 0.19,
+    "y": 0.27,
+    "w": 0.28,
+    "label": "Arroz",
+    "color": "yellow",
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 7.98,
+    "to": 9.4,
+    "src": "assets/fondos/reel11/pan.jpg",
+    "x": 0.5,
+    "y": 0.27,
+    "w": 0.28,
+    "label": "Pan",
+    "color": "yellow",
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 8.34,
+    "to": 9.4,
+    "src": "assets/fondos/reel11/banana.jpg",
+    "x": 0.81,
+    "y": 0.27,
+    "w": 0.28,
+    "label": "Banana",
+    "color": "yellow",
+    "rotate": 0
+   },
+   {
+    "kind": "chip",
+    "from": 8.68,
+    "to": 9.4,
+    "text": "¿Cuándo comerlos?",
+    "color": "red",
+    "y": 0.455,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "rowTable",
+    "from": 9.4,
+    "to": 20.75,
+    "rows": [
+     "assets/tablas/carbos/00.png",
+     "assets/tablas/carbos/01.png",
+     "assets/tablas/carbos/02.png",
+     "assets/tablas/carbos/03.png",
+     "assets/tablas/carbos/04.png",
+     "assets/tablas/carbos/05.png",
+     "assets/tablas/carbos/06.png",
+     "assets/tablas/carbos/07.png",
+     "assets/tablas/carbos/08.png",
+     "assets/tablas/carbos/09.png",
+     "assets/tablas/carbos/10.png",
+     "assets/tablas/carbos/11.png",
+     "assets/tablas/carbos/12.png",
+     "assets/tablas/carbos/13.png"
+    ],
+    "y": 0.115,
+    "h": 0.655,
+    "zones": [
+     {
+      "from": 0,
+      "to": 6,
+      "label": "Rápida absorción",
+      "color": "red",
+      "at": 12.86
+     },
+     {
+      "from": 9,
+      "to": 13,
+      "label": "Lenta",
+      "color": "green",
+      "at": 14.5,
+      "top": true
+     },
+     {
+      "from": 7,
+      "to": 8,
+      "label": "Absorción media",
+      "color": "yellow",
+      "at": 15.98
+     }
+    ],
+    "steps": [
+     {
+      "at": 12.86,
+      "hl": [
+       0,
+       6
+      ],
+      "zoom": false
+     },
+     {
+      "at": 14.3,
+      "hl": [
+       9,
+       13
+      ],
+      "zoom": false
+     },
+     {
+      "at": 15.98,
+      "hl": [
+       7,
+       8
+      ],
+      "zoom": false
+     },
+     {
+      "at": 16.95,
+      "zoom": false
+     },
+     {
+      "at": 17.9,
+      "hl": [
+       0,
+       6
+      ],
+      "zoom": false
+     },
+     {
+      "at": 18.64,
+      "hl": [
+       0,
+       6
+      ],
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "chip",
+    "from": 9.4,
+    "to": 12.6,
+    "text": "Tipos de carbohidratos",
+    "color": "orange",
+    "y": 0.078,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 11.16,
+    "to": 12.6,
+    "text": "Mirá el color",
+    "color": "blue",
+    "y": 0.2,
+    "size": "md",
+    "x": 0.81
+   },
+   {
+    "kind": "chip",
+    "from": 12.6,
+    "to": 17.0,
+    "text": "Según su absorción",
+    "color": "blue",
+    "y": 0.078,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 17.0,
+    "to": 20.75,
+    "text": "Rápida absorción",
+    "color": "red",
+    "y": 0.078,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "icon",
+    "from": 18.8,
+    "to": 20.75,
+    "icon": "bolt",
+    "color": "yellow",
+    "x": 0.83,
+    "y": 0.25,
+    "label": "Energía rápida",
+    "size": 110,
+    "labelSize": "md"
+   },
+   {
+    "kind": "chip",
+    "from": 19.74,
+    "to": 20.75,
+    "text": "Los de arriba",
+    "color": "red",
+    "y": 0.4,
+    "size": "md",
+    "x": 0.83
+   },
+   {
+    "kind": "panel",
+    "from": 20.75,
+    "to": 23.72,
+    "title": "Rápida absorción",
+    "y": 0.29,
+    "h": 0.24,
+    "size": 140,
+    "items": [
+     {
+      "icon": "assets/fondos/reel11/pan.jpg",
+      "color": "red",
+      "label": "Antes",
+      "at": 20.88
+     },
+     {
+      "icon": "dumbbell",
+      "color": "gray",
+      "label": "Entreno",
+      "at": 21.36
+     },
+     {
+      "icon": "assets/fondos/reel11/arroz.jpg",
+      "color": "red",
+      "label": "Después",
+      "at": 21.9
+     }
+    ]
+   },
+   {
+    "kind": "chip",
+    "from": 22.58,
+    "to": 23.72,
+    "text": "Lo más importante",
+    "color": "green",
+    "y": 0.47,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "rowTable",
+    "from": 23.72,
+    "to": 27.12,
+    "rows": [
+     "assets/tablas/carbos/00.png",
+     "assets/tablas/carbos/01.png",
+     "assets/tablas/carbos/02.png",
+     "assets/tablas/carbos/03.png",
+     "assets/tablas/carbos/04.png",
+     "assets/tablas/carbos/05.png",
+     "assets/tablas/carbos/06.png",
+     "assets/tablas/carbos/07.png",
+     "assets/tablas/carbos/08.png",
+     "assets/tablas/carbos/09.png",
+     "assets/tablas/carbos/10.png",
+     "assets/tablas/carbos/11.png",
+     "assets/tablas/carbos/12.png",
+     "assets/tablas/carbos/13.png"
+    ],
+    "y": 0.115,
+    "h": 0.655,
+    "zones": [],
+    "steps": [
+     {
+      "at": 23.72,
+      "hl": [
+       9,
+       13
+      ],
+      "zoom": false
+     },
+     {
+      "at": 24.4,
+      "hl": [
+       9,
+       13
+      ],
+      "zoom": true
+     }
+    ]
+   },
+   {
+    "kind": "chip",
+    "from": 23.72,
+    "to": 27.12,
+    "text": "Lenta absorción",
+    "color": "green",
+    "y": 0.078,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "icon",
+    "from": 24.96,
+    "to": 27.12,
+    "icon": "assets/fondos/reel11/manzana.jpg",
+    "color": "green",
+    "x": 0.83,
+    "y": 0.23,
+    "label": "Más fibra",
+    "size": 130,
+    "labelSize": "md"
+   },
+   {
+    "kind": "icon",
+    "from": 25.8,
+    "to": 27.12,
+    "icon": "clock",
+    "color": "blue",
+    "x": 0.83,
+    "y": 0.43,
+    "label": "Digestión lenta",
+    "size": 110,
+    "labelSize": "md"
+   },
+   {
+    "kind": "chip",
+    "from": 27.12,
+    "to": 31.4,
+    "text": "Van en el resto del día",
+    "color": "green",
+    "y": 0.1,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "photo",
+    "from": 27.42,
+    "to": 31.4,
+    "src": "assets/fondos/reel11/avena.jpg",
+    "x": 0.19,
+    "y": 0.255,
+    "w": 0.27,
+    "label": "Avena",
+    "color": "green",
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 27.76,
+    "to": 31.4,
+    "src": "assets/fondos/reel11/pasta.jpg",
+    "x": 0.5,
+    "y": 0.255,
+    "w": 0.27,
+    "label": "Pasta",
+    "color": "green",
+    "rotate": 0
+   },
+   {
+    "kind": "photo",
+    "from": 28.1,
+    "to": 31.4,
+    "src": "assets/fondos/reel11/manzana.jpg",
+    "x": 0.81,
+    "y": 0.255,
+    "w": 0.27,
+    "label": "Manzana",
+    "color": "green",
+    "rotate": 0
+   },
+   {
+    "kind": "dayBar",
+    "from": 28.48,
+    "to": 31.4,
+    "y": 0.45,
+    "w": 0.92,
+    "segs": [
+     {
+      "label": "Lenta",
+      "color": "green",
+      "flex": 3,
+      "at": 28.6
+     },
+     {
+      "label": "Pre",
+      "color": "red",
+      "flex": 1.5,
+      "at": 30.16
+     },
+     {
+      "label": "Entreno",
+      "color": "#141414",
+      "flex": 2,
+      "at": 30.4
+     },
+     {
+      "label": "Post",
+      "color": "red",
+      "flex": 1.5,
+      "at": 30.64
+     },
+     {
+      "label": "Lenta",
+      "color": "green",
+      "flex": 3,
+      "at": 28.9
+     }
+    ]
+   },
+   {
+    "kind": "rowTable",
+    "from": 31.4,
+    "to": 33.45,
+    "rows": [
+     "assets/tablas/carbos/00.png",
+     "assets/tablas/carbos/01.png",
+     "assets/tablas/carbos/02.png",
+     "assets/tablas/carbos/03.png",
+     "assets/tablas/carbos/04.png",
+     "assets/tablas/carbos/05.png",
+     "assets/tablas/carbos/06.png",
+     "assets/tablas/carbos/07.png",
+     "assets/tablas/carbos/08.png",
+     "assets/tablas/carbos/09.png",
+     "assets/tablas/carbos/10.png",
+     "assets/tablas/carbos/11.png",
+     "assets/tablas/carbos/12.png",
+     "assets/tablas/carbos/13.png"
+    ],
+    "y": 0.115,
+    "h": 0.655,
+    "zones": [
+     {
+      "from": 0,
+      "to": 6,
+      "label": "Pre y post",
+      "color": "red",
+      "at": 31.6
+     },
+     {
+      "from": 9,
+      "to": 13,
+      "label": "Resto del día",
+      "color": "green",
+      "at": 32.2,
+      "top": true
+     }
+    ],
+    "steps": []
+   },
+   {
+    "kind": "chip",
+    "from": 31.4,
+    "to": 33.45,
+    "text": "Si aplicás esto",
+    "color": "blue",
+    "y": 0.078,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 33.45,
+    "to": 35.5,
+    "text": "Más rendimiento",
+    "color": "green",
+    "y": 0.1,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "curve",
+    "from": 33.45,
+    "to": 35.5,
+    "shape": "rise",
+    "shape2": "flat",
+    "color": "green",
+    "x": 0.34,
+    "y": 0.3,
+    "w": 0.5,
+    "h": 0.2,
+    "draw": 1.2
+   },
+   {
+    "kind": "icon",
+    "from": 34.58,
+    "to": 35.5,
+    "icon": "batteryFull",
+    "color": "green",
+    "x": 0.81,
+    "y": 0.29,
+    "label": "Recuperación",
+    "size": 130,
+    "labelSize": "md"
+   },
+   {
+    "kind": "chip",
+    "from": 35.5,
+    "to": 38.55,
+    "text": "Calorías suficientes",
+    "color": "orange",
+    "y": 0.1,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "photo",
+    "from": 35.75,
+    "to": 38.55,
+    "src": "assets/fondos/reel11/antes_b.jpg",
+    "x": 0.27,
+    "y": 0.27,
+    "w": 0.36,
+    "label": null,
+    "color": null,
+    "rotate": -3
+   },
+   {
+    "kind": "photo",
+    "from": 36.5,
+    "to": 38.55,
+    "src": "assets/fondos/reel11/despues_b.jpg",
+    "x": 0.73,
+    "y": 0.27,
+    "w": 0.36,
+    "label": null,
+    "color": null,
+    "rotate": 3
+   },
+   {
+    "kind": "icon",
+    "from": 36.5,
+    "to": 38.55,
+    "icon": "chartUp",
+    "color": "green",
+    "x": 0.5,
+    "y": 0.27,
+    "size": 110,
+    "card": false
+   },
+   {
+    "kind": "meter",
+    "from": 36.42,
+    "to": 38.55,
+    "mode": "fill",
+    "y": 0.43,
+    "w": 0.86,
+    "label": "Calorías",
+    "value": 0.96,
+    "color": "orange"
+   },
+   {
+    "kind": "chip",
+    "from": 37.82,
+    "to": 38.55,
+    "text": "Subir de peso",
+    "color": "green",
+    "y": 0.5,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "chip",
+    "from": 38.55,
+    "to": 43.9,
+    "text": "Comentá “CARBOS”",
+    "color": "blue",
+    "y": 0.09,
+    "size": "xl",
+    "x": 0.5
+   },
+   {
+    "kind": "resourceCover",
+    "from": 39.5,
+    "to": 43.9,
+    "x": 0.28,
+    "y": 0.335,
+    "w": 0.43,
+    "src": "assets/leadmagnets/carbos-rapida-lenta.jpg"
+   },
+   {
+    "kind": "bigNumber",
+    "from": 40.42,
+    "to": 43.9,
+    "value": 10,
+    "start": 0,
+    "x": 0.76,
+    "y": 0.2,
+    "size": 190,
+    "color": "red"
+   },
+   {
+    "kind": "chip",
+    "from": 41.08,
+    "to": 43.9,
+    "text": "de rápida absorción",
+    "color": "red",
+    "y": 0.285,
+    "size": "md",
+    "x": 0.76
+   },
+   {
+    "kind": "bigNumber",
+    "from": 42.0,
+    "to": 43.9,
+    "value": 10,
+    "start": 0,
+    "x": 0.76,
+    "y": 0.4,
+    "size": 190,
+    "color": "green"
+   },
+   {
+    "kind": "chip",
+    "from": 42.48,
+    "to": 43.9,
+    "text": "de lenta absorción",
+    "color": "green",
+    "y": 0.485,
+    "size": "md",
+    "x": 0.76
+   }
+  ],
+  "source_segments": [
+   {
+    "src": 0.75,
+    "dur": 8.23
+   },
+   {
+    "src": 9.11,
+    "dur": 2.8
+   },
+   {
+    "src": 12.0,
+    "dur": 3.98
+   },
+   {
+    "src": 16.2,
+    "dur": 3.27
+   },
+   {
+    "src": 19.57,
+    "dur": 1.79
+   },
+   {
+    "src": 21.57,
+    "dur": 4.62
+   },
+   {
+    "src": 26.36,
+    "dur": 1.05
+   },
+   {
+    "src": 27.53,
+    "dur": 6.605
+   },
+   {
+    "src": 36.6,
+    "dur": 2.96
+   },
+   {
+    "src": 39.66,
+    "dur": 4.41
+   },
+   {
+    "src": 44.28,
+    "dur": 3.21
+   },
+   {
+    "src": 47.59,
+    "dur": 3.0
+   },
+   {
+    "src": 56.75,
+    "dur": 5.74
+   }
+  ],
+  "seg_bounds": [
+   0.0,
+   8.267,
+   11.1,
+   15.1,
+   18.4,
+   20.233,
+   24.9,
+   25.967,
+   32.6,
+   35.567,
+   40.0,
+   43.267,
+   46.267
+  ],
+  "speed": 1.2,
+  "sfx": [
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 2.94,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 3.6,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 4.56,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 5.3,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 5.74,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 6.48,
+    "volume": 0.36
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 6.98,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 7.44,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 7.98,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 8.34,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 8.68,
+    "volume": 0.36
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 11.16,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 12.86,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 14.4,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 15.98,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 18.8,
+    "volume": 0.525
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 19.74,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 20.88,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 21.36,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 21.9,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 22.58,
+    "volume": 0.22
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 24.96,
+    "volume": 0.525
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 25.8,
+    "volume": 0.525
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 27.12,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 27.42,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 27.76,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 28.1,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 28.6,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 30.16,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 30.64,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 31.6,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 32.2,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 33.45,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 34.58,
+    "volume": 0.525
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 34.6,
+    "volume": 0.22
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 35.5,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 35.75,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 36.5,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 37.82,
+    "volume": 0.22
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 38.55,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 39.5,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 41.08,
+    "volume": 0.75
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 42.48,
+    "volume": 0.22
+   }
+  ],
+  "music": {
+   "src": "assets/musica/circadian-rhythm-instrumental.mp3",
+   "volume": 0.1
+  }
+ }
+}

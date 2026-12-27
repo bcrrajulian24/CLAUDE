@@ -942,3 +942,114 @@ export const ResourceCover: React.FC<{
     </div>
   );
 };
+
+// ---------- Tabla de franjas (reel11): se arma, resalta un grupo y hace foco en él ----------
+export type TableZone = { from: number; to: number; label: string; color?: string; at: number; top?: boolean }; // filas incluidas; top: etiqueta a la altura de la primera fila
+export type TableStep = { at: number; hl?: [number, number]; zoom?: boolean }; // hl: filas resaltadas; zoom: sólo esas filas, más grandes
+export const RowTable: React.FC<{
+  rows: string[];
+  x?: number; // borde izquierdo
+  y: number; // borde superior
+  w?: number;
+  h: number; // alto total de la tabla completa
+  zoomY?: number;
+  zoomH?: number;
+  zoomW?: number;
+  zones?: TableZone[]; // tiempos relativos a `from`
+  steps?: TableStep[];
+}> = ({ rows, x = 0.04, y, w = 0.56, h, zoomY = 0.13, zoomH = 0.44, zoomW = 0.62, zones = [], steps = [] }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const t = frame / fps;
+  const n = rows.length;
+  const rect = (i: number, s?: TableStep) => {
+    const on = !s?.hl || (i >= s.hl[0] && i <= s.hl[1]);
+    if (s?.zoom && s.hl) {
+      const k = s.hl[1] - s.hl[0] + 1;
+      // tope: con franjas más altas el nombre más largo no entra en el ancho
+      const p = Math.min((zoomH * height) / k, zoomW * width * 0.17);
+      return { top: zoomY * height + (i - s.hl[0]) * p, h: p * 0.9, w: zoomW * width, o: on ? 1 : 0 };
+    }
+    const p = (h * height) / n;
+    return { top: y * height + i * p, h: p * 0.9, w: w * width, o: on ? 1 : 0.28 };
+  };
+  let cur: TableStep | undefined;
+  let prev: TableStep | undefined;
+  for (const s of steps) if (s.at <= t + 1e-6) [prev, cur] = [cur, s];
+  const m = cur ? spring({ frame: frame - cur.at * fps, fps, config: { damping: 20, stiffness: 170, mass: 0.7 } }) : 1;
+  const mix = (a: number, b: number) => a + (b - a) * m;
+  return (
+    <>
+      {rows.map((src, i) => {
+        const a = rect(i, prev);
+        const b = rect(i, cur);
+        const p = spring({ frame: frame - i * 0.045 * fps, fps, config: { damping: 15, stiffness: 190, mass: 0.7 } });
+        const H = mix(a.h, b.h);
+        return (
+          <div
+            key={src}
+            style={{
+              position: "absolute",
+              left: x * width,
+              top: mix(a.top, b.top),
+              width: mix(a.w, b.w),
+              height: H,
+              borderRadius: H * 0.2,
+              overflow: "hidden",
+              border: `3px solid ${INK}`,
+              boxSizing: "border-box",
+              boxShadow: `0 4px 0 ${INK}`,
+              opacity: mix(a.o, b.o) * Math.min(1, p * 1.3),
+              transform: `translateX(${(1 - p) * -260}px)`,
+            }}
+          >
+            <Img src={staticFile(src)} style={{ height: "104%", width: "auto", maxWidth: "none", position: "absolute", left: 0, top: "-2%" }} />
+          </div>
+        );
+      })}
+      {zones.map((z, i) => {
+        const p = spring({ frame: frame - z.at * fps, fps, config: { damping: 14, stiffness: 200, mass: 0.7 } });
+        const pitch = (h * height) / n;
+        const top = y * height + z.from * pitch;
+        const H = (z.to - z.from + 1) * pitch * 0.96;
+        const c = col(z.color);
+        // con foco (zoom) las llaves no tienen sentido: se van
+        const vis = cur?.zoom ? 1 - m : 1;
+        if (t < z.at) return null;
+        return (
+          <React.Fragment key={i}>
+            <div style={{ position: "absolute", left: (x + w) * width + 14, top, height: H * p, width: 20, border: `7px solid ${c}`, borderLeft: "none", borderRadius: "0 14px 14px 0", boxSizing: "border-box", opacity: vis }} />
+            <div style={{ position: "absolute", left: (x + w) * width + 48, top: top + (z.top ? pitch * 0.5 : H / 2), transform: `translateY(-50%) scale(${p})`, transformOrigin: "0% 50%", opacity: vis }}>
+              <ChipBox text={z.label} color={z.color} size="md" />
+            </div>
+          </React.Fragment>
+        );
+      })}
+    </>
+  );
+};
+
+// ---------- Barra del día: qué carbohidrato va en cada ventana (reel11) ----------
+export type DaySeg = { label: string; color?: string; flex: number; at: number; sub?: string }; // at relativo
+export const DayBar: React.FC<{ segs: DaySeg[]; x?: number; y: number; w?: number; hh?: number }> = ({ segs, x = 0.5, y, w = 0.9, hh = 120 }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  const p0 = usePopAt(0);
+  return (
+    <div style={{ position: "absolute", left: (x - w / 2) * width, top: y * height, width: w * width, transform: `translateY(-50%) scale(${0.9 + 0.1 * p0})`, opacity: p0 }}>
+      <div style={{ display: "flex", height: hh, border: `5px solid ${INK}`, borderRadius: 24, overflow: "hidden", background: "white", boxShadow: `0 7px 0 ${INK}` }}>
+        {segs.map((s, i) => {
+          const p = spring({ frame: frame - s.at * fps, fps, config: { damping: 18, stiffness: 170 } });
+          return (
+            <div key={i} style={{ flex: s.flex, position: "relative", borderLeft: i ? `4px solid ${INK}` : undefined }}>
+              <div style={{ position: "absolute", inset: 0, background: col(s.color), transform: `scaleY(${p})`, transformOrigin: "50% 100%" }} />
+              <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", whiteSpace: "pre-line", lineHeight: 1.05, fontFamily: FONT, fontWeight: 800, fontSize: 30, color: "white", opacity: p, textShadow: "0 2px 4px rgba(0,0,0,0.45)" }}>
+                {s.label}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};

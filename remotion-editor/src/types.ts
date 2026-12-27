@@ -28,6 +28,7 @@ export type Layout =
       // posiciones horizontales de la persona en el tiempo (centro, fracción del ancho); cambia en seco
       positions?: { at: number; x: number }[];
       tint?: string; // tinte suave del fondo
+      edgeLeft?: [number, number]; // borde izq. del recuadro del crudo (fracción): de transparente a opaco (reel11: 0.31–0.37)
       fadeRight?: boolean; // false = no difuminar el borde derecho (queda pegado al de la pantalla)
     }
   | {
@@ -189,6 +190,9 @@ export type Overlay =
       w?: number;
       h: number;
     }
+  // reel11: tabla de franjas (assets/tablas/...) y barra del día; todos los `at` son absolutos
+  | { kind: "rowTable"; from: number; to: number; rows: string[]; x?: number; y: number; w?: number; h: number; zoomY?: number; zoomH?: number; zoomW?: number; zones?: { from: number; to: number; label: string; color?: string; at: number; top?: boolean }[]; steps?: { at: number; hl?: [number, number]; zoom?: boolean }[] }
+  | { kind: "dayBar"; from: number; to: number; x?: number; y: number; w?: number; segs: { label: string; color?: string; flex: number; at: number }[] }
   | { kind: "wash"; from: number; to: number; color: string };
 
 export type Plan = {

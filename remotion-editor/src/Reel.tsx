@@ -20,7 +20,7 @@ import type { Overlay, Plan, Word } from "./types";
 import { Board, Media, Outro, Split, Title, Watermark } from "./MediaStyle";
 import { FoodSticker } from "./VerdictStyle";
 import { GlowCard, Pop, TierBoard, TierItem } from "./TierStyle";
-import { Bars, BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, PhotoTile, ResourceCover, Stepper, Wash } from "./InfoStyle";
+import { Bars, BigNumber, Chip, Curve, Flow, FlowRow, Icon, Meter, Panel, PaperBg, PhotoTile, ResourceCover, RowTable, DayBar, Stepper, Wash } from "./InfoStyle";
 
 const FONT = "Inter, sans-serif";
 const sec = (s: number, fps: number) => Math.round(s * fps);
@@ -583,6 +583,16 @@ const renderOverlay = (o: Overlay) => {
       return <Watermark handle={o.handle} x={o.x} y={o.y} align={o.align} />;
     case "outro":
       return <Outro handle={o.handle} y={o.y} />;
+    case "rowTable":
+      return (
+        <RowTable
+          {...o}
+          zones={o.zones?.map((z) => ({ ...z, at: z.at - o.from }))}
+          steps={o.steps?.map((z) => ({ ...z, at: z.at - o.from }))}
+        />
+      );
+    case "dayBar":
+      return <DayBar x={o.x} y={o.y} w={o.w} segs={o.segs.map((z) => ({ ...z, at: z.at - o.from }))} />;
     case "wash":
       return <Wash color={o.color} dur={o.to - o.from} />;
   }
@@ -608,7 +618,7 @@ const InfoPresenter: React.FC<{ plan: Plan }> = ({ plan }) => {
           transform: `translateX(${(x - 0.5) * 100}%) scale(${scale})`,
           // los brazos tocan el borde del cuadro: se difuminan los laterales para que no quede un corte recto
           // (layout.fadeRight === false: el borde derecho coincide con el de la pantalla y no hace falta)
-          WebkitMaskImage: `linear-gradient(to right, transparent 1%, black 9%, ${layout.fadeRight === false ? "black 100%" : "black 91%, transparent 99%"})`,
+          WebkitMaskImage: `linear-gradient(to right, ${layout.edgeLeft ? `transparent ${layout.edgeLeft[0] * 100}%, black ${layout.edgeLeft[1] * 100}%` : "transparent 1%, black 9%"}, ${layout.fadeRight === false ? "black 100%" : "black 91%, transparent 99%"})`,
         }}
       />
     </AbsoluteFill>

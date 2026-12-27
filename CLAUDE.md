@@ -146,3 +146,11 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - Encuadre: persona `scale 0.84`, x 0.58 / 0.64, `fadeRight: false`; gráficos entre y 0.085 y 0.49; subtítulos y 0.89.
 - Se sacó "de cereales enteros" con dos `segments` en `plan_v2.json`; el audio de `cut_keyed_v2.webm` lleva micro-fundidos en ese corte.
 - Archivos: `jobs/reel10/tiles_v2.py`, `overlays_v2.py`, `plan_v2.json`.
+
+## Reel11 (F11 con tabla que manda el usuario) — tabla de carbohidratos
+- Tabla/captura del usuario = protagonista: `jobs/reel11/tabla.py` la separa en franjas (`assets/tablas/carbos/`, sin los restos de otras fotos) y el overlay `rowTable`
+  la arma, resalta grupos (`hl`) y hace foco (`zoom`) según lo que nombra; llaves `zones` a la derecha. `dayBar` = barra del día (lenta / pre / entreno / post).
+- Crudo de CapCut con recuadro (x 0.31–1.0): `infoGreen` `scale 0.9`, x 0.55, `edgeLeft [0.31, 0.37]`, `fadeRight: false`; subtítulos y 0.872, x 0.735. Verde `0x00A340`.
+- La tabla va a la izquierda a casi todo el alto (y 0.115–0.77) y él abajo a la derecha: así se lee en el celular y él la señala.
+- Corte: se sacó "los que tienen mayor índice glucémico" (se dijo sobre los lentos, que tienen MENOR). Cortar por energía/cruces por cero y no por los tiempos de whisper (quedaba un "los" suelto).
+- `lote.mjs bundle` falla si la carpeta ya existe: usar `BUNDLE=/tmp/otra` en cada bundle nuevo. x1.2 + chroma: `jobs/reel11/key.sh`. Voz -23.3 LUFS → música 0.10, click 0.75, error 0.36, correct 0.22.
