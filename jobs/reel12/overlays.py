@@ -66,7 +66,7 @@ ov.append({"kind": "label", "from": -1, "to": COM, "text": "FLACO\nCON +30", "co
 ov.append({"kind": "label", "from": -1, "to": COM, "text": "AUMENTA\nDE PESO", "color": "green", "x": R, "y": 0.25, "size": 50})
 
 # ===== DESAYUNO =====
-food(t("batido"), ALM, "batido_vaso", L, 0.795, 0.095, lib="libres")
+food(t("batido"), ALM, "shaker_batido", L, 0.785, 0.12)
 food(t("avena"), ALM, "avena_bowl_madera", 0.155, 0.832, 0.05)
 food(t("banana"), ALM, "banana", 0.345, 0.832, 0.055)
 food(t("whey"), ALM, "whey_gold_standard", 0.06, 0.785, 0.085)
@@ -129,6 +129,6 @@ p["subtitles"] = {"style": "word", "font": "montserrat", "size": 50, "y": 0.545,
                   "x": [{"at": tr["at"], "x": L if tr["who"] == "A" else R} for tr in TURNS]}
 p["overlays"] = ov
 p["sfx"] = sorted(sfx, key=lambda x: x["at"])
-p["music"] = {"src": "assets/musica/circadian-rhythm-instrumental.mp3", "volume": 0.15}  # voz del crudo a -20.2 LUFS
+p["music"] = {"src": "assets/musica/circadian-rhythm-instrumental.mp3", "volume": 0.12}  # voz del crudo a -20.2 LUFS
 json.dump(P, open(os.path.join(J, "plan.json"), "w"), ensure_ascii=False, indent=1)
 print("overlays", len(ov), "sfx", len(sfx), "dur", END)

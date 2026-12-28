@@ -162,3 +162,7 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - Crudos sin editar, ~215 palabras/min → `speed` 1.2 (queda ~258, igual que el reel08 aprobado, 249). Voz -20.2 LUFS → música 0.15, click 1.0, error 0.5, correct 0.3.
 - Recortes nuevos en `assets/banco/recortes/`: muslo_pollo y mermelada_cuchara (Open Images, CC BY, en `assets/internet/`), queso_rallado, salsa_tomate_cuchara (`jobs/reel12/recortes.py`).
 - Primer cuadro: carteles y platos con `from: -1` para que ya estén en el fotograma 0 (portada).
+- **Feedback v2 (reel12):** "batido" = SHAKER (`assets/banco/recortes/shaker_batido.png`), nunca un vaso: al lado del vaso de leche parecían dos leches. Dos alimentos distintos no pueden verse iguales.
+  El CTA tenía un falso arranque ("y si querés… y si querés romper") que whisper fusionaba: además de `check_takes.py`, transcribir el audio cortado en ventanas de ~2,5 s
+  y desconfiar de una palabra que dura > 0,6 s. Música 0.12 (con voz a -20 LUFS). El resto quedó aprobado ("está muy bien").
+- `words_from_cut.py` lee `cut.mov` (sin sincronizar): sumar a cada palabra el desfase de `sync.json` (v - a).
