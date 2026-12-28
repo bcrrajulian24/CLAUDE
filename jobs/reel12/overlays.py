@@ -80,7 +80,7 @@ food(t("mantequilla", B), ALM, "mantequilla_mani_cuchara", 0.93, 0.872, 0.038)
 food(t("miel", B), ALM, "miel_frasco", 0.945, 0.785, 0.085)
 food(ban, ALM, "cereales_banana_mani_yogur", R, 0.808, 0.095)
 food(t("granola", B), ALM, "granola", 0.585, 0.872, 0.036)
-cal(t("arriba", B), ALM, "+1100cal", R)
+cal(ban + 0.2, ALM, "+1100cal", R)  # antes de "arriba": si no, dura 0,3 s
 
 # ===== ALMUERZO =====
 food(t("pechuga", ALM), MER, "pechuga_pollo", 0.31, 0.812, 0.06)

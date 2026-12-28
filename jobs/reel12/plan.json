@@ -1555,7 +1555,7 @@
    },
    {
     "kind": "neon",
-    "from": 13.96,
+    "from": 12.8,
     "to": 14.27,
     "text": "+1100cal",
     "x": 0.75,
@@ -2048,14 +2048,14 @@
     "volume": 1.0
    },
    {
+    "src": "assets/sfx/correct.wav",
+    "at": 12.8,
+    "volume": 0.3
+   },
+   {
     "src": "assets/sfx/click.wav",
     "at": 13.58,
     "volume": 1.0
-   },
-   {
-    "src": "assets/sfx/correct.wav",
-    "at": 13.96,
-    "volume": 0.3
    },
    {
     "src": "assets/sfx/click.wav",
