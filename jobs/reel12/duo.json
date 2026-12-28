@@ -1,0 +1,10 @@
+{
+ "source": "/tmp/w/raw.mov",
+ "switch": 200.4,
+ "speed": 1.2,
+ "idle_per_turn": true,
+ "A": {"name": "FLACO CON +30 (camisa a rayas, IMG_2619)", "crop": [128, 0, 270, 960], "side": "left",
+       "idle": [[75.0, 89.0], [126.0, 144.5], [156.5, 172.0], [182.0, 185.0], [188.5, 192.5]]},
+ "B": {"name": "AUMENTA DE PESO (remera negra, IMG_2620)", "crop": [143, 0, 270, 960], "side": "right",
+       "idle": [[209.6, 216.6], [241.8, 247.8], [337.8, 341.5], [397.6, 403.8]]}
+}

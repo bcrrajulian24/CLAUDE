@@ -154,3 +154,11 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
 - La tabla va a la izquierda a casi todo el alto (y 0.115–0.77) y él abajo a la derecha: así se lee en el celular y él la señala.
 - Corte: se sacó "los que tienen mayor índice glucémico" (se dijo sobre los lentos, que tienen MENOR). Cortar por energía/cruces por cero y no por los tiempos de whisper (quedaba un "los" suelto).
 - `lote.mjs bundle` falla si la carpeta ya existe: usar `BUNDLE=/tmp/otra` en cada bundle nuevo. x1.2 + chroma: `jobs/reel11/key.sh`. Voz -23.3 LUFS → música 0.10, click 0.75, error 0.36, correct 0.22.
+
+## Reel12 (F13 pantalla dividida con DOS crudos, uno por personaje, sentado a la mesa)
+- IMG_2619 (camisa a rayas) = FLACO CON +30, izquierda; IMG_2620 (remera negra) = AUMENTA DE PESO, derecha (así se miran).
+  Los dos crudos se unen en uno solo (`concat`, 540×960) y `duo.json` → `switch` = duración del primero; crop de 270 px de ancho por personaje.
+- La mesa es REAL: platos apoyados en ella (y 0.825, w 0.40), productos al costado, calorías y 0.925. Subtítulos y 0.545.
+- Crudos sin editar, ~215 palabras/min → `speed` 1.2 (queda ~258, igual que el reel08 aprobado, 249). Voz -20.2 LUFS → música 0.15, click 1.0, error 0.5, correct 0.3.
+- Recortes nuevos en `assets/banco/recortes/`: muslo_pollo y mermelada_cuchara (Open Images, CC BY, en `assets/internet/`), queso_rallado, salsa_tomate_cuchara (`jobs/reel12/recortes.py`).
+- Primer cuadro: carteles y platos con `from: -1` para que ya estén en el fotograma 0 (portada).
