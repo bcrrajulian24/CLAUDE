@@ -166,3 +166,12 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
   El CTA tenía un falso arranque ("y si querés… y si querés romper") que whisper fusionaba: además de `check_takes.py`, transcribir el audio cortado en ventanas de ~2,5 s
   y desconfiar de una palabra que dura > 0,6 s. Música 0.12 (con voz a -20 LUFS). El resto quedó aprobado ("está muy bien").
 - `words_from_cut.py` lee `cut.mov` (sin sincronizar): sumar a cada palabra el desfase de `sync.json` (v - a).
+
+## Reel13 (F4/F11 TOP 10 "green screen formato TOP", crudo con verde liso 540×960)
+- Mismo estilo que Reel10 v2 (gancho desenfocado con "?", chips, fotos en tarjeta, medidores). Con 10 puestos la línea de tiempo lleva sólo números y el nombre aparece en el chip cuando lo dice.
+- Encuadre: `infoGreen` `scale 1.04`, x 0.515, sin difuminar bordes (el crudo llega de lado a lado); gráficos entre y 0.075 y 0.44; subtítulos y 0.86, x 0.59. Verde `0x00A340`, `jobs/reel13/key.sh`.
+- Subtítulos: transcribir el corte POR BLOQUE (uno por alimento, `blocks.json`): sobre el audio entero whisper se comía finales ("merienda o desayuno", el CTA).
+- **Fotos de productos de marca:** Open Food Facts se baja desde la nube (parquet en huggingface.co/datasets/openfoodfacts/product-database para buscar la marca;
+  fotos originales en openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/<código>/1.jpg). CC BY-SA.
+- "Este número de calorías que te dejo por acá" = hay que ponerlo en pantalla: Ensure 230 kcal por vaso (etiqueta).
+- Voz -20.8 LUFS → música 0.115, click 0.9, error 0.44, correct 0.27.
