@@ -10,6 +10,7 @@ elija (F1–F10). Si no elige, recomendar uno según el contenido del video.
 - `analisis/` — transcripciones con tiempos por palabra (`transcripts/*.json`), hojas de contacto 1 fps (`sheets/`), fotogramas de detalle (`detail/`), cortes detectados (`cuts/`).
 - `assets/` — música, fotos antes/después, portadas de lead magnets, PNG de productos (los aporta el usuario).
 - `scripts/transcribe.py` — transcripción con faster-whisper (palabra por palabra).
+- `carruseles/` — plantillas de carruseles de Instagram (catálogo en GUIA_DE_ESTILO.md §6, "Formatos de carrusel").
 - `remotion-editor/` — proyecto Remotion usado para editar/renderizar.
 
 ## Puesta en marcha en una sesión nueva
