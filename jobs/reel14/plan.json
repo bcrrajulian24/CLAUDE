@@ -1,0 +1,1002 @@
+{
+ "plan": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "video": "jobs/reel14/raw.mp4",
+  "segments": [
+   {
+    "src": 0,
+    "dur": 33.033
+   }
+  ],
+  "words": [
+   {
+    "w": "Yogur",
+    "s": 0.0,
+    "e": 0.74,
+    "size": 78
+   },
+   {
+    "w": "proteico.",
+    "s": 0.74,
+    "e": 1.41,
+    "size": 78
+   },
+   {
+    "w": "Pasa",
+    "s": 1.667,
+    "e": 1.947,
+    "size": 60
+   },
+   {
+    "w": "otro",
+    "s": 1.947,
+    "e": 2.167,
+    "size": 60
+   },
+   {
+    "w": "año",
+    "s": 2.167,
+    "e": 2.347,
+    "size": 60
+   },
+   {
+    "w": "flaco.",
+    "s": 2.347,
+    "e": 2.627,
+    "size": 60
+   },
+   {
+    "w": "Carne",
+    "s": 2.857,
+    "e": 3.297,
+    "size": 78
+   },
+   {
+    "w": "con",
+    "s": 3.297,
+    "e": 3.477,
+    "size": 78
+   },
+   {
+    "w": "papas",
+    "s": 3.477,
+    "e": 3.797,
+    "size": 78
+   },
+   {
+    "w": "al",
+    "s": 3.797,
+    "e": 3.957,
+    "size": 78
+   },
+   {
+    "w": "horno.",
+    "s": 3.957,
+    "e": 4.127,
+    "size": 78
+   },
+   {
+    "w": "Se",
+    "s": 4.4,
+    "e": 4.58,
+    "size": 60
+   },
+   {
+    "w": "queda",
+    "s": 4.58,
+    "e": 4.76,
+    "size": 60
+   },
+   {
+    "w": "flaco",
+    "s": 4.76,
+    "e": 5.0,
+    "size": 60
+   },
+   {
+    "w": "otro",
+    "s": 5.0,
+    "e": 5.14,
+    "size": 60
+   },
+   {
+    "w": "año",
+    "s": 5.14,
+    "e": 5.28,
+    "size": 60
+   },
+   {
+    "w": "más.",
+    "s": 5.28,
+    "e": 5.52,
+    "size": 60
+   },
+   {
+    "w": "Avena.",
+    "s": 5.757,
+    "e": 6.217,
+    "size": 78
+   },
+   {
+    "w": "Flaco.",
+    "s": 6.487,
+    "e": 6.797,
+    "size": 60
+   },
+   {
+    "w": "Tostadas",
+    "s": 7.257,
+    "e": 7.797,
+    "size": 78
+   },
+   {
+    "w": "con",
+    "s": 7.797,
+    "e": 7.997,
+    "size": 78
+   },
+   {
+    "w": "pasta",
+    "s": 7.997,
+    "e": 8.257,
+    "size": 78
+   },
+   {
+    "w": "de",
+    "s": 8.257,
+    "e": 8.397,
+    "size": 78
+   },
+   {
+    "w": "maní.",
+    "s": 8.397,
+    "e": 8.607,
+    "size": 78
+   },
+   {
+    "w": "Aumenta",
+    "s": 8.867,
+    "e": 9.427,
+    "size": 60
+   },
+   {
+    "w": "de",
+    "s": 9.427,
+    "e": 9.527,
+    "size": 60
+   },
+   {
+    "w": "peso.",
+    "s": 9.527,
+    "e": 9.747,
+    "size": 60
+   },
+   {
+    "w": "Tostadas",
+    "s": 9.957,
+    "e": 10.497,
+    "size": 78
+   },
+   {
+    "w": "con",
+    "s": 10.497,
+    "e": 10.697,
+    "size": 78
+   },
+   {
+    "w": "huevo.",
+    "s": 10.697,
+    "e": 10.997,
+    "size": 78
+   },
+   {
+    "w": "Malísimo,",
+    "s": 11.253,
+    "e": 11.793,
+    "size": 60
+   },
+   {
+    "w": "se",
+    "s": 11.793,
+    "e": 11.933,
+    "size": 60
+   },
+   {
+    "w": "queda",
+    "s": 11.933,
+    "e": 12.073,
+    "size": 60
+   },
+   {
+    "w": "flaco.",
+    "s": 12.073,
+    "e": 12.313,
+    "size": 60
+   },
+   {
+    "w": "Cereales",
+    "s": 12.523,
+    "e": 13.203,
+    "size": 78
+   },
+   {
+    "w": "con",
+    "s": 13.203,
+    "e": 13.363,
+    "size": 78
+   },
+   {
+    "w": "pasta",
+    "s": 13.363,
+    "e": 13.583,
+    "size": 78
+   },
+   {
+    "w": "de",
+    "s": 13.583,
+    "e": 13.723,
+    "size": 78
+   },
+   {
+    "w": "maní,",
+    "s": 13.723,
+    "e": 14.123,
+    "size": 78
+   },
+   {
+    "w": "miel",
+    "s": 14.123,
+    "e": 14.383,
+    "size": 78
+   },
+   {
+    "w": "y",
+    "s": 14.383,
+    "e": 14.543,
+    "size": 78
+   },
+   {
+    "w": "yogur.",
+    "s": 14.543,
+    "e": 14.903,
+    "size": 78
+   },
+   {
+    "w": "Excelente,",
+    "s": 15.163,
+    "e": 15.713,
+    "size": 60
+   },
+   {
+    "w": "aumenta",
+    "s": 15.713,
+    "e": 16.053,
+    "size": 60
+   },
+   {
+    "w": "de",
+    "s": 16.053,
+    "e": 16.173,
+    "size": 60
+   },
+   {
+    "w": "peso.",
+    "s": 16.173,
+    "e": 16.353,
+    "size": 60
+   },
+   {
+    "w": "Ensalada",
+    "s": 16.59,
+    "e": 17.22,
+    "size": 78
+   },
+   {
+    "w": "proteica.",
+    "s": 17.22,
+    "e": 17.81,
+    "size": 78
+   },
+   {
+    "w": "No",
+    "s": 18.093,
+    "e": 18.293,
+    "size": 60
+   },
+   {
+    "w": "sirve",
+    "s": 18.293,
+    "e": 18.533,
+    "size": 60
+   },
+   {
+    "w": "para",
+    "s": 18.533,
+    "e": 18.693,
+    "size": 60
+   },
+   {
+    "w": "ectomorfos,",
+    "s": 18.693,
+    "e": 19.133,
+    "size": 60
+   },
+   {
+    "w": "te",
+    "s": 19.133,
+    "e": 19.243,
+    "size": 60
+   },
+   {
+    "w": "queda",
+    "s": 19.243,
+    "e": 19.373,
+    "size": 60
+   },
+   {
+    "w": "flaco.",
+    "s": 19.373,
+    "e": 19.623,
+    "size": 60
+   },
+   {
+    "w": "Pasta",
+    "s": 19.857,
+    "e": 20.137,
+    "size": 78
+   },
+   {
+    "w": "con",
+    "s": 20.137,
+    "e": 20.297,
+    "size": 78
+   },
+   {
+    "w": "albóndigas",
+    "s": 20.297,
+    "e": 20.817,
+    "size": 78
+   },
+   {
+    "w": "y",
+    "s": 20.817,
+    "e": 20.997,
+    "size": 78
+   },
+   {
+    "w": "salsa",
+    "s": 20.997,
+    "e": 21.277,
+    "size": 78
+   },
+   {
+    "w": "boloñesa.",
+    "s": 21.277,
+    "e": 21.997,
+    "size": 78
+   },
+   {
+    "w": "Buena",
+    "s": 22.277,
+    "e": 22.597,
+    "size": 60
+   },
+   {
+    "w": "combinación,",
+    "s": 22.597,
+    "e": 23.167,
+    "size": 60
+   },
+   {
+    "w": "aumenta",
+    "s": 23.167,
+    "e": 23.597,
+    "size": 60
+   },
+   {
+    "w": "de",
+    "s": 23.597,
+    "e": 23.707,
+    "size": 60
+   },
+   {
+    "w": "peso.",
+    "s": 23.707,
+    "e": 23.877,
+    "size": 60
+   },
+   {
+    "w": "Batido",
+    "s": 24.09,
+    "e": 24.67,
+    "size": 78
+   },
+   {
+    "w": "de",
+    "s": 24.67,
+    "e": 24.83,
+    "size": 78
+   },
+   {
+    "w": "whey",
+    "s": 24.83,
+    "e": 25.07,
+    "size": 78
+   },
+   {
+    "w": "protein.",
+    "s": 25.07,
+    "e": 25.44,
+    "size": 78
+   },
+   {
+    "w": "Pésimos",
+    "s": 25.72,
+    "e": 26.12,
+    "size": 60
+   },
+   {
+    "w": "ingredientes,",
+    "s": 26.12,
+    "e": 26.66,
+    "size": 60
+   },
+   {
+    "w": "flaco.",
+    "s": 26.66,
+    "e": 26.9,
+    "size": 60
+   },
+   {
+    "w": "Y",
+    "s": 27.117,
+    "e": 27.257,
+    "size": 60
+   },
+   {
+    "w": "si",
+    "s": 27.257,
+    "e": 27.357,
+    "size": 60
+   },
+   {
+    "w": "querés",
+    "s": 27.357,
+    "e": 27.547,
+    "size": 60
+   },
+   {
+    "w": "recibir",
+    "s": 27.547,
+    "e": 27.817,
+    "size": 60
+   },
+   {
+    "w": "la",
+    "s": 27.817,
+    "e": 27.967,
+    "size": 60
+   },
+   {
+    "w": "lista",
+    "s": 27.967,
+    "e": 28.117,
+    "size": 60
+   },
+   {
+    "w": "de",
+    "s": 28.117,
+    "e": 28.287,
+    "size": 60
+   },
+   {
+    "w": "los",
+    "s": 28.287,
+    "e": 28.477,
+    "size": 60
+   },
+   {
+    "w": "mejores",
+    "s": 28.477,
+    "e": 28.717,
+    "size": 60
+   },
+   {
+    "w": "carbohidratos",
+    "s": 28.717,
+    "e": 29.277,
+    "size": 60
+   },
+   {
+    "w": "y",
+    "s": 29.277,
+    "e": 29.537,
+    "size": 60
+   },
+   {
+    "w": "grasas",
+    "s": 29.537,
+    "e": 29.857,
+    "size": 60
+   },
+   {
+    "w": "para",
+    "s": 29.857,
+    "e": 30.047,
+    "size": 60
+   },
+   {
+    "w": "subir",
+    "s": 30.047,
+    "e": 30.267,
+    "size": 60
+   },
+   {
+    "w": "de",
+    "s": 30.267,
+    "e": 30.467,
+    "size": 60
+   },
+   {
+    "w": "peso,",
+    "s": 30.467,
+    "e": 30.787,
+    "size": 60
+   },
+   {
+    "w": "comentá",
+    "s": 30.787,
+    "e": 31.067,
+    "size": 60
+   },
+   {
+    "w": "lista",
+    "s": 31.067,
+    "e": 31.337,
+    "size": 60
+   },
+   {
+    "w": "y",
+    "s": 31.337,
+    "e": 31.497,
+    "size": 60
+   },
+   {
+    "w": "te",
+    "s": 31.497,
+    "e": 31.597,
+    "size": 60
+   },
+   {
+    "w": "la",
+    "s": 31.597,
+    "e": 31.697,
+    "size": 60
+   },
+   {
+    "w": "dejo",
+    "s": 31.697,
+    "e": 31.887,
+    "size": 60
+   },
+   {
+    "w": "por",
+    "s": 31.887,
+    "e": 32.027,
+    "size": 60
+   },
+   {
+    "w": "mensaje",
+    "s": 32.027,
+    "e": 32.437,
+    "size": 60
+   },
+   {
+    "w": "privado.",
+    "s": 32.437,
+    "e": 32.687,
+    "size": 60
+   }
+  ],
+  "layout": {
+   "type": "full"
+  },
+  "subtitles": {
+   "style": "word",
+   "font": "montserrat",
+   "size": 60,
+   "y": 0.475,
+   "x": 0.5
+  },
+  "overlays": [
+   {
+    "kind": "label",
+    "from": -0.6,
+    "to": 27.033,
+    "text": "FLACO OTRO\nAÑO MÁS",
+    "color": "red",
+    "x": 0.2,
+    "y": 0.165,
+    "size": 46
+   },
+   {
+    "kind": "label",
+    "from": -0.6,
+    "to": 27.033,
+    "text": "AUMENTA\nDE PESO",
+    "color": "green",
+    "x": 0.8,
+    "y": 0.165,
+    "size": 46
+   },
+   {
+    "kind": "foodSticker",
+    "from": -0.6,
+    "to": 27.033,
+    "flyAt": 1.987,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/yogur_proteico_yopro.png",
+      "h": 340,
+      "at": -0.6,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.16,
+    "toY": 0.232,
+    "small": 0.31
+   },
+   {
+    "kind": "foodSticker",
+    "from": 2.857,
+    "to": 27.033,
+    "flyAt": 4.52,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/bife_con_papas.png",
+      "h": 310,
+      "at": 2.857,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.16,
+    "toY": 0.2975,
+    "small": 0.34
+   },
+   {
+    "kind": "foodSticker",
+    "from": 5.757,
+    "to": 27.033,
+    "flyAt": 6.467,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/avena_bowl.png",
+      "h": 320,
+      "at": 5.757,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.16,
+    "toY": 0.363,
+    "small": 0.34
+   },
+   {
+    "kind": "foodSticker",
+    "from": 7.257,
+    "to": 27.033,
+    "flyAt": 8.947,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/pan_tostado.png",
+      "h": 340,
+      "at": 7.257,
+      "dx": -90,
+      "dy": 10
+     },
+     {
+      "src": "assets/banco/recortes/pasta_de_mani_entrenuts.png",
+      "h": 330,
+      "at": 7.997,
+      "dx": 130,
+      "dy": 0
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.84,
+    "toY": 0.232,
+    "small": 0.33
+   },
+   {
+    "kind": "foodSticker",
+    "from": 9.957,
+    "to": 27.033,
+    "flyAt": 11.553,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/desayuno_huevos_tostadas.png",
+      "h": 320,
+      "at": 9.957,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.16,
+    "toY": 0.4285,
+    "small": 0.34
+   },
+   {
+    "kind": "foodSticker",
+    "from": 12.523,
+    "to": 27.033,
+    "flyAt": 15.633,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/cereales_bowl.png",
+      "h": 300,
+      "at": 12.523,
+      "dx": 0,
+      "dy": 30
+     },
+     {
+      "src": "assets/banco/recortes/pasta_de_mani_maniking.png",
+      "h": 270,
+      "at": 13.363,
+      "dx": -250,
+      "dy": 10
+     },
+     {
+      "src": "assets/banco/recortes/miel_frasco.png",
+      "h": 270,
+      "at": 14.123,
+      "dx": 235,
+      "dy": 10
+     },
+     {
+      "src": "assets/banco/recortes/yogur_entero_natural.png",
+      "h": 230,
+      "at": 14.543,
+      "dx": 125,
+      "dy": 125
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.84,
+    "toY": 0.2975,
+    "small": 0.31
+   },
+   {
+    "kind": "foodSticker",
+    "from": 16.59,
+    "to": 27.033,
+    "flyAt": 18.713,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/ensalada_pollo.png",
+      "h": 320,
+      "at": 16.59,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.16,
+    "toY": 0.494,
+    "small": 0.34
+   },
+   {
+    "kind": "foodSticker",
+    "from": 19.857,
+    "to": 27.033,
+    "flyAt": 23.027,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/spaghetti_albondigas.png",
+      "h": 370,
+      "at": 19.857,
+      "dx": 0,
+      "dy": 0
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.84,
+    "toY": 0.363,
+    "small": 0.34
+   },
+   {
+    "kind": "foodSticker",
+    "from": 24.09,
+    "to": 27.033,
+    "flyAt": 26.26,
+    "parts": [
+     {
+      "src": "assets/banco/recortes/shaker_batido.png",
+      "h": 400,
+      "at": 24.09,
+      "dx": -80,
+      "dy": 0
+     },
+     {
+      "src": "assets/banco/recortes/whey_gold_standard.png",
+      "h": 320,
+      "at": 24.83,
+      "dx": 110,
+      "dy": 35
+     }
+    ],
+    "x": 0.52,
+    "y": 0.7,
+    "toX": 0.16,
+    "toY": 0.5595,
+    "small": 0.29
+   },
+   {
+    "kind": "resourceCover",
+    "from": 27.87,
+    "to": 33.033,
+    "x": 0.5,
+    "y": 0.15,
+    "w": 0.3,
+    "kicker": "LISTA COMPLETA",
+    "big": "LISTA",
+    "title": "LOS MEJORES",
+    "pill": "CARBOS Y GRASAS",
+    "subtitle": "PARA SUBIR DE PESO",
+    "images": [
+     "assets/banco/papas_horno.jpg",
+     "assets/banco/palta.jpg"
+    ]
+   },
+   {
+    "kind": "cta",
+    "from": 30.79,
+    "to": 33.033,
+    "word": "LISTA",
+    "y": 0.9,
+    "color": "#ffe34d"
+   }
+  ],
+  "sfx": [
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 0,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 2.35,
+    "volume": 0.5
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 2.86,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 4.88,
+    "volume": 0.5
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 5.76,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 6.83,
+    "volume": 0.5
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 7.26,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 8.0,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 9.31,
+    "volume": 0.3
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 9.96,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 11.91,
+    "volume": 0.5
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 12.52,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 13.36,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 14.12,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 14.54,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 15.99,
+    "volume": 0.3
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 16.59,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 19.07,
+    "volume": 0.5
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 19.86,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/correct.wav",
+    "at": 23.39,
+    "volume": 0.3
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 24.09,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 24.83,
+    "volume": 1.0
+   },
+   {
+    "src": "assets/sfx/error.wav",
+    "at": 26.62,
+    "volume": 0.5
+   },
+   {
+    "src": "assets/sfx/click.wav",
+    "at": 27.87,
+    "volume": 1.0
+   }
+  ],
+  "music": {
+   "src": "assets/musica/circadian-rhythm-instrumental.mp3",
+   "volume": 0.13
+  }
+ }
+}

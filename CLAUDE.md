@@ -175,3 +175,10 @@ Los recortes PNG sin fondo de las fotos ya están en `assets/fotos/recortes/` (r
   fotos originales en openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/<código>/1.jpg). CC BY-SA.
 - "Este número de calorías que te dejo por acá" = hay que ponerlo en pantalla: Ensure 230 kcal por vaso (etiqueta).
 - Voz -20.8 LUFS → música 0.115, click 0.9, error 0.44, correct 0.27.
+
+## Reel14 (F6 voz en off y stickers, crudo SIN armar: primero los veredictos en cámara, después el CTA y al final las comidas en audio)
+- `jobs/reel14/cut.py`: cada bloque = comida (voz en off) sobre el tramo en que él está callado justo ANTES de un veredicto + ese veredicto. Video continuo dentro del bloque y audio armado muestra por muestra (sin desfase).
+- Grabó 13 veredictos genéricos para 9 comidas: se eligen por sentido (flaco / aumenta), no por orden. "Carne con papas al horno" = FLACO, igual que en reel09.
+- **Revisar cada corte 3 cuadros antes y después:** si la mano queda a medio gesto, atrasar el inicio (`FROM`, estira los cuadros quietos) o alargar el final (`VTAIL`).
+- Voz pareja a -18 dB RMS por frase. ~258 palabras/min en el crudo → velocidad 1.0. Música 0.13, click 1.0, error 0.5, correct 0.3. Encuadre recortado x1.15; subtítulos y 0.475.
+- Recorte nuevo `yogur_proteico_yopro.png` (foto de Open Food Facts, CC BY-SA, código 9344962001721; fecha de vencimiento borrada).
