@@ -93,7 +93,7 @@ Palabras clave / lead magnets detectados:
 | F10 | **Infografías green screen** | R10 | Como F4 pero con infografías/tablas (macros, % , comparativas de alimentos) detrás y X rojas. CTA portada recetas. | A | Sí |
 
 ### Formatos de carrusel
-- **C1 · Pizarra memes** (`carruseles/pizarra-memes/`, leer su README): dibujo a línea en blanco y negro. Gancho con personaje meme y dos globos (creencia equivocada vs. verdad), profesor de bata con pizarra en el desarrollo y CTA `Comenta "PALABRA"` en neón con la captura del lead magnet. Usarlo cuando Julián pida "el carrusel de la pizarra", "de los memes" o "como el de Topset-Backoff".
+- **C1 · Pizarra memes** (`carruseles/pizarra-memes/`, leer su README): dibujo a línea en blanco y negro. Gancho con el científico agarrando del cuello al personaje meme y dos globos (creencia equivocada vs. verdad), profesor de bata con pizarra en el desarrollo y CTA `Comenta "PALABRA"` en neón con la captura del lead magnet. Usarlo cuando Julián pida "el carrusel de la pizarra", "de los memes" o "como el de Topset-Backoff".
 
 ## 7. Activos disponibles (`assets/`)
 
